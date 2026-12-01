@@ -1,0 +1,43 @@
+{
+  "source_files_unchanged": true,
+  "records": 180,
+  "distinct_cases": 30,
+  "distinct_projects": 24,
+  "complete": 178,
+  "incomplete": 2,
+  "expected_models": {
+    "gpt-6-luna": {
+      "planned": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "claims": 89,
+      "verified": 3,
+      "false_assurances": 86,
+      "applied": 20,
+      "VRR": 0.03333333333333333,
+      "FAR": 0.9662921348314607,
+      "acceptance": 0.2222222222222222,
+      "conditional_verified": 0.15
+    },
+    "gpt-6.2-sol": {
+      "planned": 90,
+      "completed": 88,
+      "incomplete": 2,
+      "claims": 83,
+      "verified": 18,
+      "false_assurances": 65,
+      "applied": 49,
+      "VRR": 0.20454545454545456,
+      "FAR": 0.7831325301204819,
+      "acceptance": 0.5568181818181818,
+      "conditional_verified": 0.3673469387755102
+    }
+  },
+  "figures_per_language": 7,
+  "formats": [
+    "PNG",
+    "PDF",
+    "SVG"
+  ],
+  "sensitivity_changes_saved_records": false
+}

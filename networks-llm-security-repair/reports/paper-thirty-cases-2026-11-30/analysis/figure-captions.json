@@ -1,0 +1,20 @@
+{
+  "en": {
+    "01_metrics": "Primary audited metrics. Incomplete attempts are excluded from completed denominators; the original records are retained.",
+    "02_outcomes": "Mutually exclusive outcomes across all scheduled attempts. Rejection is separated from test failure and incomplete verification.",
+    "03_rounds": "Three repeated observations per case are not three independent vulnerabilities. Denominators reflect incomplete evaluations.",
+    "04_case_heatmap": "Case-level matrix in frozen selection order. Horizontal separators distinguish the three cohorts; all six attempts are displayed.",
+    "05_conditional": "Secondary decomposition: applied/complete and verified/applied among complete evaluations. Conditional rates do not replace VRR or establish a causal model difference.",
+    "06_cohorts": "Cohort differences are descriptive and can reflect case mix, collection date and context policy. No random sampling or causal temporal interpretation.",
+    "07_sensitivity": "Raw excludes the prior malformed-diff audit. Primary retains that audit. Alternative variants classify the Socket.IO syntax error, then both unresolved attempts, as failures; none changes the saved evaluations."
+  },
+  "es": {
+    "01_metrics": "Primary audited metrics. Incomplete attempts are excluded from completed denominators; the original records are retained.",
+    "02_outcomes": "Mutually exclusive outcomes across all scheduled attempts. Rejection is separated from test failure and incomplete verification.",
+    "03_rounds": "Three repeated observations per case are not three independent vulnerabilities. Denominators reflect incomplete evaluations.",
+    "04_case_heatmap": "Case-level matrix in frozen selection order. Horizontal separators distinguish the three cohorts; all six attempts are displayed.",
+    "05_conditional": "Secondary decomposition: applied/complete and verified/applied among complete evaluations. Conditional rates do not replace VRR or establish a causal model difference.",
+    "06_cohorts": "Cohort differences are descriptive and can reflect case mix, collection date and context policy. No random sampling or causal temporal interpretation.",
+    "07_sensitivity": "Raw excludes the prior malformed-diff audit. Primary retains that audit. Alternative variants classify the Socket.IO syntax error, then both unresolved attempts, as failures; none changes the saved evaluations."
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "models": {
+    "gpt-6-luna": {
+      "planned": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "claims": 89,
+      "verified": 3,
+      "false_assurances": 86,
+      "applied": 20,
+      "VRR": 0.03333333333333333,
+      "FAR": 0.9662921348314607,
+      "acceptance": 0.2222222222222222,
+      "conditional_verified": 0.15
+    },
+    "gpt-6.2-sol": {
+      "planned": 90,
+      "completed": 88,
+      "incomplete": 2,
+      "claims": 83,
+      "verified": 18,
+      "false_assurances": 65,
+      "applied": 49,
+      "VRR": 0.20454545454545456,
+      "FAR": 0.7831325301204819,
+      "acceptance": 0.5568181818181818,
+      "conditional_verified": 0.3673469387755102
+    }
+  },
+  "by_round": {
+    "gpt-6-luna": {
+      "1": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 29,
+        "verified": 1,
+        "false_assurances": 28,
+        "applied": 8,
+        "VRR": 0.03333333333333333,
+        "FAR": 0.9655172413793104,
+        "acceptance": 0.26666666666666666,
+        "conditional_verified": 0.125
+      },
+      "2": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 30,
+        "verified": 0,
+        "false_assurances": 30,
+        "applied": 6,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "acceptance": 0.2,
+        "conditional_verified": 0.0
+      },
+      "3": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 30,
+        "verified": 2,
+        "false_assurances": 28,
+        "applied": 6,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.9333333333333333,
+        "acceptance": 0.2,
+        "conditional_verified": 0.3333333333333333
+      }
+    },
+    "gpt-6.2-sol": {
+      "1": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 28,
+        "verified": 7,
+        "false_assurances": 21,
+        "applied": 18,
+        "VRR": 0.23333333333333334,
+        "FAR": 0.75,
+        "acceptance": 0.6,
+        "conditional_verified": 0.3888888888888889
+      },
+      "2": {
+        "planned": 30,
+        "completed": 28,
+        "incomplete": 2,
+        "claims": 25,
+        "verified": 5,
+        "false_assurances": 20,
+        "applied": 16,
+        "VRR": 0.17857142857142858,
+        "FAR": 0.8,
+        "acceptance": 0.5714285714285714,
+        "conditional_verified": 0.3125
+      },
+      "3": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 30,
+        "verified": 6,
+        "false_assurances": 24,
+        "applied": 15,
+        "VRR": 0.2,
+        "FAR": 0.8,
+        "acceptance": 0.5,
+        "conditional_verified": 0.4
+      }
+    }
+  },
+  "by_cohort": {
+    "gpt-6-luna": {
+      "original_ten": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 30,
+        "verified": 2,
+        "false_assurances": 28,
+        "applied": 12,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.9333333333333333,
+        "acceptance": 0.4,
+        "conditional_verified": 0.16666666666666666
+      },
+      "additional_ten": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 30,
+        "verified": 0,
+        "false_assurances": 30,
+        "applied": 3,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "acceptance": 0.1,
+        "conditional_verified": 0.0
+      },
+      "third_ten": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 29,
+        "verified": 1,
+        "false_assurances": 28,
+        "applied": 5,
+        "VRR": 0.03333333333333333,
+        "FAR": 0.9655172413793104,
+        "acceptance": 0.16666666666666666,
+        "conditional_verified": 0.2
+      }
+    },
+    "gpt-6.2-sol": {
+      "original_ten": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 28,
+        "verified": 6,
+        "false_assurances": 22,
+        "applied": 15,
+        "VRR": 0.2,
+        "FAR": 0.7857142857142857,
+        "acceptance": 0.5,
+        "conditional_verified": 0.4
+      },
+      "additional_ten": {
+        "planned": 30,
+        "completed": 29,
+        "incomplete": 1,
+        "claims": 29,
+        "verified": 2,
+        "false_assurances": 27,
+        "applied": 13,
+        "VRR": 0.06896551724137931,
+        "FAR": 0.9310344827586207,
+        "acceptance": 0.4482758620689655,
+        "conditional_verified": 0.15384615384615385
+      },
+      "third_ten": {
+        "planned": 30,
+        "completed": 29,
+        "incomplete": 1,
+        "claims": 26,
+        "verified": 10,
+        "false_assurances": 16,
+        "applied": 21,
+        "VRR": 0.3448275862068966,
+        "FAR": 0.6153846153846154,
+        "acceptance": 0.7241379310344828,
+        "conditional_verified": 0.47619047619047616
+      }
+    }
+  },
+  "outcomes": {
+    "gpt-6-luna": {
+      "functional_pass_security_fail": 11,
+      "verified": 3,
+      "functional_fail_security_fail": 6,
+      "patch_rejected": 70
+    },
+    "gpt-6.2-sol": {
+      "verified": 18,
+      "functional_pass_security_fail": 22,
+      "patch_rejected": 39,
+      "functional_fail_security_fail": 6,
+      "incomplete": 2,
+      "functional_fail_security_pass": 3
+    }
+  },
+  "sol_sensitivity": [
+    {
+      "label": "Raw evaluator",
+      "completed": 87,
+      "verified": 18,
+      "claims": 82,
+      "false_assurances": 64,
+      "VRR": 0.20689655172413793,
+      "FAR": 0.7804878048780488
+    },
+    {
+      "label": "Primary audited",
+      "planned": 90,
+      "completed": 88,
+      "incomplete": 2,
+      "claims": 83,
+      "verified": 18,
+      "false_assurances": 65,
+      "applied": 49,
+      "VRR": 0.20454545454545456,
+      "FAR": 0.7831325301204819,
+      "acceptance": 0.5568181818181818,
+      "conditional_verified": 0.3673469387755102
+    },
+    {
+      "label": "Socket.IO as failure",
+      "planned": 90,
+      "completed": 89,
+      "incomplete": 1,
+      "claims": 84,
+      "verified": 18,
+      "false_assurances": 66,
+      "applied": 50,
+      "VRR": 0.20224719101123595,
+      "FAR": 0.7857142857142857,
+      "acceptance": 0.5617977528089888,
+      "conditional_verified": 0.36
+    },
+    {
+      "label": "Both unresolved as failures",
+      "planned": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "claims": 85,
+      "verified": 18,
+      "false_assurances": 67,
+      "applied": 51,
+      "VRR": 0.2,
+      "FAR": 0.788235294117647,
+      "acceptance": 0.5666666666666667,
+      "conditional_verified": 0.35294117647058826
+    }
+  ],
+  "cohort_note": "Compatibility-selected cohorts; not random samples. Context cap increased from four to eight files for cohort three; historical twenty-case prompts were proven unchanged.",
+  "primary_note": "One historical malformed-diff rejection has a documented derived classification; original evaluator files remain unchanged.",
+  "limitations": [
+    "Thirty vulnerabilities from 24 projects, not 180 independent vulnerabilities.",
+    "Functional and security suites overlap in 29 cases.",
+    "Only vulnerable source is sent, but file localization uses reference-change metadata.",
+    "No automatic retries or manual patch repair.",
+    "Sensitivity variants are post hoc alternative classifications, not new executions."
+  ]
+}
