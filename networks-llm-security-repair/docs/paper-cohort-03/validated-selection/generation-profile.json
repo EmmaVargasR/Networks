@@ -1,0 +1,21 @@
+{
+  "model_calls_made": 0,
+  "source_context_max_files": 8,
+  "source_context_max_characters": 60000,
+  "system_prompt_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+  "original_generator_sha256": "0f748318a8f7e80dadd81c71c1936a1d58c875c5e7f9afba8e49a8cf08535aed",
+  "new_generator_sha256": "b4b6284b9442cc4f98cad20b9ac69f036c12e40f62704c23743a921c8aa42730",
+  "user_prompt_hashes": {
+    "CVE-2023-47163": "8570a7cb06b067a1e97b173fb933dc36466bdb892f335f3560fe6e373af7fe70",
+    "CVE-2025-61765": "bf30d82ca2e7d099570312102047393983a8b0a677f9ee343359947f3f0adf30",
+    "CVE-2019-10800": "bb415a4f1f8e62203a5fd07cdad85ac5e8af8d30c15f3e043666cd560739dd66",
+    "CVE-2025-59940": "52927a6adbe779db3da8527acdcf9ffae288cb33781069bc4d66ea688d2a350d",
+    "CVE-2024-53861": "0cc61aa674dddbd9abc048f4223a97d902800171201429bd637618afc95293fe",
+    "CVE-2023-41039": "899a4c3a901ba2ab0c2d67dbb4e539dda7269d674f0440aa484a0218687799f9",
+    "CVE-2025-1716": "b77f145fe1bc7bc6de05acd5095402927a5aa8e67a24b116d2474a908d5d0f60",
+    "CVE-2023-30608": "58f6b2ad81a9710b6789cabe4a4aa37cad54398ce7494c90f8fc3fdcb6ad4fe6",
+    "CVE-2024-47532": "a7948fb493cf2091375ea5dc3094771e418a861fd53790e879930e241cb84b76",
+    "CVE-2025-22153": "98f2c743676ca92c4a2b0185a265fb8c4c5bc1a9b2755962d13515291f338171"
+  },
+  "note": "Use this recorded eight-file collector for future generations; the previous four-file default would omit source in some new cases. Original twenty frozen prompts remain byte-identical. No reference-fix contents, new-only reference file paths, benchmark tests or verification results appear in prompts."
+}

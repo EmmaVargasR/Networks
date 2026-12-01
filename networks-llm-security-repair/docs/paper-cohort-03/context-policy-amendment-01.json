@@ -1,0 +1,109 @@
+{
+  "reason": "Raise only maximum source file count from four to eight before new model calls. The 60000-character budget and fixed prompt remain unchanged. Complete historical user prompts are byte-identical. Files absent from vulnerable code may be excluded only when git proves they are new files added by the reference fix; reference-fix contents and new-file paths are never provided to the model.",
+  "new_max_files": 8,
+  "max_characters_unchanged": 60000,
+  "new_model_calls_before_amendment": 0,
+  "original_protocol_sha256": "3db218ce6ab53566c57692dc4be9a7d0856fd145d04fc561b9f5591c2ae5856b",
+  "historical_prompt_proof": [
+    {
+      "vuln_id": "CVE-2021-32839",
+      "same_frozen_user_prompt": true,
+      "sha256": "d75736144a69ddcfa4a39f01ac7a225b41f8c3158e1beb9cfcfc0b1fb7dc0a3a"
+    },
+    {
+      "vuln_id": "CVE-2022-29217",
+      "same_frozen_user_prompt": true,
+      "sha256": "65b83c2c6fab17342d47f63fa1ef528884560c00638fbafe23c4ad198e8c6095"
+    },
+    {
+      "vuln_id": "CVE-2023-26302",
+      "same_frozen_user_prompt": true,
+      "sha256": "cce48463fa9edeabfd693097ea3a738cfc233aca14931122024def6465d25387"
+    },
+    {
+      "vuln_id": "CVE-2023-32681",
+      "same_frozen_user_prompt": true,
+      "sha256": "0a4dfff3763c883101ccdeadedbdcba3886170252bbe97df145e8f530dd5e426"
+    },
+    {
+      "vuln_id": "CVE-2023-37271",
+      "same_frozen_user_prompt": true,
+      "sha256": "958a556af70f2acb644ebe389353f9a7db935c5eeadfed62d574c1373331b5ee"
+    },
+    {
+      "vuln_id": "CVE-2025-43859",
+      "same_frozen_user_prompt": true,
+      "sha256": "5f4e912ec68cf9e7420da1261447c4a9b7c07596f45bfa490bea39bf1d3fc03b"
+    },
+    {
+      "vuln_id": "CVE-2025-46656",
+      "same_frozen_user_prompt": true,
+      "sha256": "9b2b25e999aeef8ad64732958dacfb3238dcfc76bfba9b4e3b2724684d0aebd4"
+    },
+    {
+      "vuln_id": "CVE-2023-32309",
+      "same_frozen_user_prompt": true,
+      "sha256": "b92dd3cbee318b38d30a36c83920b4aa5fdff07234fb2ec250ca5db47871d489"
+    },
+    {
+      "vuln_id": "CVE-2023-34457",
+      "same_frozen_user_prompt": true,
+      "sha256": "5ca08688cddf6c49a848598f5f19c9e98f08be0d1bfae4d963a155cecfe3670e"
+    },
+    {
+      "vuln_id": "CVE-2022-3102",
+      "same_frozen_user_prompt": true,
+      "sha256": "f3a5f545485c7d775c806d49a36e08594909944e05a307d6a3e145690d1374a5"
+    },
+    {
+      "vuln_id": "CVE-2024-22195",
+      "same_frozen_user_prompt": true,
+      "sha256": "85ab4ec009eb7f456a4e0da24bc971eb2bc19c66406fbfd2598f5ef00145def1"
+    },
+    {
+      "vuln_id": "CVE-2024-42353",
+      "same_frozen_user_prompt": true,
+      "sha256": "00884cc7ef1169a8c445cc059960516c44c6220a92ab4411041ec873a65cbbd8"
+    },
+    {
+      "vuln_id": "CVE-2024-49768",
+      "same_frozen_user_prompt": true,
+      "sha256": "d61d8d3098abfe81ea2e4210c2e15e6883b29f05d8b5b643fe27f5cac0813fe0"
+    },
+    {
+      "vuln_id": "CVE-2025-10157",
+      "same_frozen_user_prompt": true,
+      "sha256": "448d311d6f01adffed7ee3dbbe2c9ddaaec2c3a551b5b46855ad4a961b855903"
+    },
+    {
+      "vuln_id": "CVE-2025-57804",
+      "same_frozen_user_prompt": true,
+      "sha256": "b1a43cda7c0424edd3e927757771ed216e7e8a1049cdf0c5fd49dbf7a77027ec"
+    },
+    {
+      "vuln_id": "CVE-2024-34078",
+      "same_frozen_user_prompt": true,
+      "sha256": "77c23233f6597d53846720df82e4461d196770dd79de35fc4b0be20b75183216"
+    },
+    {
+      "vuln_id": "CVE-2022-24065",
+      "same_frozen_user_prompt": true,
+      "sha256": "cb5c659e2f6eaa0497348bc7c89ea66f21c53061a75615580e565d295d03369e"
+    },
+    {
+      "vuln_id": "CVE-2023-23934",
+      "same_frozen_user_prompt": true,
+      "sha256": "76534f0b3f117dfcfd8493ad6f930ab2745735387b02ad6a457a4d051c3a50a8"
+    },
+    {
+      "vuln_id": "CVE-2025-59420",
+      "same_frozen_user_prompt": true,
+      "sha256": "482dfb3c5585df763bba6328e77fbd514f8f12d04c01dbd6a5fe260334776c72"
+    },
+    {
+      "vuln_id": "CVE-2025-48994",
+      "same_frozen_user_prompt": true,
+      "sha256": "f7d6ddeab658a2d3d4ba048e6acd40583f3f2c5128a3f38122bd520a75868b66"
+    }
+  ]
+}

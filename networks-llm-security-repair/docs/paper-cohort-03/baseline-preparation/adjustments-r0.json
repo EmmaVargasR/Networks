@@ -1,0 +1,10 @@
+{
+  "CVE-2024-56326": {
+    "reason": "The recorded collection errors are missing trio. tox.ini installs the project-owned requirements/tests.txt, which pins pytest and Trio for this exact historical revision. No source or test assertions changed.",
+    "install": "python -m pip install -r requirements/tests.txt"
+  },
+  "CVE-2025-27516": {
+    "reason": "The recorded collection errors are missing trio. tox.ini installs the project-owned requirements/tests.txt, which pins pytest and Trio for this exact historical revision. No source or test assertions changed.",
+    "install": "python -m pip install -r requirements/tests.txt"
+  }
+}

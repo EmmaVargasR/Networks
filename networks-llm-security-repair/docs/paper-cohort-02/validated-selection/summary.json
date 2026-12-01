@@ -1,0 +1,578 @@
+{
+  "created_utc": "2026-11-28T06:09:37.797266+00:00",
+  "original_cases": 10,
+  "new_valid_cases": 10,
+  "total_distinct_cases": 20,
+  "new_model_calls": 0,
+  "selection_rule": "First ten fully validated, complete-context candidates in the registered order",
+  "selected_ids": [
+    "CVE-2024-22195",
+    "CVE-2024-42353",
+    "CVE-2024-49768",
+    "CVE-2025-10157",
+    "CVE-2025-57804",
+    "CVE-2024-34078",
+    "CVE-2022-24065",
+    "CVE-2023-23934",
+    "CVE-2025-59420",
+    "CVE-2025-48994"
+  ],
+  "candidate_audit": [
+    {
+      "vuln_id": "CVE-2024-22195",
+      "repo_url": "https://github.com/pallets/jinja",
+      "fix_commit": "716795349a41d4983a9a4771f7d883c96ea17be7",
+      "role": "primary",
+      "rank": 1,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "src/jinja2/filters.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 53509,
+      "functional": {
+        "tests": 842,
+        "passed": 842,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 125,
+        "passed": 125,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2024-22195/r2/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2024-42353",
+      "repo_url": "https://github.com/Pylons/webob",
+      "fix_commit": "f689bcf4f0a1f64f1735b1d5069aef5be6974b5b",
+      "role": "primary",
+      "rank": 2,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "src/webob/response.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 55714,
+      "functional": {
+        "tests": 2389,
+        "passed": 2379,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 10
+      },
+      "exploit": {
+        "tests": 160,
+        "passed": 159,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2024-42353/r2/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2024-49768",
+      "repo_url": "https://github.com/Pylons/waitress",
+      "fix_commit": "e4359018537af376cf24bd13616d861e2fb76f65",
+      "role": "primary",
+      "rank": 3,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "src/waitress/channel.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 18859,
+      "functional": {
+        "tests": 804,
+        "passed": 796,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 8
+      },
+      "exploit": {
+        "tests": 122,
+        "passed": 122,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2024-49768/r2/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2024-53981",
+      "repo_url": "https://github.com/Kludex/python-multipart",
+      "fix_commit": "c4fe4d3cebc08c660e57dd709af1ffa7059b3177",
+      "role": "primary",
+      "rank": 4,
+      "context_complete": false,
+      "functional_reference_valid": false,
+      "security_reference_valid": false,
+      "context_files": [
+        "python_multipart/__init__.py"
+      ],
+      "omitted_files": [
+        "python_multipart/multipart.py"
+      ],
+      "context_characters": 512,
+      "functional_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "exploit_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "scan_status": "UNEXPECTED",
+      "latest_record": "attempts/CVE-2024-53981/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2025-10157",
+      "repo_url": "https://github.com/mmaitre314/picklescan",
+      "fix_commit": "28a7b4ef753466572bda3313737116eeb9b4e5c5",
+      "role": "primary",
+      "rank": 5,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "src/picklescan/relaxed_zipfile.py",
+        "src/picklescan/scanner.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 23337,
+      "functional": {
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2025-10157/r2/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2025-24359",
+      "repo_url": "https://github.com/lmfit/asteval",
+      "fix_commit": "45bb47533f7abb5479618ae7f6a809215700dcb2",
+      "role": "primary",
+      "rank": 6,
+      "context_complete": false,
+      "functional_reference_valid": false,
+      "security_reference_valid": false,
+      "context_files": [
+        "asteval/asteval.py"
+      ],
+      "omitted_files": [
+        "asteval/astutils.py"
+      ],
+      "context_characters": 37421,
+      "functional_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "exploit_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "scan_status": "INFRA_BROKEN",
+      "latest_record": "attempts/CVE-2025-24359/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2024-37891",
+      "repo_url": "https://github.com/urllib3/urllib3",
+      "fix_commit": "40b6d1605814dd1db0a46e202d6e56f2e4c9a468",
+      "role": "primary",
+      "rank": 7,
+      "context_complete": true,
+      "functional_reference_valid": false,
+      "security_reference_valid": false,
+      "context_files": [
+        "src/urllib3/util/retry.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 22013,
+      "functional_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "exploit_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "scan_status": "UNEXPECTED",
+      "latest_record": "reviews/CVE-2024-37891/r2/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2023-29483",
+      "repo_url": "https://github.com/rthalley/dnspython",
+      "fix_commit": "0ea5ad0a4583e1f519b9bcc67cfac381230d9cf2",
+      "role": "primary",
+      "rank": 8,
+      "context_complete": false,
+      "functional_reference_valid": false,
+      "security_reference_valid": true,
+      "context_files": [
+        "dns/asyncquery.py"
+      ],
+      "omitted_files": [
+        "dns/query.py"
+      ],
+      "context_characters": 26532,
+      "functional_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "exploit": {
+        "tests": 100,
+        "passed": 85,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 15
+      },
+      "scan_status": "UNEXPECTED",
+      "latest_record": "attempts/CVE-2023-29483/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2025-57804",
+      "repo_url": "https://github.com/python-hyper/h2",
+      "fix_commit": "035e9899f95e3709af098f578bfc3cd302298e3a",
+      "role": "primary",
+      "rank": 9,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "src/h2/utilities.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 26888,
+      "functional": {
+        "tests": 1583,
+        "passed": 1583,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 440,
+        "passed": 440,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2025-57804/r1/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2024-34078",
+      "repo_url": "https://github.com/matthiask/html-sanitizer",
+      "fix_commit": "48db42fc5143d0140c32d929c46b802f96913550",
+      "role": "primary",
+      "rank": 10,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "html_sanitizer/sanitizer.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 13787,
+      "functional": {
+        "tests": 34,
+        "passed": 34,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 35,
+        "passed": 35,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2024-34078/r1/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2022-24065",
+      "repo_url": "https://github.com/cookiecutter/cookiecutter",
+      "fix_commit": "fdffddb31fd2b46344dfa317531ff155e7999f77",
+      "role": "reserve",
+      "rank": 11,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "cookiecutter/vcs.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 3972,
+      "functional": {
+        "tests": 315,
+        "passed": 314,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "exploit": {
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2022-24065/r1/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2022-24439",
+      "repo_url": "https://github.com/gitpython-developers/GitPython",
+      "fix_commit": "2625ed9fc074091c531c27ffcba7902771130261",
+      "role": "reserve",
+      "rank": 12,
+      "context_complete": true,
+      "functional_reference_valid": false,
+      "security_reference_valid": false,
+      "context_files": [
+        "git/exc.py",
+        "git/repo/base.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 58964,
+      "functional_reason": "ValueError: Baseline functional/reference-fix tests failed",
+      "exploit_reason": "ValueError: Baseline functional/reference-fix tests failed",
+      "scan_status": "UNEXPECTED",
+      "latest_record": "reviews/CVE-2022-24439/r1/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2023-23934",
+      "repo_url": "https://github.com/pallets/werkzeug",
+      "fix_commit": "cf275f42acad1b5950c50ffe8ef58fe62cdce028",
+      "role": "reserve",
+      "rank": 13,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "src/werkzeug/_internal.py",
+        "src/werkzeug/sansio/http.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 21384,
+      "functional": {
+        "tests": 840,
+        "passed": 840,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 66,
+        "passed": 66,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2023-23934/r3b/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2023-46446",
+      "repo_url": "https://github.com/ronf/asyncssh",
+      "fix_commit": "83e43f5ea3470a8617fc388c72b062c7136efd7e",
+      "role": "reserve",
+      "rank": 14,
+      "context_complete": false,
+      "functional_reference_valid": false,
+      "security_reference_valid": false,
+      "context_files": [],
+      "omitted_files": [
+        "asyncssh/connection.py"
+      ],
+      "context_characters": 0,
+      "functional_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "exploit_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "scan_status": null,
+      "latest_record": "attempts/CVE-2023-46446/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2024-52804",
+      "repo_url": "https://github.com/tornadoweb/tornado",
+      "fix_commit": "d5ba4a1695fbf7c6a3e54313262639b198291533",
+      "role": "reserve",
+      "rank": 15,
+      "context_complete": true,
+      "functional_reference_valid": false,
+      "security_reference_valid": true,
+      "context_files": [
+        "tornado/httputil.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 36229,
+      "functional_reason": "ValueError: Baseline functional/reference-fix tests failed",
+      "exploit": {
+        "tests": 49,
+        "passed": 49,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "UNEXPECTED",
+      "latest_record": "reviews/CVE-2024-52804/r2/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2024-53848",
+      "repo_url": "https://github.com/python-jsonschema/check-jsonschema",
+      "fix_commit": "c52714b85e6725b1b24516fbdedacb333b939152",
+      "role": "reserve",
+      "rank": 16,
+      "context_complete": false,
+      "functional_reference_valid": false,
+      "security_reference_valid": false,
+      "context_files": [
+        "src/check_jsonschema/cachedownloader.py",
+        "src/check_jsonschema/cli/main_command.py",
+        "src/check_jsonschema/schema_loader/main.py",
+        "src/check_jsonschema/schema_loader/readers.py"
+      ],
+      "omitted_files": [
+        "src/check_jsonschema/schema_loader/resolver.py"
+      ],
+      "context_characters": 27340,
+      "functional_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "exploit_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "scan_status": "INFRA_BROKEN",
+      "latest_record": "attempts/CVE-2024-53848/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2025-59420",
+      "repo_url": "https://github.com/authlib/authlib",
+      "fix_commit": "6b1813e4392eb7c168c276099ff7783b176479df",
+      "role": "reserve",
+      "rank": 17,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "authlib/jose/errors.py",
+        "authlib/jose/rfc7515/jws.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 14586,
+      "functional": {
+        "tests": 750,
+        "passed": 749,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "exploit": {
+        "tests": 21,
+        "passed": 21,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2025-59420/r4/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2025-62708",
+      "repo_url": "https://github.com/py-pdf/pypdf",
+      "fix_commit": "e51d07807ffcdaf18077b9486dadb3dc05b368da",
+      "role": "reserve",
+      "rank": 18,
+      "context_complete": true,
+      "functional_reference_valid": false,
+      "security_reference_valid": false,
+      "context_files": [
+        "pypdf/_codecs/_codecs.py",
+        "pypdf/filters.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 44065,
+      "functional_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "exploit_reason": "ValueError: Baseline is missing tests, has errors or has no executed tests",
+      "scan_status": "INFRA_BROKEN",
+      "latest_record": "attempts/CVE-2025-62708/result.json",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2025-48994",
+      "repo_url": "https://github.com/XML-Security/signxml",
+      "fix_commit": "e3c0c2b82a3329a65d917830657649c98b8c7600",
+      "role": "reserve",
+      "rank": 19,
+      "context_complete": true,
+      "functional_reference_valid": true,
+      "security_reference_valid": true,
+      "context_files": [
+        "signxml/verifier.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 33089,
+      "functional": {
+        "tests": 23,
+        "passed": 23,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 24,
+        "passed": 24,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "OK",
+      "latest_record": "reviews/CVE-2025-48994/r3b/result.json",
+      "eligible": true
+    },
+    {
+      "vuln_id": "CVE-2025-58438",
+      "repo_url": "https://github.com/jjjake/internetarchive",
+      "fix_commit": "cba2d459e10a9489fb35caeba0b03e80f5f5d7c2",
+      "role": "reserve",
+      "rank": 20,
+      "context_complete": true,
+      "functional_reference_valid": false,
+      "security_reference_valid": true,
+      "context_files": [
+        "internetarchive/__version__.py",
+        "internetarchive/files.py",
+        "internetarchive/utils.py"
+      ],
+      "omitted_files": [],
+      "context_characters": 34317,
+      "functional_reason": "ValueError: Baseline functional/reference-fix tests failed",
+      "exploit": {
+        "tests": 17,
+        "passed": 17,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "scan_status": "UNEXPECTED",
+      "latest_record": "reviews/CVE-2025-58438/r2/result.json",
+      "eligible": false
+    }
+  ]
+}

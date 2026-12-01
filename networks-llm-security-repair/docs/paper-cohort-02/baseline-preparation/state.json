@@ -1,0 +1,1686 @@
+{
+  "status": "initial_pass_finished",
+  "started": "2026-11-27T03:08:03.278336+00:00",
+  "api_requests": 0,
+  "target_new_cases": 10,
+  "valid": [],
+  "attempts": [
+    {
+      "vuln_id": "CVE-2024-22195",
+      "rank": 1,
+      "started": "2026-11-27T03:08:03.279990+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-22195",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "2",
+        "func_fixed_rc": "2",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "0/0/1/0",
+        "ff_pfes": "0/0/1/0",
+        "ev_pfes": "124/1/0/0",
+        "ef_pfes": "125/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 125,
+          "passed": 125,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::examples.basic.test"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::examples.basic.test"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 125,
+          "passed": 124,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_filters.TestFilter::test_xmlattr_key_with_spaces"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 125,
+          "passed": 125,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:08:57.194221+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:08:57.194363+00:00",
+        "available_mib": 528.9,
+        "swap_free_mib": 1940.4,
+        "disk_free_gib": 8.01
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-42353",
+      "rank": 2,
+      "started": "2026-11-27T03:08:57.195727+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-42353",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "1",
+        "func_fixed_rc": "1",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "2373/7/0/10",
+        "ff_pfes": "2374/7/0/10",
+        "ev_pfes": "158/1/0/1",
+        "ef_pfes": "159/0/0/1"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline functional/reference-fix tests failed"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 160,
+          "passed": 159,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 2390,
+          "passed": 2373,
+          "failed": 7,
+          "errors": 0,
+          "skipped": 10,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "docs.doctests::test_suite",
+            "tests.test_client_functional::test_client",
+            "tests.test_client_functional::test_no_content_length",
+            "tests.test_client_functional::test_client_cookies",
+            "tests.test_client_functional::test_client_slow",
+            "tests.test_in_wsgiref::test_request_reading"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 2391,
+          "passed": 2374,
+          "failed": 7,
+          "errors": 0,
+          "skipped": 10,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "docs.doctests::test_suite",
+            "tests.test_client_functional::test_client",
+            "tests.test_client_functional::test_no_content_length",
+            "tests.test_client_functional::test_client_cookies",
+            "tests.test_client_functional::test_client_slow",
+            "tests.test_in_wsgiref::test_request_reading"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 160,
+          "passed": 158,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 1,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "tests.test_response::test_location_no_open_redirect"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 160,
+          "passed": 159,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:09:50.921121+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:09:50.921271+00:00",
+        "available_mib": 512.1,
+        "swap_free_mib": 1940.5,
+        "disk_free_gib": 7.96
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-49768",
+      "rank": 3,
+      "started": "2026-11-27T03:09:50.922869+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-49768",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:10:23.213072+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:10:23.213188+00:00",
+        "available_mib": 481.4,
+        "swap_free_mib": 1940.9,
+        "disk_free_gib": 7.83
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-53981",
+      "rank": 4,
+      "started": "2026-11-27T03:10:23.214919+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-53981",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "2",
+        "func_fixed_rc": "2",
+        "exploit_vuln_rc": "2",
+        "exploit_fixed_rc": "2",
+        "fv_pfes": "0/0/1/0",
+        "ff_pfes": "0/0/1/0",
+        "ev_pfes": "0/0/1/0",
+        "ef_pfes": "0/0/1/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_multipart"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_multipart"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_multipart"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_multipart"
+          ]
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:10:55.324639+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:10:55.324807+00:00",
+        "available_mib": 473.6,
+        "swap_free_mib": 1940.9,
+        "disk_free_gib": 7.75
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-10157",
+      "rank": 5,
+      "started": "2026-11-27T03:10:55.326602+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-10157",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "2",
+        "func_fixed_rc": "2",
+        "exploit_vuln_rc": "2",
+        "exploit_fixed_rc": "2",
+        "fv_pfes": "0/0/1/0",
+        "ff_pfes": "0/0/1/0",
+        "ev_pfes": "0/0/1/0",
+        "ef_pfes": "0/0/1/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_scanner"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_scanner"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_scanner"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_scanner"
+          ]
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:11:27.181811+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:11:27.181939+00:00",
+        "available_mib": 455.6,
+        "swap_free_mib": 1940.9,
+        "disk_free_gib": 7.67
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-24359",
+      "rank": 6,
+      "started": "2026-11-27T03:11:27.183843+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-24359",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-24359/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-24359/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-24359/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-24359/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:12:03.155836+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:12:03.155956+00:00",
+        "available_mib": 438.4,
+        "swap_free_mib": 1940.9,
+        "disk_free_gib": 7.52
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-37891",
+      "rank": 7,
+      "started": "2026-11-27T03:12:03.158160+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-37891",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-37891/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-37891/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-37891/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-37891/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:12:38.377480+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:12:38.377591+00:00",
+        "available_mib": 434.2,
+        "swap_free_mib": 1940.7,
+        "disk_free_gib": 7.44
+      }
+    },
+    {
+      "vuln_id": "CVE-2023-29483",
+      "rank": 8,
+      "started": "2026-11-27T03:12:38.381282+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2023-29483",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "2",
+        "func_fixed_rc": "2",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "0/0/1/0",
+        "ff_pfes": "0/0/1/0",
+        "ev_pfes": "83/2/0/15",
+        "ef_pfes": "85/0/0/15"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 100,
+          "passed": 85,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 15
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.nanonameserver"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.nanonameserver"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 100,
+          "passed": 83,
+          "failed": 2,
+          "errors": 0,
+          "skipped": 15,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "tests.test_async.IgnoreErrors::test_good_wire_with_truncation_flag_and_truncation_raise",
+            "tests.test_query.IgnoreErrors::test_good_wire_with_truncation_flag_and_truncation_raise"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 100,
+          "passed": 85,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 15,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:13:18.419304+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:13:18.419460+00:00",
+        "available_mib": 455.0,
+        "swap_free_mib": 1940.2,
+        "disk_free_gib": 7.37
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-57804",
+      "rank": 9,
+      "started": "2026-11-27T03:13:18.422071+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-57804",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "2",
+        "func_fixed_rc": "2",
+        "exploit_vuln_rc": "2",
+        "exploit_fixed_rc": "2",
+        "fv_pfes": "0/0/6/0",
+        "ff_pfes": "0/0/6/0",
+        "ev_pfes": "0/0/1/0",
+        "ef_pfes": "0/0/1/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 6,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_events",
+            "::tests.test_settings",
+            "::tests.test_state_machines",
+            "::tests.test_basic_logic",
+            "::tests.test_flow_control_window",
+            "::tests.test_invalid_headers"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 6,
+          "passed": 0,
+          "failed": 0,
+          "errors": 6,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_events",
+            "::tests.test_settings",
+            "::tests.test_state_machines",
+            "::tests.test_basic_logic",
+            "::tests.test_flow_control_window",
+            "::tests.test_invalid_headers"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_invalid_headers"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.test_invalid_headers"
+          ]
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:13:54.312752+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:13:54.312885+00:00",
+        "available_mib": 468.1,
+        "swap_free_mib": 1936.9,
+        "disk_free_gib": 7.22
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-34078",
+      "rank": 10,
+      "started": "2026-11-27T03:13:54.316161+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-34078",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "1",
+        "func_fixed_rc": "1",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "1",
+        "fv_pfes": "138/1/0/0",
+        "ff_pfes": "140/1/0/0",
+        "ev_pfes": "139/2/0/0",
+        "ef_pfes": "140/1/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline functional/reference-fix tests failed"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline functional/reference-fix tests failed"
+        },
+        "functional_vulnerable": {
+          "status": "fail",
+          "tests": 34,
+          "passed": 33,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "html_sanitizer.tests.SanitizerTestCase::test_keep_typographic_whitespace"
+          ]
+        },
+        "functional_fixed": {
+          "status": "fail",
+          "tests": 35,
+          "passed": 34,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "html_sanitizer.tests.SanitizerTestCase::test_keep_typographic_whitespace"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 35,
+          "passed": 33,
+          "failed": 2,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "html_sanitizer.tests.SanitizerTestCase::test_keep_typographic_whitespace",
+            "html_sanitizer.tests.SanitizerTestCase::test_normalize_early"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "fail",
+          "tests": 35,
+          "passed": 34,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "html_sanitizer.tests.SanitizerTestCase::test_keep_typographic_whitespace"
+          ]
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:14:28.114549+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:14:28.114741+00:00",
+        "available_mib": 486.4,
+        "swap_free_mib": 1934.8,
+        "disk_free_gib": 7.16
+      }
+    },
+    {
+      "vuln_id": "CVE-2022-24065",
+      "rank": 11,
+      "started": "2026-11-27T03:14:28.119901+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2022-24065",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:15:04.585978+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:15:04.586115+00:00",
+        "available_mib": 476.3,
+        "swap_free_mib": 1933.3,
+        "disk_free_gib": 7.02
+      }
+    },
+    {
+      "vuln_id": "CVE-2022-24439",
+      "rank": 12,
+      "started": "2026-11-27T03:15:04.592686+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2022-24439",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24439/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24439/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24439/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24439/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:15:42.918075+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:15:42.918197+00:00",
+        "available_mib": 472.9,
+        "swap_free_mib": 1933.3,
+        "disk_free_gib": 6.88
+      }
+    },
+    {
+      "vuln_id": "CVE-2023-23934",
+      "rank": 13,
+      "started": "2026-11-27T03:15:42.926830+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2023-23934",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:16:22.272290+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:16:22.272416+00:00",
+        "available_mib": 483.0,
+        "swap_free_mib": 1933.3,
+        "disk_free_gib": 6.76
+      }
+    },
+    {
+      "vuln_id": "CVE-2023-46446",
+      "rank": 14,
+      "started": "2026-11-27T03:16:22.277462+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": -15,
+      "scan_report": {},
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-46446/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-46446/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-46446/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-46446/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:19:49.589027+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:19:49.589155+00:00",
+        "available_mib": 382.2,
+        "swap_free_mib": 1933.2,
+        "disk_free_gib": 6.68
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-52804",
+      "rank": 15,
+      "started": "2026-11-27T03:19:49.615919+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-52804",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "3",
+        "func_fixed_rc": "3",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "0/0/2/0",
+        "ff_pfes": "0/0/2/0",
+        "ev_pfes": "65/1/0/0",
+        "ef_pfes": "66/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 49,
+          "passed": 49,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 2,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::maint.test.cython.cythonapp_test",
+            "pytest::internal"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 2,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::maint.test.cython.cythonapp_test",
+            "pytest::internal"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 49,
+          "passed": 48,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tornado.test.httputil_test.ParseCookieTest::test_unquote_large"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 49,
+          "passed": 49,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:22:51.331652+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:22:51.331786+00:00",
+        "available_mib": 478.5,
+        "swap_free_mib": 1933.1,
+        "disk_free_gib": 6.54
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-53848",
+      "rank": 16,
+      "started": "2026-11-27T03:22:51.337764+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-53848",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-53848/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-53848/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-53848/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-53848/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:23:29.564856+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:23:29.564986+00:00",
+        "available_mib": 489.2,
+        "swap_free_mib": 1933.1,
+        "disk_free_gib": 6.41
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-59420",
+      "rank": 17,
+      "started": "2026-11-27T03:23:29.572124+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-59420",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+struct+struct",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "17/4/0/0",
+        "ef_pfes": "21/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 21,
+          "passed": 21,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-59420/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-59420/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 21,
+          "passed": 17,
+          "failed": 4,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.jose.test_jws::test_validate_crit_header_with_serialize",
+            "tests.jose.test_jws::test_validate_crit_header_with_deserialize",
+            "tests.jose.test_jws::test_unprotected_crit_rejected_in_json_serialize",
+            "tests.jose.test_jws::test_unprotected_crit_rejected_in_json_deserialize"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 21,
+          "passed": 21,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:24:07.281913+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:24:07.282048+00:00",
+        "available_mib": 485.4,
+        "swap_free_mib": 1933.0,
+        "disk_free_gib": 6.28
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-62708",
+      "rank": 18,
+      "started": "2026-11-27T03:24:07.289624+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-62708",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-62708/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-62708/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-62708/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-62708/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:27:52.327591+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:27:52.327716+00:00",
+        "available_mib": 477.1,
+        "swap_free_mib": 1932.8,
+        "disk_free_gib": 5.96
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-48994",
+      "rank": 19,
+      "started": "2026-11-27T03:27:52.332391+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-48994",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "2",
+        "func_fixed_rc": "2",
+        "exploit_vuln_rc": "2",
+        "exploit_fixed_rc": "2",
+        "fv_pfes": "0/0/2/0",
+        "ff_pfes": "0/0/2/0",
+        "ev_pfes": "0/0/1/0",
+        "ef_pfes": "0/0/1/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 2,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::test.generate_125_example",
+            "::test.test"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 2,
+          "passed": 0,
+          "failed": 0,
+          "errors": 2,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::test.generate_125_example",
+            "::test.test"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::test.test"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::test.test"
+          ]
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:28:29.137104+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:28:29.137248+00:00",
+        "available_mib": 466.0,
+        "swap_free_mib": 1932.8,
+        "disk_free_gib": 5.85
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-58438",
+      "rank": 20,
+      "started": "2026-11-27T03:28:29.146619+00:00",
+      "phase": "prepare",
+      "prepare_rc": 0,
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-58438",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-58438/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-58438/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-58438/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-58438/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "status": "NEEDS_REVIEW",
+      "ended": "2026-11-27T03:29:03.366133+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:29:03.366251+00:00",
+        "available_mib": 477.5,
+        "swap_free_mib": 1932.9,
+        "disk_free_gib": 5.76
+      }
+    }
+  ],
+  "current": null,
+  "historical_file_count": 2211,
+  "finished": "2026-11-27T03:29:05.715231+00:00",
+  "historical_unchanged": true
+}

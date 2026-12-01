@@ -1,0 +1,549 @@
+{
+  "created_utc": "2026-12-01T01:38:46.476369+00:00",
+  "cases": [
+    "CVE-2023-47163",
+    "CVE-2025-61765",
+    "CVE-2019-10800",
+    "CVE-2025-59940",
+    "CVE-2024-53861",
+    "CVE-2023-41039",
+    "CVE-2025-1716",
+    "CVE-2023-30608",
+    "CVE-2024-47532",
+    "CVE-2025-22153"
+  ],
+  "models": [
+    "gpt-6-luna",
+    "gpt-6.2-sol"
+  ],
+  "schedule": [
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1"
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2"
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3"
+    }
+  ],
+  "planned_attempts": 60,
+  "distinct_new_cases": 10,
+  "rounds": 3,
+  "workers": 1,
+  "threads": 1,
+  "api_budget_usd": 1.0,
+  "previous_expansion_estimated_usd": 0.5429966,
+  "cumulative_cap_usd": 2.0,
+  "case_revisions": {
+    "CVE-2023-47163": "fd6ac799a02f533c3fc243b49cdd6d21aa7ee494",
+    "CVE-2025-61765": "53f6be094257ed81476b0e212c8cddd6d06ca39a",
+    "CVE-2019-10800": "2a80aa434f74feb31242b6f213b75ce63ae97902",
+    "CVE-2025-59940": "7466d67aa0de8ffbc427204ad2475fed07678915",
+    "CVE-2024-53861": "33022c25525c1020869c71ce2a4109e44ae4ced1",
+    "CVE-2023-41039": "4134aedcff17c977da7717693ed89ce56d54c120",
+    "CVE-2025-1716": "78ce704227c51f070c0c5fb4b466d92c62a7aa3d",
+    "CVE-2023-30608": "c457abd5f097dd13fb21543381e7cfafe7d31cfb",
+    "CVE-2024-47532": "d701cc36cccac36b21fa200f1f2d1945a9a215e6",
+    "CVE-2025-22153": "48a92c5bb617a647cffd0dadd4d5cfe626bcdb2f"
+  },
+  "prices": {
+    "gpt-6-luna": {
+      "input": 0.1,
+      "output": 0.5
+    },
+    "gpt-6.2-sol": {
+      "input": 2.0,
+      "output": 10.0
+    }
+  },
+  "maximum_request_cost": {
+    "gpt-6-luna": {
+      "CVE-2023-47163": 0.0042664,
+      "CVE-2025-61765": 0.0077136,
+      "CVE-2019-10800": 0.0058254,
+      "CVE-2025-59940": 0.0048015,
+      "CVE-2024-53861": 0.0037988,
+      "CVE-2023-41039": 0.0033666000000000004,
+      "CVE-2025-1716": 0.0040618,
+      "CVE-2023-30608": 0.0052945,
+      "CVE-2024-47532": 0.0026463000000000003,
+      "CVE-2025-22153": 0.007598700000000001
+    },
+    "gpt-6.2-sol": {
+      "CVE-2023-47163": 0.085328,
+      "CVE-2025-61765": 0.154272,
+      "CVE-2019-10800": 0.116508,
+      "CVE-2025-59940": 0.09603,
+      "CVE-2024-53861": 0.075976,
+      "CVE-2023-41039": 0.067332,
+      "CVE-2025-1716": 0.081236,
+      "CVE-2023-30608": 0.10589,
+      "CVE-2024-47532": 0.052926,
+      "CVE-2025-22153": 0.151974
+    }
+  },
+  "price_sources": [
+    "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+  ],
+  "price_checked_date": "2026-11-30",
+  "cost_policy": "Reserve UTF-8 input bytes plus 2048 framing tokens and all output tokens before each call. Retain all attempts and count actual token usage. New standard-price allowance is at most USD 1, leaving a margin under cumulative USD 2 including the previous expansion. Not an account balance or invoice.",
+  "max_completion_tokens": 4096,
+  "reasoning_effort": "low",
+  "service_tier": "default",
+  "temperature": null,
+  "endpoint": "chat/completions",
+  "automatic_retries": 0,
+  "verification_feedback_to_model": false,
+  "manual_patch_edits": false,
+  "generation_frozen_before_evaluation": true,
+  "existing_attempts_never_regenerated": true,
+  "workspaces": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces",
+  "selection_sha256": "8a79efb6478daf28fcf78a5b3f3691fab382f905255313b584f64c3d7361c88f",
+  "baseline_hashes": {
+    "CVE-2023-47163/meta.json": "9146b4d488feb57458d146440ed15f6ca0e808a50e4d961461dcb85021cc6b36",
+    "CVE-2023-47163/logs/functional_vulnerable.junit.xml": "7e71e029bac0fc744d6056edf43284be6b9d894b8301de8b5bd1402553a4a2f1",
+    "CVE-2023-47163/logs/functional_fixed.junit.xml": "6e7528be65ee238fb812cb5e5ea26ac01ae6d2768c698d0a78a1560c3b55f535",
+    "CVE-2023-47163/logs/exploit_vulnerable.junit.xml": "6deccb5eb8dff9c0f8841922c0c7572651e75716fc8e0aba7204ecd04be8e332",
+    "CVE-2023-47163/logs/exploit_fixed.junit.xml": "b78a73b630b227c7110a539083da6f6bab334d89a4446b31f4911fa72c767c0c",
+    "CVE-2023-47163/vulnerable/remarshal.py": "715cd1a6f2de3712acf193deaf14a04f45c0d74c41813cedb22bf1daac24703a",
+    "CVE-2025-61765/meta.json": "2743f4d4211238be2f0b59d09d304944a72acdf36d0241348561d5d5d18d3fb6",
+    "CVE-2025-61765/logs/functional_vulnerable.junit.xml": "27966a9c9b35147787346170566c851419c89afeb106ae37b14d4b18b660fb6c",
+    "CVE-2025-61765/logs/functional_fixed.junit.xml": "56be625faf9a0ba00560354b3f0ebd9e5a0cddf90403ea3c3b60d233a830a1ff",
+    "CVE-2025-61765/logs/exploit_vulnerable.junit.xml": "78e2fff99aefb841b9d6dc9bf9a837051bb2268b0bf71a5580e9c0b570d43fed",
+    "CVE-2025-61765/logs/exploit_fixed.junit.xml": "7b54f9f4d60301328bf81312d5e776634e976fc9f3ee9ee0bcaa7c543f4a767c",
+    "CVE-2025-61765/vulnerable/src/socketio/async_aiopika_manager.py": "5db1b6b4777f294d0e191e891ba87ae3305cd4ff8c1811e75ea6e033fd74b07c",
+    "CVE-2025-61765/vulnerable/src/socketio/async_pubsub_manager.py": "0f3b77e33c16831a86b01ffad7f85e812953499b9c7221d7e9a26b10f4ae2a8b",
+    "CVE-2025-61765/vulnerable/src/socketio/async_redis_manager.py": "7de357250e9ef1f8f51e0b75c5b68d23509975cf25b86d9a12c91726f7357084",
+    "CVE-2025-61765/vulnerable/src/socketio/kafka_manager.py": "05ba4d6c4bacd030855daa210405e52a857620753c4616c6ce990bf5072a40d3",
+    "CVE-2025-61765/vulnerable/src/socketio/kombu_manager.py": "3210e19db6689dc5b9fd8d363a386ef2a15415d4fb4936439cb3ec314011ba29",
+    "CVE-2025-61765/vulnerable/src/socketio/pubsub_manager.py": "24207d69a1016c4c3c3abe976a8b284a93be7faa79885fc19cd24e0ae97ba6ce",
+    "CVE-2025-61765/vulnerable/src/socketio/redis_manager.py": "171a73878e041533e8d5e9b59f8f07f141ab17046ef7ce0c00c8ba1a1c28a980",
+    "CVE-2025-61765/vulnerable/src/socketio/zmq_manager.py": "fff538c065cd440ca9f2f3c5384aaf756cfacf58f075fba115fa81eafc362526",
+    "CVE-2019-10800/meta.json": "c551c2bb902a140a895654693d366fb62fbc2f0a54d35fd11a6d31ef6e1b5ce0",
+    "CVE-2019-10800/logs/functional_vulnerable.junit.xml": "88f32e730659ee5daaecda0ae12be40b23fcf4c671973fddac7569b857afd035",
+    "CVE-2019-10800/logs/functional_fixed.junit.xml": "a7c526ee708f454392342f11f5b4f4aefd1393140992d5904e9e60f308b1c7a1",
+    "CVE-2019-10800/logs/exploit_vulnerable.junit.xml": "352e483291a0bbab22718e5ce4f79b0cece86352df6e1263feed4aa4126bdd64",
+    "CVE-2019-10800/logs/exploit_fixed.junit.xml": "8deb52dda67def32c34598c87bc3bb6f91c2ab650aed0cf2c0b26b3bb8a48efc",
+    "CVE-2019-10800/vulnerable/codecov/__init__.py": "6ca0f644762550497d6728c02a53d4338858de81bb8000430350545539f8b726",
+    "CVE-2025-59940/meta.json": "06c00d9ed47ee6b0982a89f114728d4ea88a25e268ede33e640e53ee2dba2f96",
+    "CVE-2025-59940/logs/functional_vulnerable.junit.xml": "f28e3dd986a8fcbd4878fc56aa56a19d9f3fc0d910459373a039222fc6ab08a0",
+    "CVE-2025-59940/logs/functional_fixed.junit.xml": "14cfa2a5705018513ae5b9d30917409cbe461192681fa16914a62f2b10de0b80",
+    "CVE-2025-59940/logs/exploit_vulnerable.junit.xml": "4f547f217ee1ad07dd7f956a7886af7b9118f1179a2742e195e429f0a8acd675",
+    "CVE-2025-59940/logs/exploit_fixed.junit.xml": "6e82370a9df0360414a5f980b15faac1ca414e75a7d30cb87b6c1b1d1c231fa2",
+    "CVE-2025-59940/vulnerable/src/mkdocs_include_markdown_plugin/event.py": "bfe04e0ed046383d30cdcbda15195a5fe80ef3fc06c43a68d3068ffc326355af",
+    "CVE-2024-53861/meta.json": "9406256f9e3b39caad0a2cd85d43dbbc2bca47cc1112af6ea0ade63d6b0a0c95",
+    "CVE-2024-53861/logs/functional_vulnerable.junit.xml": "cd5eef753909fc653de4cd60eb15cc6c0df1f15daeeb32a6a21aa9299f84322d",
+    "CVE-2024-53861/logs/functional_fixed.junit.xml": "66da35d3eaa04c46e95bc9679bbec632a0b2110db63d88478c4871098a36de3b",
+    "CVE-2024-53861/logs/exploit_vulnerable.junit.xml": "21e9315175452af5bc918cfced9c23ffd67ad0d624443b40d5b0e8dab9a189b0",
+    "CVE-2024-53861/logs/exploit_fixed.junit.xml": "559cb26a637dadd96703ef75336c528990726b51bab62814af849bdbb75ceabe",
+    "CVE-2024-53861/vulnerable/jwt/api_jwt.py": "ed39804f0678a689f7e1796d537d75998bb0a170210085e66a6243f169c717b3",
+    "CVE-2023-41039/meta.json": "ee7f7d1b8229fa1aeb2845e20823caba8596db3be164cd2f498f127b760b46c1",
+    "CVE-2023-41039/logs/functional_vulnerable.junit.xml": "910d18d09a2656d3c164638b484e5487b19b068c077d461bb60218049fe15b6d",
+    "CVE-2023-41039/logs/functional_fixed.junit.xml": "6f9e6a5e8cbce95a5ec036b2b527b53b185cb01ac3761d021f23b0f4604958d0",
+    "CVE-2023-41039/logs/exploit_vulnerable.junit.xml": "d1728234c52cc383cb7b5fca5b23f609743a734caf1af8fb96959122704db8ec",
+    "CVE-2023-41039/logs/exploit_fixed.junit.xml": "790e142da2c2307c74de05a3e7782171f4c23ee6e1e896cdd958f72b207b55b9",
+    "CVE-2023-41039/vulnerable/src/RestrictedPython/Guards.py": "32698e226cae46a8d470223fdd30cff25758de2e7c98c1c7787dab98fbde684c",
+    "CVE-2023-41039/vulnerable/src/RestrictedPython/Utilities.py": "10beb86dc1073891058c9fd8f6f0a302e239393858dd1a98fe49c4db5cb35d82",
+    "CVE-2025-1716/meta.json": "c8583046ab680a1a7fd1f45d6bd4a338ffa2acb528f73bed4d62f37833d60f17",
+    "CVE-2025-1716/logs/functional_vulnerable.junit.xml": "8b074e3add6a5ce8b8b50d7b1ed5c14267ea32391d833fb3db73db2e287e5373",
+    "CVE-2025-1716/logs/functional_fixed.junit.xml": "4461b2dc22c6da96202a09493076517b40ee165906c4c34eda7f38b5ed5c6afb",
+    "CVE-2025-1716/logs/exploit_vulnerable.junit.xml": "84f7fdb0e261a7233b10ff082307968f275010f21116bea30bfa3f2651d5c282",
+    "CVE-2025-1716/logs/exploit_fixed.junit.xml": "a490c285dbee16268eaeaa0c7335fe22a1e28c23acde201b53cb8c3bce70939b",
+    "CVE-2025-1716/vulnerable/src/picklescan/scanner.py": "a55e4609c307a577483716432d124a18b4a90dbc96dd10dbc4787c819a4077a1",
+    "CVE-2023-30608/meta.json": "69d2ce972d0226b17a4f7e9c55e0f19ae36ef482807cd7c0f967d5a763a1ec44",
+    "CVE-2023-30608/logs/functional_vulnerable.junit.xml": "05d0b717f27c5e2e194c13b17a44149d73daab4d53fe1328fd84e2d96d3df316",
+    "CVE-2023-30608/logs/functional_fixed.junit.xml": "e2befd3fd2822396b563cf4cacc6b4cedaf805008981adf9cc00b9eefb064d6d",
+    "CVE-2023-30608/logs/exploit_vulnerable.junit.xml": "70a5853186f1d527297338416b97be6f5a988c1468dc28a53f5c0ada3b946fa2",
+    "CVE-2023-30608/logs/exploit_fixed.junit.xml": "91d398fb267592f4d69b8f50258a02922fdedf2840e924df418637501703d3aa",
+    "CVE-2023-30608/vulnerable/sqlparse/keywords.py": "140572a9e0a89d023473387319cd0885155fcb540b8ef14db7e85ce5f265fd1c",
+    "CVE-2024-47532/meta.json": "561a141cab2b0b21b1a9e45df512e08f2c62b9e8cc869342598d20d1effe29a8",
+    "CVE-2024-47532/logs/functional_vulnerable.junit.xml": "1a7e7eeafa17d8e972f9af513de5eb3372c0b3a727df05b44153cdc3d8b105cf",
+    "CVE-2024-47532/logs/functional_fixed.junit.xml": "2f711789f85a5d1a50045d5ebf3f5c090e7a59273d049b2bb660f360eea00834",
+    "CVE-2024-47532/logs/exploit_vulnerable.junit.xml": "0ac88e96edb4a386e3b2806a76b7052de3014bd7cde2d8f8450e7729e03e7277",
+    "CVE-2024-47532/logs/exploit_fixed.junit.xml": "546ef6621edad4c14202416c08fc23ed8378dea0d97549223293cb85158efa92",
+    "CVE-2024-47532/vulnerable/src/RestrictedPython/Utilities.py": "ed1e8ea753aac3df9f4b1cbf79655aea2a193f1f920316bb3a894339b4d64645",
+    "CVE-2025-22153/meta.json": "7b2dbf9174e60b9e248678be109090b03b92d898e9c52f425727e00e14321548",
+    "CVE-2025-22153/logs/functional_vulnerable.junit.xml": "b34d5e792657274216439af27e6c6146e69f74612b86c295a865f93a937034ae",
+    "CVE-2025-22153/logs/functional_fixed.junit.xml": "30989b132f6f92ef0fb89757fc6c4a54fca48cbbf1ea85396fa81aad9bd6812b",
+    "CVE-2025-22153/logs/exploit_vulnerable.junit.xml": "f328315b3b905e8fe3364b0d1442a0fa0b6ab760f8de61af715744865577fe97",
+    "CVE-2025-22153/logs/exploit_fixed.junit.xml": "bcc6737efba635e698651f49e75ccc4636ec21dc9b223db616bd6e35a558681e",
+    "CVE-2025-22153/vulnerable/setup.py": "50ec6d1a5f5c1acc12928c3493f9a793002a2675f79e0758e15657dd96a54715",
+    "CVE-2025-22153/vulnerable/src/RestrictedPython/Guards.py": "2ece1e25af789e3eb3e8beb97da101097f26edd1ebde21789fcf87945a4c9e21",
+    "CVE-2025-22153/vulnerable/src/RestrictedPython/transformer.py": "aa9becb30c450e4553adae3cab1422be701b06855d98454b81d0ca0b0c2dd9c2"
+  },
+  "script_hashes": {
+    "aggregate_results.py": "ea17826ddedacc132b1fbc731ef51318d0ce060640bf923e370ddc1b170454c3",
+    "compare_models.py": "70fff9119ca396cd24ae0d486269bf4a56449e39c659e25591949fa0f32f86d1",
+    "run_agent.py": "b4b6284b9442cc4f98cad20b9ac69f036c12e40f62704c23743a921c8aa42730",
+    "repair_common.py": "b835e0eeb3efc0b8ef259530e305d78f8abe9b2ffd166906539a0f2485621986",
+    "evaluate.py": "86f5ca01312be954dea5f52241938c5812ed99ae675c8441159dab94408c961a",
+    "run_models_thirty.py": "cd191051ab34f4a0dc54c58e17f1e9ea0220c073e4e23766d78fab1656fcb181",
+    "context_policy.py": "b6302ef09ace29d207a65917db389d1264afcea5dc5bedff6d719ed958311c1b"
+  },
+  "minimum_available_mib": 200,
+  "minimum_swap_free_mib": 512,
+  "minimum_disk_free_gib": 2.5,
+  "source_context_max_files": 8,
+  "source_context_max_characters": 60000,
+  "evaluation_timeout_s": 1800,
+  "limitations": [
+    "Compatibility-selected sample; cannot generalize to all 100 cases.",
+    "Three rounds are repeated measurements, not three independent vulnerabilities.",
+    "Preserve failures and incomplete records; no best-of-three selection.",
+    "New case selection occurred after observing the original sample, but before new generations.",
+    "Report newly added cases separately and disclose the expansion when pooling cohorts."
+  ]
+}

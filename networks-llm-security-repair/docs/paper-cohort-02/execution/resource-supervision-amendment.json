@@ -1,0 +1,11 @@
+{
+  "reason": "Initial resource guard stopped before any generation. Add waiting supervisor without changing frozen worker, prompts, cases, model settings, or budget.",
+  "paid_attempts_before_amendment": 0,
+  "protocol_sha256": "9bab7a13894e57e170ef4c6193947ff0a9bfd637292e51d1f9a366ad749c2d62",
+  "additional_scripts": {
+    "supervise_new_models.py": "8bd36dc31f8ec9ad8e2aaffb62f5df3c05f2b546eb3b17959e5372ed02d110f3",
+    "launch_new_models_v2.py": "882a22a7ac3647198d05f5b82a40b784db1692fa89d5defa9128b9fab4293cd7"
+  },
+  "no_api_error_retries": true,
+  "no_credential_persistence": true
+}

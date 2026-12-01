@@ -1,0 +1,554 @@
+{
+  "planned_attempts": 60,
+  "generation_records": 60,
+  "evaluation_records": 60,
+  "unique_response_ids": 60,
+  "estimated_api_cost_usd": 0.5163810999999999,
+  "previous_expansion_estimated_usd": 0.5429966,
+  "cumulative_expansions_estimated_usd": 1.0593777,
+  "new_allowance_usd": 1.0,
+  "cumulative_cap_usd": 2.0,
+  "note": "Standard-token estimate, not an invoice or account balance; unknown usage conservatively reserved at maximum request estimate.",
+  "per_attempt": [
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.013646
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0008633
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0017718
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.032646
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.021756
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0012773
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0008208
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.012376
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.008064
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0007757
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.00041660000000000004
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.009632
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.01125
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.000739
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0011789
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.018498
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.004856
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0004983
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "campaign": "luna-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0018585
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6.2-sol",
+      "repetition": 1,
+      "campaign": "sol62-new-ten-rep1",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.02669
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0009662999999999999
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.012456
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.033476
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0019668
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0011603000000000002
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.023516
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.012926
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0008332999999999999
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0008877000000000001
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.008064
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.010122
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0005146
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.000974
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.01232
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.019988
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0011364
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0004938
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.004296
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6.2-sol",
+      "repetition": 2,
+      "campaign": "sol62-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.02633
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "campaign": "luna-new-ten-rep2",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0017195
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.014966
+    },
+    {
+      "case": "CVE-2023-47163",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0008223
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0018358
+    },
+    {
+      "case": "CVE-2025-61765",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.030776
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.019216
+    },
+    {
+      "case": "CVE-2019-10800",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0011553000000000002
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0010213
+    },
+    {
+      "case": "CVE-2025-59940",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.013306
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.008254
+    },
+    {
+      "case": "CVE-2024-53861",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0005792000000000001
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.00045660000000000004
+    },
+    {
+      "case": "CVE-2023-41039",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.009752
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.01595
+    },
+    {
+      "case": "CVE-2025-1716",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0006755
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0012994
+    },
+    {
+      "case": "CVE-2023-30608",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.020178
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.003436
+    },
+    {
+      "case": "CVE-2024-47532",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.0006808
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6-luna",
+      "repetition": 3,
+      "campaign": "luna-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.00188
+    },
+    {
+      "case": "CVE-2025-22153",
+      "model": "gpt-6.2-sol",
+      "repetition": 3,
+      "campaign": "sol62-new-ten-rep3",
+      "status": "generated",
+      "usage_known": true,
+      "estimated_usd": 0.02638
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "resource_guard",
+  "started": "2026-11-28T05:57:57.130408+00:00",
+  "current": null,
+  "attempts": [],
+  "api_requests": 0,
+  "resources": {
+    "timestamp": "2026-11-28T05:57:57.131922+00:00",
+    "available_mib": 127.1,
+    "swap_free_mib": 1510.0,
+    "disk_free_gib": 5.12
+  },
+  "finished": "2026-11-28T05:57:59.271740+00:00",
+  "historical_unchanged": true
+}

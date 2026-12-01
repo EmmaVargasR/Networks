@@ -1,0 +1,845 @@
+{
+  "status": "review_finished",
+  "started": "2026-11-27T03:29:06.537841+00:00",
+  "current": null,
+  "attempts": [
+    {
+      "vuln_id": "CVE-2024-22195",
+      "status": "NEEDS_REVIEW",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-22195",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "2",
+        "func_fixed_rc": "2",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "0/0/1/0",
+        "ff_pfes": "0/0/1/0",
+        "ev_pfes": "124/1/0/0",
+        "ef_pfes": "125/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 125,
+          "passed": 125,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::examples.basic.test"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::examples.basic.test"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 125,
+          "passed": 124,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_filters.TestFilter::test_xmlattr_key_with_spaces"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 125,
+          "passed": 125,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:29:40.800784+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:29:40.800925+00:00",
+        "available_mib": 477.5,
+        "swap_free_mib": 1940.8,
+        "disk_free_gib": 5.72
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-42353",
+      "status": "NEEDS_REVIEW",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-42353",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "1",
+        "func_fixed_rc": "1",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "2379/1/0/10",
+        "ff_pfes": "2380/1/0/10",
+        "ev_pfes": "158/1/0/1",
+        "ef_pfes": "159/0/0/1"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline functional/reference-fix tests failed"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 160,
+          "passed": 159,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 2390,
+          "passed": 2379,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 10,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "docs.doctests::test_suite"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 2391,
+          "passed": 2380,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 10,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "docs.doctests::test_suite"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 160,
+          "passed": 158,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 1,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "tests.test_response::test_location_no_open_redirect"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 160,
+          "passed": 159,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:30:40.306746+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:30:40.306897+00:00",
+        "available_mib": 479.6,
+        "swap_free_mib": 1937.3,
+        "disk_free_gib": 5.58
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-49768",
+      "status": "NEEDS_REVIEW",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-49768",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "845/0/0/8",
+        "ff_pfes": "846/0/0/8",
+        "ev_pfes": "121/1/0/0",
+        "ef_pfes": "122/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 122,
+          "passed": 122,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "Duplicate testcase identity",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "Duplicate testcase identity",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 122,
+          "passed": 121,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_channel.TestHTTPChannelLookahead::test_lookahead_bad_request_drop_extra_data"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 122,
+          "passed": 122,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:31:56.640208+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:31:56.640362+00:00",
+        "available_mib": 496.3,
+        "swap_free_mib": 1935.8,
+        "disk_free_gib": 5.61
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-10157",
+      "status": "NEEDS_REVIEW",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-10157",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "28/0/0/0",
+        "ff_pfes": "28/0/0/0",
+        "ev_pfes": "13/1/0/0",
+        "ef_pfes": "14/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 14,
+          "passed": 14,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "Duplicate testcase identity",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "Duplicate testcase identity",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 14,
+          "passed": 13,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_scanner::test_scan_file_path"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 14,
+          "passed": 14,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:32:49.156071+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:32:49.156201+00:00",
+        "available_mib": 493.0,
+        "swap_free_mib": 1933.9,
+        "disk_free_gib": 5.34
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-37891",
+      "status": "NEEDS_REVIEW",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-37891",
+        "status": "INFRA_BROKEN",
+        "verdict_src": "rc+rc+rc+rc",
+        "func_vuln_rc": "4",
+        "func_fixed_rc": "4",
+        "exploit_vuln_rc": "4",
+        "exploit_fixed_rc": "4",
+        "fv_pfes": "-",
+        "ff_pfes": "-",
+        "ev_pfes": "-",
+        "ef_pfes": "-"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-37891/logs/functional_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-37891/logs/functional_fixed.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-37891/logs/exploit_vulnerable.junit.xml'",
+          "failing_cases": []
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 0,
+          "passed": 0,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "reason": "[Errno 2] No such file or directory: '/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-37891/logs/exploit_fixed.junit.xml'",
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:33:27.399542+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:33:27.399661+00:00",
+        "available_mib": 467.1,
+        "swap_free_mib": 1933.7,
+        "disk_free_gib": 5.3
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-57804",
+      "status": "VALIDATED",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-57804",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "1583/0/0/0",
+        "ff_pfes": "1599/0/0/0",
+        "ev_pfes": "432/8/0/0",
+        "ef_pfes": "440/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": true,
+          "tests": 1583,
+          "passed": 1583,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 440,
+          "passed": 440,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "pass",
+          "tests": 1583,
+          "passed": 1583,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "pass",
+          "tests": 1599,
+          "passed": 1599,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 440,
+          "passed": 432,
+          "failed": 8,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_invalid_headers.TestInvalidFrameSequences::test_headers_event[headers14]",
+            "tests.test_invalid_headers.TestInvalidFrameSequences::test_headers_event[headers18]",
+            "tests.test_invalid_headers.TestInvalidFrameSequences::test_headers_event[headers38]",
+            "tests.test_invalid_headers.TestInvalidFrameSequences::test_headers_event[headers42]",
+            "tests.test_invalid_headers.TestInvalidFrameSequences::test_push_promise_event[headers14]",
+            "tests.test_invalid_headers.TestInvalidFrameSequences::test_push_promise_event[headers18]"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 440,
+          "passed": 440,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:34:46.466972+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:34:46.467848+00:00",
+        "available_mib": 512.5,
+        "swap_free_mib": 1934.6,
+        "disk_free_gib": 5.28
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-34078",
+      "status": "VALIDATED",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-34078",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "139/0/0/0",
+        "ff_pfes": "141/0/0/0",
+        "ev_pfes": "140/1/0/0",
+        "ef_pfes": "141/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": true,
+          "tests": 34,
+          "passed": 34,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 35,
+          "passed": 35,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "pass",
+          "tests": 34,
+          "passed": 34,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "pass",
+          "tests": 35,
+          "passed": 35,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 35,
+          "passed": 34,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "html_sanitizer.tests.SanitizerTestCase::test_normalize_early"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 35,
+          "passed": 35,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:35:22.797432+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:35:22.797559+00:00",
+        "available_mib": 478.4,
+        "swap_free_mib": 1934.5,
+        "disk_free_gib": 5.28
+      }
+    },
+    {
+      "vuln_id": "CVE-2022-24065",
+      "status": "VALIDATED",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2022-24065",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "314/0/0/1",
+        "ff_pfes": "314/0/0/1",
+        "ev_pfes": "13/1/0/0",
+        "ef_pfes": "14/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": true,
+          "tests": 315,
+          "passed": 314,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 14,
+          "passed": 14,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 315,
+          "passed": 314,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 315,
+          "passed": 314,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 1,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 14,
+          "passed": 13,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.vcs.test_clone::test_clone_should_invoke_vcs_command[hg-https://bitbucket.org/foo/bar-bar]"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 14,
+          "passed": 14,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:36:18.528135+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:36:18.528279+00:00",
+        "available_mib": 484.2,
+        "swap_free_mib": 1934.0,
+        "disk_free_gib": 5.27
+      }
+    },
+    {
+      "vuln_id": "CVE-2022-24439",
+      "status": "NEEDS_REVIEW",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2022-24439",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "1",
+        "func_fixed_rc": "1",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "1",
+        "fv_pfes": "235/10/0/1",
+        "ff_pfes": "74/10/0/1",
+        "ev_pfes": "28/10/0/0",
+        "ef_pfes": "32/10/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline functional/reference-fix tests failed"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline functional/reference-fix tests failed"
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 246,
+          "passed": 235,
+          "failed": 10,
+          "errors": 0,
+          "skipped": 1,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "test.test_base.TestBase::test_add_unicode",
+            "test.test_base.TestBase::test_object_resolution",
+            "test.test_base.TestBase::test_with_rw_remote_and_rw_repo",
+            "test.test_base.TestBase::test_with_rw_repo",
+            "test.test_commit.TestCommit::test_iteration",
+            "test.test_commit.TestCommit::test_trailers"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 85,
+          "passed": 74,
+          "failed": 10,
+          "errors": 0,
+          "skipped": 1,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "test.test_base.TestBase::test_add_unicode",
+            "test.test_base.TestBase::test_object_resolution",
+            "test.test_base.TestBase::test_with_rw_remote_and_rw_repo",
+            "test.test_base.TestBase::test_with_rw_repo",
+            "test.test_clone.TestClone::test_checkout_in_non_empty_dir",
+            "test.test_commit.TestCommit::test_iteration"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 38,
+          "passed": 28,
+          "failed": 10,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "test.test_repo.TestRepo::test_clone_command_injection",
+            "test.test_repo.TestRepo::test_clone_from_allow_unsafe",
+            "test.test_repo.TestRepo::test_clone_from_command_injection",
+            "test.test_repo.TestRepo::test_clone_from_forbids_helper_urls_by_default",
+            "test.test_repo.TestRepo::test_clone_from_with_path_contains_unicode",
+            "test.test_repo.TestRepo::test_file_handle_leaks"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "fail",
+          "tests": 42,
+          "passed": 32,
+          "failed": 10,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "test.test_repo.TestRepo::test_clone_command_injection",
+            "test.test_repo.TestRepo::test_clone_from_allow_unsafe",
+            "test.test_repo.TestRepo::test_clone_from_command_injection",
+            "test.test_repo.TestRepo::test_clone_from_with_path_contains_unicode",
+            "test.test_repo.TestRepo::test_file_handle_leaks",
+            "test.test_repo.TestRepo::test_git_file"
+          ]
+        }
+      },
+      "finished": "2026-11-27T03:37:27.174851+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:37:27.175001+00:00",
+        "available_mib": 456.3,
+        "swap_free_mib": 1933.2,
+        "disk_free_gib": 5.26
+      }
+    },
+    {
+      "vuln_id": "CVE-2023-23934",
+      "status": "NEEDS_REVIEW",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2023-23934",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "2",
+        "func_fixed_rc": "2",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "0/0/1/0",
+        "ff_pfes": "0/0/1/0",
+        "ev_pfes": "65/1/0/0",
+        "ef_pfes": "66/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline is missing tests, has errors or has no executed tests"
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 66,
+          "passed": 66,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.live_apps.run"
+          ]
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 1,
+          "passed": 0,
+          "failed": 0,
+          "errors": 1,
+          "skipped": 0,
+          "reason": "Missing, skipped or errored tests",
+          "failing_cases": [
+            "::tests.live_apps.run"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 66,
+          "passed": 65,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_http.TestHTTPUtility::test_parse_cookie"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 66,
+          "passed": 66,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-11-27T03:38:08.496058+00:00",
+      "resources_after": {
+        "timestamp": "2026-11-27T03:38:08.496200+00:00",
+        "available_mib": 417.6,
+        "swap_free_mib": 1927.6,
+        "disk_free_gib": 5.2
+      }
+    }
+  ],
+  "api_requests": 0,
+  "finished": "2026-11-27T03:38:10.657570+00:00",
+  "historical_unchanged": true
+}
