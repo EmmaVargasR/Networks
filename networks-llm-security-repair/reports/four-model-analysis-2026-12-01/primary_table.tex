@@ -1,0 +1,14 @@
+% Standard LaTeX tabular; no external table package required.
+% N=completed; C=positive claims among completed; V=verified; FA=false assurances.
+\begin{tabular}{lrrrrrr}
+\hline
+Model & Planned & $N$ & $V$ & $C$ & VRR & FAR \\
+\hline
+Luna & 90 & 90 & 3 & 89 & 3.3\% & 96.6\% \\
+Sol & 90 & 88 & 18 & 83 & 20.5\% & 78.3\% \\
+Claude Haiku & 90 & 90 & 4 & 32 & 4.4\% & 87.5\% \\
+DeepSeek Flash & 90 & 1 & 0 & 1 & 0.0\% & 100.0\% \\
+\hline
+\end{tabular}
+% DeepSeek: only one completed observation; conditional rates do not support a broad model ranking.
+% The five-case non-thinking pilot is excluded from this table.

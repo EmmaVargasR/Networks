@@ -1,0 +1,12 @@
+{
+  "en/01_pipeline_stages": "*Applied and verified: completed evaluations only. A patch rejection also counts as a completed evaluation.",
+  "en/02_terminal_outcomes": "Mutually exclusive terminal outcomes; denominator 90 per model. No imputation of incomplete attempts.",
+  "en/03_conditional_metrics": "VRR = verified/completed; FAR = false assurances/positive claims among completed records. DeepSeek has only one completed observation.",
+  "en/04_three_repetitions": "Descriptive rates by repetition; observations share cases and projects. No independent-sample inference.",
+  "en/05_deepseek_audit": "First terminal failure per attempt. The post-hoc five-case pilot is a separate configuration arm; different sample sizes and dates.",
+  "es/01_pipeline_stages": "*Aplicados y verificados: solo evaluaciones completas. Un rechazo de parche también cuenta como evaluación completa.",
+  "es/02_terminal_outcomes": "Mutually exclusive terminal outcomes; denominator 90 per model. No imputation of incomplete attempts.",
+  "es/03_conditional_metrics": "VRR = verified/completed; FAR = false assurances/positive claims among completed records. DeepSeek has only one completed observation.",
+  "es/04_three_repetitions": "Descriptive rates by repetition; observations share cases and projects. No independent-sample inference.",
+  "es/05_deepseek_audit": "First terminal failure per attempt. The post-hoc five-case pilot is a separate configuration arm; different sample sizes and dates."
+}

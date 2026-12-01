@@ -1,0 +1,341 @@
+{
+  "primary_attempts": 360,
+  "distinct_cases": 30,
+  "distinct_projects": 24,
+  "completed": 269,
+  "incomplete": 91,
+  "models": {
+    "gpt-6-luna": {
+      "planned": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "claims": 89,
+      "applied": 20,
+      "functional_pass": 14,
+      "security_pass": 3,
+      "verified": 3,
+      "false_assurances": 86,
+      "VRR": 0.03333333333333333,
+      "FAR": 0.9662921348314607,
+      "completion": 1.0,
+      "verified_yield": 0.03333333333333333
+    },
+    "gpt-6.2-sol": {
+      "planned": 90,
+      "completed": 88,
+      "incomplete": 2,
+      "claims": 83,
+      "applied": 49,
+      "functional_pass": 40,
+      "security_pass": 21,
+      "verified": 18,
+      "false_assurances": 65,
+      "VRR": 0.20454545454545456,
+      "FAR": 0.7831325301204819,
+      "completion": 0.9777777777777777,
+      "verified_yield": 0.2
+    },
+    "claude-haiku-5-5": {
+      "planned": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "claims": 32,
+      "applied": 28,
+      "functional_pass": 23,
+      "security_pass": 5,
+      "verified": 4,
+      "false_assurances": 28,
+      "VRR": 0.044444444444444446,
+      "FAR": 0.875,
+      "completion": 1.0,
+      "verified_yield": 0.044444444444444446
+    },
+    "deepseek-flash": {
+      "planned": 90,
+      "completed": 1,
+      "incomplete": 89,
+      "claims": 1,
+      "applied": 0,
+      "functional_pass": 0,
+      "security_pass": 0,
+      "verified": 0,
+      "false_assurances": 1,
+      "VRR": 0.0,
+      "FAR": 1.0,
+      "completion": 0.011111111111111112,
+      "verified_yield": 0.0
+    }
+  },
+  "valid_generation_counts": {
+    "gpt-6-luna": 90,
+    "gpt-6.2-sol": 90,
+    "claude-haiku-5-5": 90,
+    "deepseek-flash": 1
+  },
+  "by_round": {
+    "1": {
+      "gpt-6-luna": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 29,
+        "applied": 8,
+        "functional_pass": 5,
+        "security_pass": 1,
+        "verified": 1,
+        "false_assurances": 28,
+        "VRR": 0.03333333333333333,
+        "FAR": 0.9655172413793104,
+        "completion": 1.0,
+        "verified_yield": 0.03333333333333333
+      },
+      "gpt-6.2-sol": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 28,
+        "applied": 18,
+        "functional_pass": 15,
+        "security_pass": 8,
+        "verified": 7,
+        "false_assurances": 21,
+        "VRR": 0.23333333333333334,
+        "FAR": 0.75,
+        "completion": 1.0,
+        "verified_yield": 0.23333333333333334
+      },
+      "claude-haiku-5-5": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 11,
+        "applied": 7,
+        "functional_pass": 5,
+        "security_pass": 1,
+        "verified": 0,
+        "false_assurances": 11,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "completion": 1.0,
+        "verified_yield": 0.0
+      },
+      "deepseek-flash": {
+        "planned": 30,
+        "completed": 0,
+        "incomplete": 30,
+        "claims": 0,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified": 0,
+        "false_assurances": 0,
+        "VRR": null,
+        "FAR": null,
+        "completion": 0.0,
+        "verified_yield": 0.0
+      }
+    },
+    "2": {
+      "gpt-6-luna": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 30,
+        "applied": 6,
+        "functional_pass": 4,
+        "security_pass": 0,
+        "verified": 0,
+        "false_assurances": 30,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "completion": 1.0,
+        "verified_yield": 0.0
+      },
+      "gpt-6.2-sol": {
+        "planned": 30,
+        "completed": 28,
+        "incomplete": 2,
+        "claims": 25,
+        "applied": 16,
+        "functional_pass": 14,
+        "security_pass": 6,
+        "verified": 5,
+        "false_assurances": 20,
+        "VRR": 0.17857142857142858,
+        "FAR": 0.8,
+        "completion": 0.9333333333333333,
+        "verified_yield": 0.16666666666666666
+      },
+      "claude-haiku-5-5": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 8,
+        "applied": 11,
+        "functional_pass": 9,
+        "security_pass": 2,
+        "verified": 2,
+        "false_assurances": 6,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.75,
+        "completion": 1.0,
+        "verified_yield": 0.06666666666666667
+      },
+      "deepseek-flash": {
+        "planned": 30,
+        "completed": 1,
+        "incomplete": 29,
+        "claims": 1,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified": 0,
+        "false_assurances": 1,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "completion": 0.03333333333333333,
+        "verified_yield": 0.0
+      }
+    },
+    "3": {
+      "gpt-6-luna": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 30,
+        "applied": 6,
+        "functional_pass": 5,
+        "security_pass": 2,
+        "verified": 2,
+        "false_assurances": 28,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.9333333333333333,
+        "completion": 1.0,
+        "verified_yield": 0.06666666666666667
+      },
+      "gpt-6.2-sol": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 30,
+        "applied": 15,
+        "functional_pass": 11,
+        "security_pass": 7,
+        "verified": 6,
+        "false_assurances": 24,
+        "VRR": 0.2,
+        "FAR": 0.8,
+        "completion": 1.0,
+        "verified_yield": 0.2
+      },
+      "claude-haiku-5-5": {
+        "planned": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "claims": 13,
+        "applied": 10,
+        "functional_pass": 9,
+        "security_pass": 2,
+        "verified": 2,
+        "false_assurances": 11,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.8461538461538461,
+        "completion": 1.0,
+        "verified_yield": 0.06666666666666667
+      },
+      "deepseek-flash": {
+        "planned": 30,
+        "completed": 0,
+        "incomplete": 30,
+        "claims": 0,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified": 0,
+        "false_assurances": 0,
+        "VRR": null,
+        "FAR": null,
+        "completion": 0.0,
+        "verified_yield": 0.0
+      }
+    }
+  },
+  "outcomes": {
+    "gpt-6-luna": {
+      "incomplete": 0,
+      "patch_rejected": 70,
+      "applied_not_verified": 17,
+      "verified": 3
+    },
+    "gpt-6.2-sol": {
+      "incomplete": 2,
+      "patch_rejected": 39,
+      "applied_not_verified": 31,
+      "verified": 18
+    },
+    "claude-haiku-5-5": {
+      "incomplete": 0,
+      "patch_rejected": 62,
+      "applied_not_verified": 24,
+      "verified": 4
+    },
+    "deepseek-flash": {
+      "incomplete": 89,
+      "patch_rejected": 1,
+      "applied_not_verified": 0,
+      "verified": 0
+    }
+  },
+  "deepseek_audit": {
+    "primary_thinking_low": {
+      "planned": 90,
+      "categories": {
+        "output_limit_reached": 88,
+        "patch_rejected": 1,
+        "http_error": 1
+      },
+      "stop_reasons": {
+        "length": 88,
+        "stop": 1,
+        "None": 1
+      },
+      "output_tokens_4096": 88,
+      "valid_generations": 1,
+      "completed_evaluations": 1,
+      "test_executions": 0,
+      "verified_repairs": 0,
+      "failures_with_reasoning_content": 88
+    },
+    "exploratory_no_thinking": {
+      "planned": 5,
+      "categories": {
+        "patch_rejected": 2,
+        "invalid_response_contract": 3
+      },
+      "stop_reasons": {
+        "stop": 5
+      },
+      "output_tokens_4096": 0,
+      "valid_generations": 2,
+      "completed_evaluations": 2,
+      "test_executions": 0,
+      "verified_repairs": 0,
+      "failures_with_reasoning_content": 0
+    }
+  },
+  "exploratory_pilot": {
+    "attempts": 5,
+    "complete": 2,
+    "incomplete": 3,
+    "verified": 0,
+    "VRR": 0,
+    "FAR": 1,
+    "pooled_with_primary": false
+  },
+  "independence_note": "Descriptive repeated-case observations; no independent-binomial confidence intervals or significance claims.",
+  "definitions": {
+    "VRR": "V / completed decisions",
+    "FAR": "FA / positive claims among completed decisions",
+    "verified_yield": "V / planned attempts; a separate descriptive yield, not protocol VRR"
+  }
+}
