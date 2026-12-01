@@ -1,0 +1,161 @@
+{
+  "repo": "https://github.com/authlib/authlib",
+  "commit": "99e330f2845286f100644b606890709a3432630f",
+  "note": "These are pre-existing public Authlib test fixtures, not account credentials. All other private-key patterns cause publication to stop.",
+  "files": {
+    "docs/paper-cohort-02/validated-selection/cases/CVE-2025-59420/reference-evidence/functional_vulnerable.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "docs/paper-cohort-02/validated-selection/cases/CVE-2025-59420/reference-evidence/functional_fixed.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2025-59420/evaluation_evidence/baseline.json": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2025-59420/evaluation_evidence/baseline.json": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2025-59420/evaluation_evidence/baseline.json": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-59420/eval.json": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-59420/evaluation_evidence/baseline.json": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-59420/evaluation_evidence/functional_repair_9aa0e3489ef5.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2025-59420/evaluation_evidence/baseline.json": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2025-59420/evaluation_evidence/baseline.json": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ],
+    "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml": [
+      {
+        "type": "RSA PRIVATE KEY",
+        "canonical_body_sha256": "8292c342a0a89f1a311d2b43772b19b7cefac78408b21f89ae8e79ffa35530b2",
+        "upstream_test_file": "tests/files/rsa_private.pem"
+      }
+    ]
+  }
+}

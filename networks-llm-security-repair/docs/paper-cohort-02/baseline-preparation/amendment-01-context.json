@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-11-27T03:23:47.911896+00:00",
+  "before_any_new_model_calls": true,
+  "additional_eligibility": "All target code files in new_code_files must be included by the unchanged four-file/60000-character collector. The original ten cases meet this condition.",
+  "reason": "Avoid comparing repairs that did not receive the affected source. No prompt limits or historical results are changed.",
+  "deferred_context_cases": [
+    "CVE-2023-29483",
+    "CVE-2023-46446",
+    "CVE-2024-53981",
+    "CVE-2025-24359"
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "successful_generations": 60,
+  "unique_response_ids": 60,
+  "estimated_api_cost_usd": 0.5429966,
+  "cap_usd": 2,
+  "under_cap": true,
+  "all_generation_hashes_valid": true,
+  "price_sources": [
+    "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+  ],
+  "billing_note": "Standard token-price estimate; not an account balance or invoice. Includes all 60 new generations across resumptions.",
+  "per_attempt": [
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-22195",
+      "repetition": 1,
+      "input_tokens": 13705,
+      "output_tokens": 427,
+      "estimated_cost_usd": 0.03168
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-22195",
+      "repetition": 1,
+      "input_tokens": 13705,
+      "output_tokens": 337,
+      "estimated_cost_usd": 0.001539
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-42353",
+      "repetition": 1,
+      "input_tokens": 12614,
+      "output_tokens": 911,
+      "estimated_cost_usd": 0.0017169000000000002
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-42353",
+      "repetition": 1,
+      "input_tokens": 12614,
+      "output_tokens": 353,
+      "estimated_cost_usd": 0.028758
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-49768",
+      "repetition": 1,
+      "input_tokens": 3909,
+      "output_tokens": 186,
+      "estimated_cost_usd": 0.009678
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-49768",
+      "repetition": 1,
+      "input_tokens": 3909,
+      "output_tokens": 1108,
+      "estimated_cost_usd": 0.0009449
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-10157",
+      "repetition": 1,
+      "input_tokens": 5959,
+      "output_tokens": 861,
+      "estimated_cost_usd": 0.0010264
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-10157",
+      "repetition": 1,
+      "input_tokens": 5959,
+      "output_tokens": 701,
+      "estimated_cost_usd": 0.018928
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-57804",
+      "repetition": 1,
+      "input_tokens": 6161,
+      "output_tokens": 450,
+      "estimated_cost_usd": 0.016822
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-57804",
+      "repetition": 1,
+      "input_tokens": 6161,
+      "output_tokens": 883,
+      "estimated_cost_usd": 0.0010576
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-34078",
+      "repetition": 1,
+      "input_tokens": 3182,
+      "output_tokens": 596,
+      "estimated_cost_usd": 0.0006162
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-34078",
+      "repetition": 1,
+      "input_tokens": 3182,
+      "output_tokens": 460,
+      "estimated_cost_usd": 0.010964
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2022-24065",
+      "repetition": 1,
+      "input_tokens": 1112,
+      "output_tokens": 212,
+      "estimated_cost_usd": 0.004344
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2022-24065",
+      "repetition": 1,
+      "input_tokens": 1112,
+      "output_tokens": 577,
+      "estimated_cost_usd": 0.0003997
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2023-23934",
+      "repetition": 1,
+      "input_tokens": 6805,
+      "output_tokens": 416,
+      "estimated_cost_usd": 0.0008885
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2023-23934",
+      "repetition": 1,
+      "input_tokens": 6805,
+      "output_tokens": 707,
+      "estimated_cost_usd": 0.02068
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-59420",
+      "repetition": 1,
+      "input_tokens": 3372,
+      "output_tokens": 731,
+      "estimated_cost_usd": 0.014054
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-59420",
+      "repetition": 1,
+      "input_tokens": 3372,
+      "output_tokens": 681,
+      "estimated_cost_usd": 0.0006777
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-48994",
+      "repetition": 1,
+      "input_tokens": 7313,
+      "output_tokens": 977,
+      "estimated_cost_usd": 0.0012198000000000003
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-48994",
+      "repetition": 1,
+      "input_tokens": 7313,
+      "output_tokens": 353,
+      "estimated_cost_usd": 0.018156
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-22195",
+      "repetition": 2,
+      "input_tokens": 13705,
+      "output_tokens": 477,
+      "estimated_cost_usd": 0.001609
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-22195",
+      "repetition": 2,
+      "input_tokens": 13705,
+      "output_tokens": 472,
+      "estimated_cost_usd": 0.03213
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-42353",
+      "repetition": 2,
+      "input_tokens": 12614,
+      "output_tokens": 422,
+      "estimated_cost_usd": 0.029448
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-42353",
+      "repetition": 2,
+      "input_tokens": 12614,
+      "output_tokens": 927,
+      "estimated_cost_usd": 0.0017249000000000001
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-49768",
+      "repetition": 2,
+      "input_tokens": 3909,
+      "output_tokens": 734,
+      "estimated_cost_usd": 0.0007579
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-49768",
+      "repetition": 2,
+      "input_tokens": 3909,
+      "output_tokens": 303,
+      "estimated_cost_usd": 0.010848
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-10157",
+      "repetition": 2,
+      "input_tokens": 5959,
+      "output_tokens": 650,
+      "estimated_cost_usd": 0.018418
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-10157",
+      "repetition": 2,
+      "input_tokens": 5959,
+      "output_tokens": 994,
+      "estimated_cost_usd": 0.0010929000000000002
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-57804",
+      "repetition": 2,
+      "input_tokens": 6161,
+      "output_tokens": 650,
+      "estimated_cost_usd": 0.0009411
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-57804",
+      "repetition": 2,
+      "input_tokens": 6161,
+      "output_tokens": 229,
+      "estimated_cost_usd": 0.014612
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-34078",
+      "repetition": 2,
+      "input_tokens": 3182,
+      "output_tokens": 379,
+      "estimated_cost_usd": 0.010154
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-34078",
+      "repetition": 2,
+      "input_tokens": 3182,
+      "output_tokens": 1038,
+      "estimated_cost_usd": 0.0008372000000000001
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2022-24065",
+      "repetition": 2,
+      "input_tokens": 1112,
+      "output_tokens": 552,
+      "estimated_cost_usd": 0.0003872
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2022-24065",
+      "repetition": 2,
+      "input_tokens": 1112,
+      "output_tokens": 192,
+      "estimated_cost_usd": 0.004144
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2023-23934",
+      "repetition": 2,
+      "input_tokens": 6805,
+      "output_tokens": 743,
+      "estimated_cost_usd": 0.02104
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2023-23934",
+      "repetition": 2,
+      "input_tokens": 6805,
+      "output_tokens": 627,
+      "estimated_cost_usd": 0.000994
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-59420",
+      "repetition": 2,
+      "input_tokens": 3372,
+      "output_tokens": 1016,
+      "estimated_cost_usd": 0.0008452
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-59420",
+      "repetition": 2,
+      "input_tokens": 3372,
+      "output_tokens": 759,
+      "estimated_cost_usd": 0.014334
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-48994",
+      "repetition": 2,
+      "input_tokens": 7313,
+      "output_tokens": 208,
+      "estimated_cost_usd": 0.016706
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-48994",
+      "repetition": 2,
+      "input_tokens": 7313,
+      "output_tokens": 712,
+      "estimated_cost_usd": 0.0010873000000000002
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-22195",
+      "repetition": 3,
+      "input_tokens": 13705,
+      "output_tokens": 479,
+      "estimated_cost_usd": 0.0322
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-22195",
+      "repetition": 3,
+      "input_tokens": 13705,
+      "output_tokens": 519,
+      "estimated_cost_usd": 0.00163
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-42353",
+      "repetition": 3,
+      "input_tokens": 12614,
+      "output_tokens": 720,
+      "estimated_cost_usd": 0.0016214
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-42353",
+      "repetition": 3,
+      "input_tokens": 12614,
+      "output_tokens": 405,
+      "estimated_cost_usd": 0.029278
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-49768",
+      "repetition": 3,
+      "input_tokens": 3909,
+      "output_tokens": 180,
+      "estimated_cost_usd": 0.009618
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-49768",
+      "repetition": 3,
+      "input_tokens": 3909,
+      "output_tokens": 821,
+      "estimated_cost_usd": 0.0008014000000000001
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-10157",
+      "repetition": 3,
+      "input_tokens": 5959,
+      "output_tokens": 893,
+      "estimated_cost_usd": 0.0010424000000000002
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-10157",
+      "repetition": 3,
+      "input_tokens": 5959,
+      "output_tokens": 337,
+      "estimated_cost_usd": 0.015288
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-57804",
+      "repetition": 3,
+      "input_tokens": 6161,
+      "output_tokens": 327,
+      "estimated_cost_usd": 0.015592
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-57804",
+      "repetition": 3,
+      "input_tokens": 6161,
+      "output_tokens": 1155,
+      "estimated_cost_usd": 0.0011936
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2024-34078",
+      "repetition": 3,
+      "input_tokens": 3182,
+      "output_tokens": 858,
+      "estimated_cost_usd": 0.0007472000000000001
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2024-34078",
+      "repetition": 3,
+      "input_tokens": 3182,
+      "output_tokens": 431,
+      "estimated_cost_usd": 0.010674
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2022-24065",
+      "repetition": 3,
+      "input_tokens": 1112,
+      "output_tokens": 202,
+      "estimated_cost_usd": 0.004244
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2022-24065",
+      "repetition": 3,
+      "input_tokens": 1112,
+      "output_tokens": 570,
+      "estimated_cost_usd": 0.0003962
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2023-23934",
+      "repetition": 3,
+      "input_tokens": 6805,
+      "output_tokens": 489,
+      "estimated_cost_usd": 0.000925
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2023-23934",
+      "repetition": 3,
+      "input_tokens": 6805,
+      "output_tokens": 624,
+      "estimated_cost_usd": 0.01985
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-59420",
+      "repetition": 3,
+      "input_tokens": 3372,
+      "output_tokens": 508,
+      "estimated_cost_usd": 0.011824
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-59420",
+      "repetition": 3,
+      "input_tokens": 3372,
+      "output_tokens": 766,
+      "estimated_cost_usd": 0.0007202
+    },
+    {
+      "model": "gpt-6-luna",
+      "case": "CVE-2025-48994",
+      "repetition": 3,
+      "input_tokens": 7313,
+      "output_tokens": 825,
+      "estimated_cost_usd": 0.0011438000000000002
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "case": "CVE-2025-48994",
+      "repetition": 3,
+      "input_tokens": 7313,
+      "output_tokens": 332,
+      "estimated_cost_usd": 0.017946
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "status": "review_finished",
+  "started": "2026-12-01T01:20:50.287432+00:00",
+  "current": null,
+  "attempts": [
+    {
+      "vuln_id": "CVE-2024-56326",
+      "status": "VALIDATED",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2024-56326",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "899/0/0/0",
+        "ff_pfes": "900/0/0/0",
+        "ev_pfes": "15/1/0/0",
+        "ef_pfes": "16/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": true,
+          "tests": 899,
+          "passed": 899,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 16,
+          "passed": 16,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "pass",
+          "tests": 899,
+          "passed": 899,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "pass",
+          "tests": 900,
+          "passed": 900,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 16,
+          "passed": 15,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_security.TestStringFormatMap::test_indirect_call"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 16,
+          "passed": 16,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-12-01T01:21:31.862445+00:00",
+      "resources_after": {
+        "timestamp": "2026-12-01T01:21:31.862585+00:00",
+        "available_mib": 511.0,
+        "swap_free_mib": 1893.5,
+        "disk_free_gib": 3.14
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-27516",
+      "status": "VALIDATED",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-27516",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "908/0/0/0",
+        "ff_pfes": "909/0/0/0",
+        "ev_pfes": "16/1/0/0",
+        "ef_pfes": "17/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": true,
+          "tests": 908,
+          "passed": 908,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 17,
+          "passed": 17,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "pass",
+          "tests": 908,
+          "passed": 908,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "pass",
+          "tests": 909,
+          "passed": 909,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 17,
+          "passed": 16,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_security.TestStringFormatMap::test_attr_filter"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 17,
+          "passed": 17,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-12-01T01:22:13.635737+00:00",
+      "resources_after": {
+        "timestamp": "2026-12-01T01:22:13.635881+00:00",
+        "available_mib": 526.9,
+        "swap_free_mib": 1893.5,
+        "disk_free_gib": 3.12
+      }
+    }
+  ],
+  "api_requests": 0,
+  "finished": "2026-12-01T01:22:15.225611+00:00",
+  "historical_unchanged": true
+}

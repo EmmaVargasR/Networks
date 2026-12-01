@@ -1,0 +1,8 @@
+{
+  "reason": "Route both launcher commands through the memory-waiting supervisor and confirm startup. No changes to frozen generation/evaluation code or USD 2 budget.",
+  "new_attempts_before_change": 0,
+  "launcher_hashes": {
+    "launch_new_models.py": "8ff1be4035611b6e906b95e966ed4ece6da27374c75e4993178ca07b602aaaca",
+    "launch_new_models_v2.py": "2c4f93a0668bb81a9772bfb930031be30285a2a778177ac58dba35fcc9c7ba97"
+  }
+}

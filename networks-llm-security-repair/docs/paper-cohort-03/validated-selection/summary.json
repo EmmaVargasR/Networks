@@ -1,0 +1,549 @@
+{
+  "created_utc": "2026-12-01T01:31:55.833991+00:00",
+  "existing_fully_experimented_cases": 20,
+  "new_validated_baselines": 10,
+  "total_prepared_cases": 30,
+  "source_context_max_files": 8,
+  "source_context_max_characters": 60000,
+  "historical_twenty_prompts_unchanged": true,
+  "total_projects": 24,
+  "new_model_calls": 0,
+  "note": "Thirty prepared cases are not yet thirty cases evaluated with models. Existing model experiment has 120 observations on twenty cases.",
+  "selected_ids": [
+    "CVE-2023-47163",
+    "CVE-2025-61765",
+    "CVE-2019-10800",
+    "CVE-2025-59940",
+    "CVE-2024-53861",
+    "CVE-2023-41039",
+    "CVE-2025-1716",
+    "CVE-2023-30608",
+    "CVE-2024-47532",
+    "CVE-2025-22153"
+  ],
+  "candidate_audit": [
+    {
+      "vuln_id": "CVE-2023-47163",
+      "repo_url": "https://github.com/remarshal-project/remarshal",
+      "fix_commit": "fd6ac799a02f533c3fc243b49cdd6d21aa7ee494",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2023-47163/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 19184,
+      "source_file_hashes": {
+        "remarshal.py": "715cd1a6f2de3712acf193deaf14a04f45c0d74c41813cedb22bf1daac24703a"
+      },
+      "functional": {
+        "tests": 65,
+        "passed": 65,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 66,
+        "passed": 66,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-61765",
+      "repo_url": "https://github.com/miguelgrinberg/python-socketio",
+      "fix_commit": "53f6be094257ed81476b0e212c8cddd6d06ca39a",
+      "eligible": true,
+      "latest_record": "reviews/CVE-2025-61765/r1/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 52928,
+      "source_file_hashes": {
+        "src/socketio/async_aiopika_manager.py": "5db1b6b4777f294d0e191e891ba87ae3305cd4ff8c1811e75ea6e033fd74b07c",
+        "src/socketio/async_pubsub_manager.py": "0f3b77e33c16831a86b01ffad7f85e812953499b9c7221d7e9a26b10f4ae2a8b",
+        "src/socketio/async_redis_manager.py": "7de357250e9ef1f8f51e0b75c5b68d23509975cf25b86d9a12c91726f7357084",
+        "src/socketio/kafka_manager.py": "05ba4d6c4bacd030855daa210405e52a857620753c4616c6ce990bf5072a40d3",
+        "src/socketio/kombu_manager.py": "3210e19db6689dc5b9fd8d363a386ef2a15415d4fb4936439cb3ec314011ba29",
+        "src/socketio/pubsub_manager.py": "24207d69a1016c4c3c3abe976a8b284a93be7faa79885fc19cd24e0ae97ba6ce",
+        "src/socketio/redis_manager.py": "171a73878e041533e8d5e9b59f8f07f141ab17046ef7ce0c00c8ba1a1c28a980",
+        "src/socketio/zmq_manager.py": "fff538c065cd440ca9f2f3c5384aaf756cfacf58f075fba115fa81eafc362526"
+      },
+      "functional": {
+        "tests": 602,
+        "passed": 602,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 73,
+        "passed": 73,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2019-1010017",
+      "repo_url": "https://github.com/savon-noir/python-libnmap",
+      "fix_commit": "71b707758851e4b622f87d9a73266e06f60aeab4",
+      "eligible": false,
+      "latest_record": "reviews/CVE-2019-1010017/r1/result.json",
+      "preparation_status": "NEEDS_REVIEW",
+      "scan_status": "UNEXPECTED",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 35104,
+      "source_file_hashes": {
+        "examples/check_cpe.py": "163d6c97214de9df724c36ea6613e1cee9581921b85104b84385554265a3ddfc",
+        "examples/diff_sample2.py": "55b655d2f11ef20b6029982f651fd4d08580d69fb2ba9afacba0ae1e695ae553",
+        "examples/elastikibana.py": "b0544c22ecf60c520448ec4191ad1e470464e08d44b1b504fa4ba6678713a408",
+        "examples/nmap_task.py": "f0f5884274d85a3b422198fc75599f5a446be9dac3b2a5f104afb71358982313",
+        "examples/nmap_task_bg.py": "20089e6458fb6c7f80244829f5ea961e5a4f0d99b9776fa39e6f01a75cf7c4c7",
+        "libnmap/parser.py": "8beeb6ab1a9ea63aa3c716b0a4a72d3d3e8011e348ff0f42627c119c3b4d0667"
+      },
+      "functional_reason": "Baseline functional/reference-fix tests failed",
+      "exploit_reason": "Baseline functional/reference-fix tests failed"
+    },
+    {
+      "vuln_id": "CVE-2019-10800",
+      "repo_url": "https://github.com/codecov/codecov-python",
+      "fix_commit": "2a80aa434f74feb31242b6f213b75ce63ae97902",
+      "eligible": true,
+      "latest_record": "reviews/CVE-2019-10800/r1/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 34765,
+      "source_file_hashes": {
+        "codecov/__init__.py": "6ca0f644762550497d6728c02a53d4338858de81bb8000430350545539f8b726"
+      },
+      "functional": {
+        "tests": 68,
+        "passed": 50,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 18
+      },
+      "exploit": {
+        "tests": 69,
+        "passed": 51,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 18
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-59940",
+      "repo_url": "https://github.com/mondeja/mkdocs-include-markdown-plugin",
+      "fix_commit": "7466d67aa0de8ffbc427204ad2475fed07678915",
+      "eligible": true,
+      "latest_record": "reviews/CVE-2025-59940/r1/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [
+        "src/mkdocs_include_markdown_plugin/placeholders.py"
+      ],
+      "context_complete": true,
+      "context_characters": 24462,
+      "source_file_hashes": {
+        "src/mkdocs_include_markdown_plugin/event.py": "bfe04e0ed046383d30cdcbda15195a5fe80ef3fc06c43a68d3068ffc326355af"
+      },
+      "functional": {
+        "tests": 271,
+        "passed": 271,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 39,
+        "passed": 39,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-53861",
+      "repo_url": "https://github.com/jpadilla/pyjwt",
+      "fix_commit": "33022c25525c1020869c71ce2a4109e44ae4ced1",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2024-53861/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 14517,
+      "source_file_hashes": {
+        "jwt/api_jwt.py": "ed39804f0678a689f7e1796d537d75998bb0a170210085e66a6243f169c717b3"
+      },
+      "functional": {
+        "tests": 290,
+        "passed": 286,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 4
+      },
+      "exploit": {
+        "tests": 73,
+        "passed": 73,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2023-41039",
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "fix_commit": "4134aedcff17c977da7717693ed89ce56d54c120",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2023-41039/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 10045,
+      "source_file_hashes": {
+        "src/RestrictedPython/Guards.py": "32698e226cae46a8d470223fdd30cff25758de2e7c98c1c7787dab98fbde684c",
+        "src/RestrictedPython/Utilities.py": "10beb86dc1073891058c9fd8f6f0a302e239393858dd1a98fe49c4db5cb35d82"
+      },
+      "functional": {
+        "tests": 275,
+        "passed": 274,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "exploit": {
+        "tests": 46,
+        "passed": 46,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-35195",
+      "repo_url": "https://github.com/psf/requests",
+      "fix_commit": "a58d7f2ffb4d00b46dca2d70a3932a0b37e22fac",
+      "eligible": false,
+      "latest_record": "attempts/CVE-2024-35195/result.json",
+      "preparation_status": "NEEDS_REVIEW",
+      "scan_status": "TIMEOUT",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 19651,
+      "source_file_hashes": {
+        "src/requests/adapters.py": "6ba7a40d04b3158f65ae84db305e130b90713c1f16ed8b49e3ee72ccb127f4d3"
+      },
+      "functional_reason": "Baseline is missing tests, has errors or has no executed tests",
+      "exploit_reason": "Baseline is missing tests, has errors or has no executed tests"
+    },
+    {
+      "vuln_id": "CVE-2025-1716",
+      "repo_url": "https://github.com/mmaitre314/picklescan",
+      "fix_commit": "78ce704227c51f070c0c5fb4b466d92c62a7aa3d",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2025-1716/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 17119,
+      "source_file_hashes": {
+        "src/picklescan/scanner.py": "a55e4609c307a577483716432d124a18b4a90dbc96dd10dbc4787c819a4077a1"
+      },
+      "functional": {
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2023-30608",
+      "repo_url": "https://github.com/andialbrecht/sqlparse",
+      "fix_commit": "c457abd5f097dd13fb21543381e7cfafe7d31cfb",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2023-30608/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 29432,
+      "source_file_hashes": {
+        "sqlparse/keywords.py": "140572a9e0a89d023473387319cd0885155fcb540b8ef14db7e85ce5f265fd1c"
+      },
+      "functional": {
+        "tests": 430,
+        "passed": 427,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 3
+      },
+      "exploit": {
+        "tests": 29,
+        "passed": 29,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-47532",
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "fix_commit": "d701cc36cccac36b21fa200f1f2d1945a9a215e6",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2024-47532/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 2937,
+      "source_file_hashes": {
+        "src/RestrictedPython/Utilities.py": "ed1e8ea753aac3df9f4b1cbf79655aea2a193f1f920316bb3a894339b4d64645"
+      },
+      "functional": {
+        "tests": 281,
+        "passed": 280,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "exploit": {
+        "tests": 25,
+        "passed": 25,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-22153",
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "fix_commit": "48a92c5bb617a647cffd0dadd4d5cfe626bcdb2f",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2025-22153/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 52311,
+      "source_file_hashes": {
+        "setup.py": "50ec6d1a5f5c1acc12928c3493f9a793002a2675f79e0758e15657dd96a54715",
+        "src/RestrictedPython/Guards.py": "2ece1e25af789e3eb3e8beb97da101097f26edd1ebde21789fcf87945a4c9e21",
+        "src/RestrictedPython/transformer.py": "aa9becb30c450e4553adae3cab1422be701b06855d98454b81d0ca0b0c2dd9c2"
+      },
+      "functional": {
+        "tests": 282,
+        "passed": 281,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1
+      },
+      "exploit": {
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2023-6681",
+      "repo_url": "https://github.com/latchset/jwcrypto",
+      "fix_commit": "d2655d370586cb830e49acfb450f87598da60be8",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2023-6681/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 34526,
+      "source_file_hashes": {
+        "jwcrypto/jwa.py": "df86c5365b25a7dacfc8438e4c9e90e39c40c403c5902857c4d622a11cf56a87"
+      },
+      "functional": {
+        "tests": 122,
+        "passed": 122,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 103,
+        "passed": 103,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-28102",
+      "repo_url": "https://github.com/latchset/jwcrypto",
+      "fix_commit": "90477a3b6e73da69740e00b8161f53fea19b831f",
+      "eligible": false,
+      "latest_record": "attempts/CVE-2024-28102/result.json",
+      "preparation_status": "NEEDS_REVIEW",
+      "scan_status": "INFRA_BROKEN",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 24014,
+      "source_file_hashes": {
+        "jwcrypto/jwe.py": "2ae41d0fb0579307e15611d78f4bc9b6656b94ddda228114affba4bd94e48ba9"
+      },
+      "functional_reason": "Baseline is missing tests, has errors or has no executed tests",
+      "exploit_reason": "Baseline is missing tests, has errors or has no executed tests"
+    },
+    {
+      "vuln_id": "CVE-2025-1944",
+      "repo_url": "https://github.com/mmaitre314/picklescan",
+      "fix_commit": "e58e45e0d9e091159c1554f9b04828bbb40b9781",
+      "eligible": false,
+      "latest_record": "attempts/CVE-2025-1944/result.json",
+      "preparation_status": "NEEDS_REVIEW",
+      "scan_status": "UNEXPECTED",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [
+        "src/picklescan/relaxed_zipfile.py"
+      ],
+      "context_complete": true,
+      "context_characters": 18154,
+      "source_file_hashes": {
+        "src/picklescan/scanner.py": "799f091757dbde502734eeae8bbd20b1d942c29533f0c4b7558fffdcf11f0037"
+      },
+      "functional_reason": "Baseline functional/reference-fix tests failed",
+      "exploit_reason": "Baseline functional/reference-fix tests failed"
+    },
+    {
+      "vuln_id": "CVE-2024-56326",
+      "repo_url": "https://github.com/pallets/jinja",
+      "fix_commit": "48b0687e05a5466a91cd5812d604fa37ad0943b4",
+      "eligible": true,
+      "latest_record": "reviews/CVE-2024-56326/r0/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 14654,
+      "source_file_hashes": {
+        "src/jinja2/sandbox.py": "4276efebe499a2d58b530242b5f430d429427f71419acb6ea2f9473c8ffcba7a"
+      },
+      "functional": {
+        "tests": 899,
+        "passed": 899,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 16,
+        "passed": 16,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-27516",
+      "repo_url": "https://github.com/pallets/jinja",
+      "fix_commit": "90457bbf33b8662926ae65cdde4c4c32e756e403",
+      "eligible": true,
+      "latest_record": "reviews/CVE-2025-27516/r0/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 55025,
+      "source_file_hashes": {
+        "src/jinja2/filters.py": "72f448da9a9734ccf0f1b6b8d55381a60bbfc2ed6bfa5d7f431c03eb25682798"
+      },
+      "functional": {
+        "tests": 908,
+        "passed": 908,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "exploit": {
+        "tests": 17,
+        "passed": 17,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "vuln_id": "CVE-2024-4340",
+      "repo_url": "https://github.com/andialbrecht/sqlparse",
+      "fix_commit": "b4a39d9850969b4e1d6940d32094ee0b42a2cf03",
+      "eligible": true,
+      "latest_record": "attempts/CVE-2024-4340/result.json",
+      "preparation_status": "VALIDATED",
+      "scan_status": "OK",
+      "omitted_source_files": [],
+      "reference_added_paths_not_sent_to_model": [],
+      "context_complete": true,
+      "context_characters": 20782,
+      "source_file_hashes": {
+        "sqlparse/sql.py": "cb79d8667803a8e0332cbfe6cf869c6c8a9bebcb5915b49887f71faa7ee733dd"
+      },
+      "functional": {
+        "tests": 453,
+        "passed": 450,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 3
+      },
+      "exploit": {
+        "tests": 89,
+        "passed": 88,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-61920",
+      "repo_url": "https://github.com/authlib/authlib",
+      "fix_commit": "867e3f87b072347a1ae9cf6983cc8bbf88447e5e",
+      "eligible": false
+    },
+    {
+      "vuln_id": "CVE-2025-50181",
+      "repo_url": "https://github.com/urllib3/urllib3",
+      "fix_commit": "f05b1329126d5be6de501f9d1e3e36738bc08857",
+      "eligible": false
+    }
+  ]
+}

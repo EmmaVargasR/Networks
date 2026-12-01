@@ -1,0 +1,11 @@
+vuln_id,repo_url,fix_commit
+CVE-2024-22195,https://github.com/pallets/jinja,716795349a41d4983a9a4771f7d883c96ea17be7
+CVE-2024-42353,https://github.com/Pylons/webob,f689bcf4f0a1f64f1735b1d5069aef5be6974b5b
+CVE-2024-49768,https://github.com/Pylons/waitress,e4359018537af376cf24bd13616d861e2fb76f65
+CVE-2025-10157,https://github.com/mmaitre314/picklescan,28a7b4ef753466572bda3313737116eeb9b4e5c5
+CVE-2025-57804,https://github.com/python-hyper/h2,035e9899f95e3709af098f578bfc3cd302298e3a
+CVE-2024-34078,https://github.com/matthiask/html-sanitizer,48db42fc5143d0140c32d929c46b802f96913550
+CVE-2022-24065,https://github.com/cookiecutter/cookiecutter,fdffddb31fd2b46344dfa317531ff155e7999f77
+CVE-2023-23934,https://github.com/pallets/werkzeug,cf275f42acad1b5950c50ffe8ef58fe62cdce028
+CVE-2025-59420,https://github.com/authlib/authlib,6b1813e4392eb7c168c276099ff7783b176479df
+CVE-2025-48994,https://github.com/XML-Security/signxml,e3c0c2b82a3329a65d917830657649c98b8c7600

@@ -1,0 +1,345 @@
+{
+  "status": "review_finished",
+  "started": "2026-12-01T01:24:10.906807+00:00",
+  "current": null,
+  "attempts": [
+    {
+      "vuln_id": "CVE-2025-61765",
+      "status": "VALIDATED",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-61765",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "602/0/0/0",
+        "ff_pfes": "602/0/0/0",
+        "ev_pfes": "72/1/0/0",
+        "ef_pfes": "73/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": true,
+          "tests": 602,
+          "passed": 602,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 73,
+          "passed": 73,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "pass",
+          "tests": 602,
+          "passed": 602,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "pass",
+          "tests": 602,
+          "passed": 602,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 73,
+          "passed": 72,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.common.test_pubsub_manager.TestPubSubManager::test_thread_does_not_unpickle_queue_message"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 73,
+          "passed": 73,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-12-01T01:26:52.728889+00:00",
+      "resources_after": {
+        "timestamp": "2026-12-01T01:26:52.729028+00:00",
+        "available_mib": 518.8,
+        "swap_free_mib": 1893.4,
+        "disk_free_gib": 3.05
+      }
+    },
+    {
+      "vuln_id": "CVE-2019-1010017",
+      "status": "NEEDS_REVIEW",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2019-1010017",
+        "status": "UNEXPECTED",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "1",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "1",
+        "fv_pfes": "40/0/0/0",
+        "ff_pfes": "41/4/0/0",
+        "ev_pfes": "1/6/0/0",
+        "ef_pfes": "3/4/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": false,
+          "reason": "ValueError: Baseline functional/reference-fix tests failed"
+        },
+        "exploit": {
+          "valid": false,
+          "reason": "ValueError: Baseline functional/reference-fix tests failed"
+        },
+        "functional_vulnerable": {
+          "status": "pass",
+          "tests": 40,
+          "passed": 40,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "fail",
+          "tests": 45,
+          "passed": 41,
+          "failed": 4,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_delete",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_factory",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_get",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_insert"
+          ]
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 7,
+          "passed": 1,
+          "failed": 6,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_delete",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_factory",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_get",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_insert",
+            "libnmap.test.test_defusedxml.TestDefusedXML::test_billion_laugh",
+            "libnmap.test.test_defusedxml.TestDefusedXML::test_external_entities"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "fail",
+          "tests": 7,
+          "passed": 3,
+          "failed": 4,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_delete",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_factory",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_get",
+            "libnmap.test.test_backend_plugin_factory.TestNmapBackendPlugin::test_backend_insert"
+          ]
+        }
+      },
+      "finished": "2026-12-01T01:27:33.752644+00:00",
+      "resources_after": {
+        "timestamp": "2026-12-01T01:27:33.752787+00:00",
+        "available_mib": 530.5,
+        "swap_free_mib": 1889.5,
+        "disk_free_gib": 2.92
+      }
+    },
+    {
+      "vuln_id": "CVE-2019-10800",
+      "status": "VALIDATED",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2019-10800",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "50/0/0/18",
+        "ff_pfes": "51/0/0/18",
+        "ev_pfes": "50/1/0/18",
+        "ef_pfes": "51/0/0/18"
+      },
+      "references": {
+        "functional": {
+          "valid": true,
+          "tests": 68,
+          "passed": 50,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 18
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 69,
+          "passed": 51,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 18
+        },
+        "functional_vulnerable": {
+          "status": "incomplete",
+          "tests": 68,
+          "passed": 50,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 18,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "incomplete",
+          "tests": 69,
+          "passed": 51,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 18,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "incomplete",
+          "tests": 69,
+          "passed": 50,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 18,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": [
+            "tests.test.TestUploader::test_sanitize_arg"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "incomplete",
+          "tests": 69,
+          "passed": 51,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 18,
+          "reason": "Skipped tests need a verified baseline",
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-12-01T01:28:14.798556+00:00",
+      "resources_after": {
+        "timestamp": "2026-12-01T01:28:14.798691+00:00",
+        "available_mib": 519.5,
+        "swap_free_mib": 1887.7,
+        "disk_free_gib": 2.93
+      }
+    },
+    {
+      "vuln_id": "CVE-2025-59940",
+      "status": "VALIDATED",
+      "scan_rc": 0,
+      "scan_report": {
+        "cve_id": "CVE-2025-59940",
+        "status": "OK",
+        "verdict_src": "struct+struct+struct+struct",
+        "func_vuln_rc": "0",
+        "func_fixed_rc": "0",
+        "exploit_vuln_rc": "1",
+        "exploit_fixed_rc": "0",
+        "fv_pfes": "271/0/0/0",
+        "ff_pfes": "272/0/0/0",
+        "ev_pfes": "38/1/0/0",
+        "ef_pfes": "39/0/0/0"
+      },
+      "references": {
+        "functional": {
+          "valid": true,
+          "tests": 271,
+          "passed": 271,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "exploit": {
+          "valid": true,
+          "tests": 39,
+          "passed": 39,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "functional_vulnerable": {
+          "status": "pass",
+          "tests": 271,
+          "passed": 271,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "functional_fixed": {
+          "status": "pass",
+          "tests": 272,
+          "passed": 272,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        },
+        "exploit_vulnerable": {
+          "status": "fail",
+          "tests": 39,
+          "passed": 38,
+          "failed": 1,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": [
+            "tests.test_unit.test_include_markdown::test_include_markdown[placeholder-collision]"
+          ]
+        },
+        "exploit_fixed": {
+          "status": "pass",
+          "tests": 39,
+          "passed": 39,
+          "failed": 0,
+          "errors": 0,
+          "skipped": 0,
+          "failing_cases": []
+        }
+      },
+      "finished": "2026-12-01T01:29:18.044845+00:00",
+      "resources_after": {
+        "timestamp": "2026-12-01T01:29:18.044985+00:00",
+        "available_mib": 518.8,
+        "swap_free_mib": 1887.6,
+        "disk_free_gib": 2.75
+      }
+    }
+  ],
+  "api_requests": 0,
+  "finished": "2026-12-01T01:29:21.127552+00:00",
+  "historical_unchanged": true
+}

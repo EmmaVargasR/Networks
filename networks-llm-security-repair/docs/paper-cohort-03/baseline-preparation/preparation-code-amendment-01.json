@@ -1,0 +1,11 @@
+{
+  "reason": "Recover prepared jwcrypto after an empty canonical path match; preserve completed attempts. Apply eight-file context policy from a separately documented prompt-equivalence proof. No model calls.",
+  "script_hashes": {
+    "run_baselines.py": "eb1a2a6f1973f03fb164b92946ae29b6f5e368cc1e7aba6a70b4ce7f7e803eff",
+    "prepare_thirty.py": "c59e47f01a3287b5790f71743766e6854e57c7a6177ca681936d13ed7522bcc8",
+    "review_round.py": "cc35f0facaf9b91ee28872b6a1129ba875cdb47d291c0d839c12d92be182e5b2",
+    "finalize_thirty.py": "3fd88fbd6ab117a3db9e00fe9bf43da5ac784fb73882e67dad1d0f76809fc9b8",
+    "review_after_firstpass.py": "ee22c24c942c87a6f1247175ade62612914cd42ca89709b6a212fa2c58268982",
+    "context_policy.py": "b6302ef09ace29d207a65917db389d1264afcea5dc5bedff6d719ed958311c1b"
+  }
+}

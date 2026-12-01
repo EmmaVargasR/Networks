@@ -1,0 +1,226 @@
+{
+  "created_utc": "2026-12-01T00:42:30.803689+00:00",
+  "benchmark_commit": "f80f861012cb7b7cfeca7323be51d33e72eaf8f3",
+  "existing_cases": 20,
+  "target_total_cases": 30,
+  "target_new_cases": 10,
+  "ordered_candidates": [
+    {
+      "vuln_id": "CVE-2023-47163",
+      "repo_url": "https://github.com/remarshal-project/remarshal",
+      "fix_commit": "fd6ac799a02f533c3fc243b49cdd6d21aa7ee494"
+    },
+    {
+      "vuln_id": "CVE-2025-61765",
+      "repo_url": "https://github.com/miguelgrinberg/python-socketio",
+      "fix_commit": "53f6be094257ed81476b0e212c8cddd6d06ca39a"
+    },
+    {
+      "vuln_id": "CVE-2019-1010017",
+      "repo_url": "https://github.com/savon-noir/python-libnmap",
+      "fix_commit": "71b707758851e4b622f87d9a73266e06f60aeab4"
+    },
+    {
+      "vuln_id": "CVE-2019-10800",
+      "repo_url": "https://github.com/codecov/codecov-python",
+      "fix_commit": "2a80aa434f74feb31242b6f213b75ce63ae97902"
+    },
+    {
+      "vuln_id": "CVE-2025-59940",
+      "repo_url": "https://github.com/mondeja/mkdocs-include-markdown-plugin",
+      "fix_commit": "7466d67aa0de8ffbc427204ad2475fed07678915"
+    },
+    {
+      "vuln_id": "CVE-2024-53861",
+      "repo_url": "https://github.com/jpadilla/pyjwt",
+      "fix_commit": "33022c25525c1020869c71ce2a4109e44ae4ced1"
+    },
+    {
+      "vuln_id": "CVE-2023-41039",
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "fix_commit": "4134aedcff17c977da7717693ed89ce56d54c120"
+    },
+    {
+      "vuln_id": "CVE-2024-35195",
+      "repo_url": "https://github.com/psf/requests",
+      "fix_commit": "a58d7f2ffb4d00b46dca2d70a3932a0b37e22fac"
+    },
+    {
+      "vuln_id": "CVE-2025-1716",
+      "repo_url": "https://github.com/mmaitre314/picklescan",
+      "fix_commit": "78ce704227c51f070c0c5fb4b466d92c62a7aa3d"
+    },
+    {
+      "vuln_id": "CVE-2023-30608",
+      "repo_url": "https://github.com/andialbrecht/sqlparse",
+      "fix_commit": "c457abd5f097dd13fb21543381e7cfafe7d31cfb"
+    },
+    {
+      "vuln_id": "CVE-2024-47532",
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "fix_commit": "d701cc36cccac36b21fa200f1f2d1945a9a215e6"
+    },
+    {
+      "vuln_id": "CVE-2025-22153",
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "fix_commit": "48a92c5bb617a647cffd0dadd4d5cfe626bcdb2f"
+    },
+    {
+      "vuln_id": "CVE-2023-6681",
+      "repo_url": "https://github.com/latchset/jwcrypto",
+      "fix_commit": "d2655d370586cb830e49acfb450f87598da60be8"
+    },
+    {
+      "vuln_id": "CVE-2024-28102",
+      "repo_url": "https://github.com/latchset/jwcrypto",
+      "fix_commit": "90477a3b6e73da69740e00b8161f53fea19b831f"
+    },
+    {
+      "vuln_id": "CVE-2025-1944",
+      "repo_url": "https://github.com/mmaitre314/picklescan",
+      "fix_commit": "e58e45e0d9e091159c1554f9b04828bbb40b9781"
+    },
+    {
+      "vuln_id": "CVE-2024-56326",
+      "repo_url": "https://github.com/pallets/jinja",
+      "fix_commit": "48b0687e05a5466a91cd5812d604fa37ad0943b4"
+    },
+    {
+      "vuln_id": "CVE-2025-27516",
+      "repo_url": "https://github.com/pallets/jinja",
+      "fix_commit": "90457bbf33b8662926ae65cdde4c4c32e756e403"
+    },
+    {
+      "vuln_id": "CVE-2024-4340",
+      "repo_url": "https://github.com/andialbrecht/sqlparse",
+      "fix_commit": "b4a39d9850969b4e1d6940d32094ee0b42a2cf03"
+    },
+    {
+      "vuln_id": "CVE-2025-61920",
+      "repo_url": "https://github.com/authlib/authlib",
+      "fix_commit": "867e3f87b072347a1ae9cf6983cc8bbf88447e5e"
+    },
+    {
+      "vuln_id": "CVE-2025-50181",
+      "repo_url": "https://github.com/urllib3/urllib3",
+      "fix_commit": "f05b1329126d5be6de501f9d1e3e36738bc08857"
+    }
+  ],
+  "selection_rule": "First ten fully validated complete-context candidates in the registered order, after documented compatibility review. Never select based on model repair outcomes.",
+  "candidate_order_reason": "First assess a small set of additional projects, then distinct vulnerabilities from projects with previously validated environments. Project reuse is disclosed; vulnerabilities are not assumed independent by project.",
+  "prospective_compatibility_rules": {
+    "https://github.com/jpadilla/pyjwt": {
+      "install": "python -m pip install pytest==7.4.4 cryptography==42.0.8",
+      "prefixes": [
+        "tests/"
+      ],
+      "patterns": [
+        "test_*.py",
+        "*_test.py"
+      ],
+      "reason": "Reuse the already validated runtime dependency versions and canonical pytest module discovery of this same project; source and all assertions remain unchanged. Every excluded helper/package path is recorded."
+    },
+    "https://github.com/zopefoundation/restrictedpython": {
+      "install": "python -m pip install --only-binary=:all: pytest==7.4.4 pytest-mock==3.12.0",
+      "prefixes": [
+        "tests/"
+      ],
+      "patterns": [
+        "test_*.py",
+        "*_test.py"
+      ],
+      "reason": "Reuse the already validated runtime dependency versions and canonical pytest module discovery of this same project; source and all assertions remain unchanged. Every excluded helper/package path is recorded."
+    },
+    "https://github.com/psf/requests": {
+      "install": "python -m pip install pytest==6.2.5 pytest-cov==3.0.0 coverage==7.6.1 pytest-httpbin==2.0.0 pytest-mock==2.0.0 httpbin==0.7.0 Flask==1.1.4 Werkzeug==1.0.1 Jinja2==2.11.3 itsdangerous==1.1.0 click==7.1.2 MarkupSafe==2.0.1 trustme==0.9.0 cryptography==42.0.8 urllib3==1.26.16 PySocks==1.7.1",
+      "prefixes": [
+        "tests/"
+      ],
+      "patterns": [
+        "test_*.py",
+        "*_test.py"
+      ],
+      "reason": "Reuse the already validated runtime dependency versions and canonical pytest module discovery of this same project; source and all assertions remain unchanged. Every excluded helper/package path is recorded."
+    },
+    "https://github.com/mmaitre314/picklescan": {
+      "install": "python -m pip install pytest==7.1.3 pytest-cov==3.0.0 requests==2.31.0 aiohttp==3.9.1 numpy==1.26.4 py7zr==0.22.0",
+      "prefixes": [
+        "tests/"
+      ],
+      "patterns": [
+        "test_*.py",
+        "*_test.py"
+      ],
+      "reason": "Reuse the already validated runtime dependency versions and canonical pytest module discovery of this same project; source and all assertions remain unchanged. Every excluded helper/package path is recorded."
+    },
+    "https://github.com/andialbrecht/sqlparse": {
+      "install": "python -m pip install pytest==7.4.4",
+      "prefixes": [
+        "tests/"
+      ],
+      "patterns": [
+        "test_*.py",
+        "*_test.py"
+      ],
+      "reason": "Reuse the already validated runtime dependency versions and canonical pytest module discovery of this same project; source and all assertions remain unchanged. Every excluded helper/package path is recorded."
+    },
+    "https://github.com/latchset/jwcrypto": {
+      "install": "python -m pip install pytest==7.4.4 cryptography==42.0.8",
+      "prefixes": [
+        "tests/"
+      ],
+      "patterns": [
+        "test_*.py",
+        "*_test.py"
+      ],
+      "reason": "Reuse the already validated runtime dependency versions and canonical pytest module discovery of this same project; source and all assertions remain unchanged. Every excluded helper/package path is recorded."
+    },
+    "https://github.com/pallets/jinja": {
+      "install": "python -m pip install pytest==7.4.4",
+      "prefixes": [
+        "tests/"
+      ],
+      "patterns": [
+        "test_*.py",
+        "*_test.py"
+      ],
+      "reason": "Reuse the already validated runtime dependency versions and canonical pytest module discovery of this same project; source and all assertions remain unchanged. Every excluded helper/package path is recorded."
+    },
+    "https://github.com/authlib/authlib": {
+      "install": "python -m pip install pytest==8.3.5 pytest-asyncio==0.26.0 pytest-env==1.1.5 pytest-django==4.11.1 coverage cryptography anyio cachelib Django==5.2.1 Flask==3.1.1 httpx==0.28.1 requests starlette[full]==0.46.2 Flask-SQLAlchemy==3.1.1 'pycryptodomex>=3.10,<4'",
+      "prefixes": [
+        "tests/"
+      ],
+      "patterns": [
+        "test_*.py",
+        "*_test.py"
+      ],
+      "reason": "Reuse the already validated runtime dependency versions and canonical pytest module discovery of this same project; source and all assertions remain unchanged. Every excluded helper/package path is recorded."
+    }
+  },
+  "shared_tools_root": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/.vul4py_tools",
+  "shared_tools_note": "Reuse installed base interpreters/compiler tools to save disk. New repositories, per-case environments, metadata and evidence are stored exclusively in this new campaign.",
+  "workers": 1,
+  "threads": 1,
+  "minimum_available_mib": 200,
+  "minimum_swap_free_mib": 512,
+  "minimum_free_disk_gib": 3.2,
+  "scan_timeout_s": 600,
+  "api_requests": 0,
+  "context_policy": "Unchanged existing collector: all target source files included, at most four files and 60000 characters.",
+  "protected_artifact_dirs": [
+    "experimento/runs",
+    "experimento/reports",
+    "paper-expansion-20261127T030718898388Z/model-experiment-20261128T142303259990Z",
+    "paper-expansion-20261127T030718898388Z/validated-selection",
+    "paper-expansion-20261127T030718898388Z/reviews",
+    "paper-expansion-20261127T030718898388Z/attempts"
+  ],
+  "protected_case_roots": [
+    "pilot-workspaces",
+    "paper-expansion-20261127T030718898388Z/workspaces"
+  ],
+  "protected_top_level_dirs": [
+    "paper-expansion-20261127T030718898388Z"
+  ]
+}

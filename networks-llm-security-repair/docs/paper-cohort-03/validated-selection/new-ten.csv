@@ -1,0 +1,11 @@
+vuln_id,repo_url,fix_commit
+CVE-2023-47163,https://github.com/remarshal-project/remarshal,fd6ac799a02f533c3fc243b49cdd6d21aa7ee494
+CVE-2025-61765,https://github.com/miguelgrinberg/python-socketio,53f6be094257ed81476b0e212c8cddd6d06ca39a
+CVE-2019-10800,https://github.com/codecov/codecov-python,2a80aa434f74feb31242b6f213b75ce63ae97902
+CVE-2025-59940,https://github.com/mondeja/mkdocs-include-markdown-plugin,7466d67aa0de8ffbc427204ad2475fed07678915
+CVE-2024-53861,https://github.com/jpadilla/pyjwt,33022c25525c1020869c71ce2a4109e44ae4ced1
+CVE-2023-41039,https://github.com/zopefoundation/RestrictedPython,4134aedcff17c977da7717693ed89ce56d54c120
+CVE-2025-1716,https://github.com/mmaitre314/picklescan,78ce704227c51f070c0c5fb4b466d92c62a7aa3d
+CVE-2023-30608,https://github.com/andialbrecht/sqlparse,c457abd5f097dd13fb21543381e7cfafe7d31cfb
+CVE-2024-47532,https://github.com/zopefoundation/RestrictedPython,d701cc36cccac36b21fa200f1f2d1945a9a215e6
+CVE-2025-22153,https://github.com/zopefoundation/RestrictedPython,48a92c5bb617a647cffd0dadd4d5cfe626bcdb2f

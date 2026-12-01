@@ -1,0 +1,197 @@
+{
+  "created_utc": "2026-11-27T03:07:18.899128+00:00",
+  "purpose": "Validate up to ten new baseline cases before any paid model generation",
+  "api_requests_authorized_in_this_phase": false,
+  "old_case_ids": [
+    "CVE-2021-32839",
+    "CVE-2022-29217",
+    "CVE-2022-3102",
+    "CVE-2023-26302",
+    "CVE-2023-32309",
+    "CVE-2023-32681",
+    "CVE-2023-34457",
+    "CVE-2023-37271",
+    "CVE-2025-43859",
+    "CVE-2025-46656"
+  ],
+  "selection_rule": "Ordered compatibility sample of distinct projects not in the original ten. The first ten eligible cases after documented environment-only fixes are retained. Selection never uses model repair outcomes.",
+  "primary": [
+    "CVE-2024-22195",
+    "CVE-2024-42353",
+    "CVE-2024-49768",
+    "CVE-2024-53981",
+    "CVE-2025-10157",
+    "CVE-2025-24359",
+    "CVE-2024-37891",
+    "CVE-2023-29483",
+    "CVE-2025-57804",
+    "CVE-2024-34078"
+  ],
+  "reserves": [
+    "CVE-2022-24065",
+    "CVE-2022-24439",
+    "CVE-2023-23934",
+    "CVE-2023-46446",
+    "CVE-2024-52804",
+    "CVE-2024-53848",
+    "CVE-2025-59420",
+    "CVE-2025-62708",
+    "CVE-2025-48994",
+    "CVE-2025-58438"
+  ],
+  "ordered_candidates": [
+    {
+      "vuln_id": "CVE-2024-22195",
+      "repo_url": "https://github.com/pallets/jinja",
+      "fix_commit": "716795349a41d4983a9a4771f7d883c96ea17be7",
+      "role": "primary",
+      "rank": 1
+    },
+    {
+      "vuln_id": "CVE-2024-42353",
+      "repo_url": "https://github.com/Pylons/webob",
+      "fix_commit": "f689bcf4f0a1f64f1735b1d5069aef5be6974b5b",
+      "role": "primary",
+      "rank": 2
+    },
+    {
+      "vuln_id": "CVE-2024-49768",
+      "repo_url": "https://github.com/Pylons/waitress",
+      "fix_commit": "e4359018537af376cf24bd13616d861e2fb76f65",
+      "role": "primary",
+      "rank": 3
+    },
+    {
+      "vuln_id": "CVE-2024-53981",
+      "repo_url": "https://github.com/Kludex/python-multipart",
+      "fix_commit": "c4fe4d3cebc08c660e57dd709af1ffa7059b3177",
+      "role": "primary",
+      "rank": 4
+    },
+    {
+      "vuln_id": "CVE-2025-10157",
+      "repo_url": "https://github.com/mmaitre314/picklescan",
+      "fix_commit": "28a7b4ef753466572bda3313737116eeb9b4e5c5",
+      "role": "primary",
+      "rank": 5
+    },
+    {
+      "vuln_id": "CVE-2025-24359",
+      "repo_url": "https://github.com/lmfit/asteval",
+      "fix_commit": "45bb47533f7abb5479618ae7f6a809215700dcb2",
+      "role": "primary",
+      "rank": 6
+    },
+    {
+      "vuln_id": "CVE-2024-37891",
+      "repo_url": "https://github.com/urllib3/urllib3",
+      "fix_commit": "40b6d1605814dd1db0a46e202d6e56f2e4c9a468",
+      "role": "primary",
+      "rank": 7
+    },
+    {
+      "vuln_id": "CVE-2023-29483",
+      "repo_url": "https://github.com/rthalley/dnspython",
+      "fix_commit": "0ea5ad0a4583e1f519b9bcc67cfac381230d9cf2",
+      "role": "primary",
+      "rank": 8
+    },
+    {
+      "vuln_id": "CVE-2025-57804",
+      "repo_url": "https://github.com/python-hyper/h2",
+      "fix_commit": "035e9899f95e3709af098f578bfc3cd302298e3a",
+      "role": "primary",
+      "rank": 9
+    },
+    {
+      "vuln_id": "CVE-2024-34078",
+      "repo_url": "https://github.com/matthiask/html-sanitizer",
+      "fix_commit": "48db42fc5143d0140c32d929c46b802f96913550",
+      "role": "primary",
+      "rank": 10
+    },
+    {
+      "vuln_id": "CVE-2022-24065",
+      "repo_url": "https://github.com/cookiecutter/cookiecutter",
+      "fix_commit": "fdffddb31fd2b46344dfa317531ff155e7999f77",
+      "role": "reserve",
+      "rank": 11
+    },
+    {
+      "vuln_id": "CVE-2022-24439",
+      "repo_url": "https://github.com/gitpython-developers/GitPython",
+      "fix_commit": "2625ed9fc074091c531c27ffcba7902771130261",
+      "role": "reserve",
+      "rank": 12
+    },
+    {
+      "vuln_id": "CVE-2023-23934",
+      "repo_url": "https://github.com/pallets/werkzeug",
+      "fix_commit": "cf275f42acad1b5950c50ffe8ef58fe62cdce028",
+      "role": "reserve",
+      "rank": 13
+    },
+    {
+      "vuln_id": "CVE-2023-46446",
+      "repo_url": "https://github.com/ronf/asyncssh",
+      "fix_commit": "83e43f5ea3470a8617fc388c72b062c7136efd7e",
+      "role": "reserve",
+      "rank": 14
+    },
+    {
+      "vuln_id": "CVE-2024-52804",
+      "repo_url": "https://github.com/tornadoweb/tornado",
+      "fix_commit": "d5ba4a1695fbf7c6a3e54313262639b198291533",
+      "role": "reserve",
+      "rank": 15
+    },
+    {
+      "vuln_id": "CVE-2024-53848",
+      "repo_url": "https://github.com/python-jsonschema/check-jsonschema",
+      "fix_commit": "c52714b85e6725b1b24516fbdedacb333b939152",
+      "role": "reserve",
+      "rank": 16
+    },
+    {
+      "vuln_id": "CVE-2025-59420",
+      "repo_url": "https://github.com/authlib/authlib",
+      "fix_commit": "6b1813e4392eb7c168c276099ff7783b176479df",
+      "role": "reserve",
+      "rank": 17
+    },
+    {
+      "vuln_id": "CVE-2025-62708",
+      "repo_url": "https://github.com/py-pdf/pypdf",
+      "fix_commit": "e51d07807ffcdaf18077b9486dadb3dc05b368da",
+      "role": "reserve",
+      "rank": 18
+    },
+    {
+      "vuln_id": "CVE-2025-48994",
+      "repo_url": "https://github.com/XML-Security/signxml",
+      "fix_commit": "e3c0c2b82a3329a65d917830657649c98b8c7600",
+      "role": "reserve",
+      "rank": 19
+    },
+    {
+      "vuln_id": "CVE-2025-58438",
+      "repo_url": "https://github.com/jjjake/internetarchive",
+      "fix_commit": "cba2d459e10a9489fb35caeba0b03e80f5f5d7c2",
+      "role": "reserve",
+      "rank": 20
+    }
+  ],
+  "eligibility": "scan status OK, executed functional tests pass on vulnerable/fixed, security failures on vulnerable pass on fixed, strict test identities and matching known skips",
+  "limits": {
+    "jobs": 1,
+    "memory_max_mib": 550,
+    "memory_swap_max_mib": 512,
+    "cpu_quota_percent": 80,
+    "disk_guard_gib": 3,
+    "memory_available_guard_mib": 200,
+    "scan_timeout_s": 600
+  },
+  "benchmark_commit": "f80f861012cb7b7cfeca7323be51d33e72eaf8f3",
+  "historical_selection_path": "/home/ec2-user/redes-final/github-publicacion/networks-llm-security-repair/dataset/selected_cases.csv",
+  "historical_selection_sha256": "3ac680537ca0e98cf373c908e9e23e668a5c62be47062b71de5613ccccf743ad"
+}

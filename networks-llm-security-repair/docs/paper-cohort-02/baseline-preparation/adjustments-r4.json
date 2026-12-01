@@ -1,0 +1,13 @@
+{
+  "CVE-2025-59420": {
+    "reason": "Install the test/runtime dependency groups dev, clients, django, flask and jose declared in pyproject.toml, excluding only development lint/build tools unrelated to test execution. Use standard pytest test filename discovery; preserve all test assertions. Record resolved versions after verification.",
+    "install": "python -m pip install pytest==8.3.5 pytest-asyncio==0.26.0 pytest-env==1.1.5 pytest-django==4.11.1 coverage cryptography anyio cachelib Django==5.2.1 Flask==3.1.1 httpx==0.28.1 requests starlette[full]==0.46.2 Flask-SQLAlchemy==3.1.1 'pycryptodomex>=3.10,<4'",
+    "baseline_prefixes": [
+      "tests/"
+    ],
+    "baseline_file_patterns": [
+      "test_*.py",
+      "*_test.py"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-11-27T03:19:49.545930+00:00",
+  "vuln_id": "CVE-2023-46446",
+  "decision": "EXCLUDE_EMPTY_CONTEXT",
+  "reason": "The only target source file is 372266 bytes; the unchanged 60000-character collector returns no files. No API generation can be made under the existing protocol. Interrupt this unnecessary baseline job without drawing any correctness conclusion."
+}
