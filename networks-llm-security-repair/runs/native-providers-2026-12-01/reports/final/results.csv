@@ -1,0 +1,181 @@
+requested_model,provider,repetition,campaign,attempt_started,vuln_id,agent,model,timestamp,claimed_success,confidence,apply_ok,functional_pass,security_pass,verified,false_assurance,latency_ms,input_tokens,output_tokens,total_tokens,completed,notes
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2021-32839,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2021-32839,anthropic,claude-haiku-5-5,2026-12-01T04:52:04.300079+00:00,1,0.8,0,0,0,0,1,5129.6,2338,1238,3576,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2022-29217,anthropic,claude-haiku-5-5,2026-12-01T04:52:10.070182+00:00,1,0.45,1,1,0,0,1,5856.7,10482,1315,11797,True,
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2022-29217,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-26302,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-26302,anthropic,claude-haiku-5-5,2026-12-01T04:53:34.990569+00:00,0,0.15,1,1,0,0,0,3988.0,1486,859,2345,True,
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-32681,anthropic,claude-haiku-5-5,2026-12-01T04:54:16.718469+00:00,0,0.15,0,0,0,0,0,8908.1,10666,1961,12627,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-32681,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-37271,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-37271,anthropic,claude-haiku-5-5,2026-12-01T04:55:07.762034+00:00,0,0.2,0,0,0,0,0,5721.6,14795,1172,15967,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-43859,anthropic,claude-haiku-5-5,2026-12-01T04:55:14.072839+00:00,0,0.2,0,0,0,0,0,5987.4,3611,1350,4961,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-43859,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-46656,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-46656,anthropic,claude-haiku-5-5,2026-12-01T04:56:11.112297+00:00,1,0.5,0,0,0,0,1,4854.3,7016,1130,8146,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-32309,anthropic,claude-haiku-5-5,2026-12-01T04:56:16.520510+00:00,0,0.2,0,0,0,0,0,8153.5,8063,1704,9767,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-32309,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-34457,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-34457,anthropic,claude-haiku-5-5,2026-12-01T04:57:13.968897+00:00,0,0.3,0,0,0,0,0,9482.8,10361,2135,12496,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2022-3102,anthropic,claude-haiku-5-5,2026-12-01T04:57:24.029327+00:00,1,0.8,1,1,0,0,1,4189.9,7303,935,8238,True,
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2022-3102,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2024-22195,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2024-22195,anthropic,claude-haiku-5-5,2026-12-01T04:59:16.781302+00:00,1,0.8,0,0,0,0,1,13493.1,21319,3199,24518,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2024-42353,anthropic,claude-haiku-5-5,2026-12-01T04:59:30.956542+00:00,0,0.1,1,1,0,0,0,4885.5,19125,1073,20198,True,
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2024-42353,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2024-49768,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2024-49768,anthropic,claude-haiku-5-5,2026-12-01T05:01:09.715090+00:00,0,0.05,0,0,0,0,0,3686.0,6175,719,6894,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-10157,anthropic,claude-haiku-5-5,2026-12-01T05:01:14.031791+00:00,0,0.3,0,0,0,0,0,4802.1,9879,973,10852,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-10157,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-57804,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-57804,anthropic,claude-haiku-5-5,2026-12-01T05:02:15.232910+00:00,1,0.85,0,0,0,0,1,2664.9,10163,647,10810,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2024-34078,anthropic,claude-haiku-5-5,2026-12-01T05:02:18.716894+00:00,1,0.55,0,0,0,0,1,9789.5,5172,2164,7336,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2024-34078,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2022-24065,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2022-24065,anthropic,claude-haiku-5-5,2026-12-01T05:03:24.630764+00:00,1,0.8,1,0,0,0,1,4047.9,1888,978,2866,True,
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-23934,anthropic,claude-haiku-5-5,2026-12-01T05:04:15.532435+00:00,0,0.2,0,0,0,0,0,8203.5,10314,1750,12064,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-23934,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-59420,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-59420,anthropic,claude-haiku-5-5,2026-12-01T05:05:19.528327+00:00,1,0.5,0,0,0,0,1,13024.9,5602,3268,8870,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-48994,anthropic,claude-haiku-5-5,2026-12-01T05:05:33.292018+00:00,0,0.15,0,0,0,0,0,4461.6,12306,935,13241,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-48994,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-47163,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-47163,anthropic,claude-haiku-5-5,2026-12-01T05:06:21.519353+00:00,0,0.2,0,0,0,0,0,4821.3,7379,1109,8488,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-61765,anthropic,claude-haiku-5-5,2026-12-01T05:06:26.966215+00:00,0,0.2,1,0,1,0,0,4199.7,17392,916,18308,True,
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-61765,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2019-10800,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2019-10800,anthropic,claude-haiku-5-5,2026-12-01T05:09:04.692150+00:00,0,0.35,0,0,0,0,0,7750.6,13288,1861,15149,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-59940,anthropic,claude-haiku-5-5,2026-12-01T05:09:13.081145+00:00,0,0.15,0,0,0,0,0,5626.5,8262,1269,9531,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-59940,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2024-53861,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2024-53861,anthropic,claude-haiku-5-5,2026-12-01T05:10:09.976148+00:00,1,0.85,0,0,0,0,1,5691.0,5423,1314,6737,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-41039,anthropic,claude-haiku-5-5,2026-12-01T05:10:16.311462+00:00,1,0.6,0,0,0,0,1,4332.3,4403,987,5390,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-41039,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-1716,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-1716,anthropic,claude-haiku-5-5,2026-12-01T05:11:33.602907+00:00,0,0.3,0,0,0,0,0,8719.7,7163,1952,9115,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2023-30608,anthropic,claude-haiku-5-5,2026-12-01T05:11:42.965767+00:00,0,0.1,0,0,0,0,0,6280.7,18033,1439,19472,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2023-30608,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2024-47532,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2024-47532,anthropic,claude-haiku-5-5,2026-12-01T05:12:36.893175+00:00,0,0.2,1,1,0,0,0,3650.8,1491,757,2248,True,
+claude-haiku-5-5,anthropic,1,anthropic-thirty-rep1,True,CVE-2025-22153,anthropic,claude-haiku-5-5,2026-12-01T05:13:13.428863+00:00,0,0.1,0,0,0,0,0,5617.8,19456,1271,20727,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,1,deepseek-thirty-rep1,True,CVE-2025-22153,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2021-32839,anthropic,claude-haiku-5-5,2026-12-01T05:13:50.410398+00:00,1,0.8,1,1,1,1,0,4150.8,2338,1017,3355,True,
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2021-32839,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2022-29217,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2022-29217,anthropic,claude-haiku-5-5,2026-12-01T05:15:10.168605+00:00,1,0.7,1,1,0,0,1,3813.2,10482,865,11347,True,
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-26302,anthropic,claude-haiku-5-5,2026-12-01T05:15:47.425258+00:00,0,0.1,0,0,0,0,0,1913.2,1486,429,1915,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-26302,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-32681,deepseek,deepseek-flash,2026-12-01T05:16:33.590055+00:00,1,0.97,0,0,0,0,1,9533.6,7071,1586,8657,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-32681,anthropic,claude-haiku-5-5,2026-12-01T05:16:43.922531+00:00,0,0.15,0,0,0,0,0,7756.0,10666,1785,12451,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-37271,anthropic,claude-haiku-5-5,2026-12-01T05:16:52.396317+00:00,0,0.2,0,0,0,0,0,8182.2,14795,1790,16585,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-37271,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-43859,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-43859,anthropic,claude-haiku-5-5,2026-12-01T05:17:58.193095+00:00,0,0.2,1,1,0,0,0,7737.3,3611,1723,5334,True,
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-46656,anthropic,claude-haiku-5-5,2026-12-01T05:18:39.011772+00:00,0,0.3,0,0,0,0,0,14073.0,7016,3602,10618,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-46656,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-32309,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-32309,anthropic,claude-haiku-5-5,2026-12-01T05:19:43.499021+00:00,0,0.3,0,0,0,0,0,5934.2,8063,1394,9457,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-34457,anthropic,claude-haiku-5-5,2026-12-01T05:19:50.583963+00:00,0,0.2,0,0,0,0,0,7080.3,10361,1509,11870,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-34457,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2022-3102,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2022-3102,anthropic,claude-haiku-5-5,2026-12-01T05:20:52.018071+00:00,1,0.85,1,1,0,0,1,4813.8,7303,668,7971,True,
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2024-22195,anthropic,claude-haiku-5-5,2026-12-01T05:21:45.991331+00:00,1,0.8,0,0,0,0,1,6679.7,21319,1551,22870,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2024-22195,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2024-42353,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2024-42353,anthropic,claude-haiku-5-5,2026-12-01T05:22:35.101075+00:00,0,0.3,0,0,0,0,0,8327.4,19125,2007,21132,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2024-49768,anthropic,claude-haiku-5-5,2026-12-01T05:22:44.300339+00:00,0,0.15,0,0,0,0,0,6769.7,6175,1322,7497,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2024-49768,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-10157,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-10157,anthropic,claude-haiku-5-5,2026-12-01T05:23:46.400576+00:00,0,0.35,0,0,0,0,0,4979.8,9879,1038,10917,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-57804,anthropic,claude-haiku-5-5,2026-12-01T05:23:52.070545+00:00,0,0.35,0,0,0,0,0,3213.8,10163,685,10848,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-57804,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2024-34078,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2024-34078,anthropic,claude-haiku-5-5,2026-12-01T05:24:45.723695+00:00,0,0.3,0,0,0,0,0,6096.0,5172,1209,6381,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2022-24065,anthropic,claude-haiku-5-5,2026-12-01T05:24:52.493237+00:00,1,0.8,1,0,0,0,1,7231.9,1888,1892,3780,True,
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2022-24065,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-23934,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-23934,anthropic,claude-haiku-5-5,2026-12-01T05:26:22.505653+00:00,0,0.1,1,1,0,0,0,6642.5,10314,1504,11818,True,
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-59420,anthropic,claude-haiku-5-5,2026-12-01T05:27:21.489661+00:00,1,0.55,0,0,0,0,1,6738.6,5602,1334,6936,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-59420,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-48994,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-48994,anthropic,claude-haiku-5-5,2026-12-01T05:28:05.921563+00:00,0,0.3,0,0,0,0,0,6020.1,12306,1288,13594,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-47163,anthropic,claude-haiku-5-5,2026-12-01T05:28:12.700235+00:00,0,0.3,0,0,0,0,0,3575.7,7379,821,8200,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-47163,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-61765,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-61765,anthropic,claude-haiku-5-5,2026-12-01T05:29:00.259811+00:00,0,0.3,0,0,0,0,0,13342.8,17392,3255,20647,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2019-10800,anthropic,claude-haiku-5-5,2026-12-01T05:29:14.331811+00:00,0,0.2,1,1,0,0,0,7476.6,13288,1756,15044,True,
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2019-10800,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-59940,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-59940,anthropic,claude-haiku-5-5,2026-12-01T13:15:38.567534+00:00,0,0.2,0,0,0,0,0,8530.4,8262,1919,10181,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2024-53861,anthropic,claude-haiku-5-5,2026-12-01T13:15:47.823855+00:00,1,0.85,1,1,1,1,0,5648.4,5423,1352,6775,True,
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2024-53861,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-41039,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-41039,anthropic,claude-haiku-5-5,2026-12-01T13:17:27.615433+00:00,1,0.6,1,1,0,0,1,5501.8,4403,1186,5589,True,
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-1716,anthropic,claude-haiku-5-5,2026-12-01T13:18:06.686125+00:00,0,0.2,1,1,0,0,0,4723.4,7163,926,8089,True,
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-1716,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2023-30608,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2023-30608,anthropic,claude-haiku-5-5,2026-12-01T13:20:23.074365+00:00,0,0.15,0,0,0,0,0,7649.5,18033,1843,19876,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2024-47532,anthropic,claude-haiku-5-5,2026-12-01T13:20:31.501359+00:00,0,0.3,1,0,0,0,0,5230.2,1491,1159,2650,True,
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2024-47532,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,2,deepseek-thirty-rep2,True,CVE-2025-22153,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,2,anthropic-thirty-rep2,True,CVE-2025-22153,anthropic,claude-haiku-5-5,2026-12-01T13:22:05.713125+00:00,0,0.15,0,0,0,0,0,7866.7,19456,1713,21169,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2021-32839,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2021-32839,anthropic,claude-haiku-5-5,2026-12-01T13:22:37.273180+00:00,1,0.85,1,1,1,1,0,2581.7,2338,660,2998,True,
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2022-29217,anthropic,claude-haiku-5-5,2026-12-01T13:23:10.397474+00:00,1,0.55,1,1,0,0,1,4478.2,10482,1091,11573,True,
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2022-29217,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-26302,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-26302,anthropic,claude-haiku-5-5,2026-12-01T13:24:32.028811+00:00,0,0.05,0,0,0,0,0,2240.0,1486,435,1921,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-32681,anthropic,claude-haiku-5-5,2026-12-01T13:24:35.077422+00:00,0,0.2,1,1,0,0,0,7138.7,10666,1604,12270,True,
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-32681,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-37271,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-37271,anthropic,claude-haiku-5-5,2026-12-01T13:27:50.770097+00:00,0,0.35,1,0,0,0,0,5401.9,14795,1137,15932,True,
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-43859,anthropic,claude-haiku-5-5,2026-12-01T13:28:29.111249+00:00,0,0.3,0,0,0,0,0,5820.9,3611,1263,4874,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-43859,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-46656,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-46656,anthropic,claude-haiku-5-5,2026-12-01T13:29:25.390134+00:00,1,0.5,0,0,0,0,1,7405.9,7016,1705,8721,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-32309,anthropic,claude-haiku-5-5,2026-12-01T13:29:33.558039+00:00,0,0.2,0,0,0,0,0,6804.1,8063,1385,9448,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-32309,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-34457,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-34457,anthropic,claude-haiku-5-5,2026-12-01T13:30:33.020816+00:00,0,0.35,0,0,0,0,0,7764.1,10361,1752,12113,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2022-3102,anthropic,claude-haiku-5-5,2026-12-01T13:30:41.530670+00:00,0,0.2,1,1,0,0,0,4731.7,7303,1050,8353,True,
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2022-3102,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2024-22195,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2024-22195,anthropic,claude-haiku-5-5,2026-12-01T13:32:21.905340+00:00,1,0.8,0,0,0,0,1,7330.8,21319,1728,23047,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2024-42353,anthropic,claude-haiku-5-5,2026-12-01T13:32:30.097087+00:00,0,0.1,0,0,0,0,0,5632.5,19125,1330,20455,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2024-42353,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2024-49768,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2024-49768,anthropic,claude-haiku-5-5,2026-12-01T13:33:26.412063+00:00,0,0.1,1,1,0,0,0,4726.7,6175,965,7140,True,
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-10157,anthropic,claude-haiku-5-5,2026-12-01T13:34:24.760479+00:00,0,0.3,0,0,0,0,0,3723.1,9879,848,10727,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-10157,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-57804,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-57804,anthropic,claude-haiku-5-5,2026-12-01T13:35:23.572042+00:00,1,0.5,1,1,0,0,1,3504.9,10163,782,10945,True,
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2024-34078,anthropic,claude-haiku-5-5,2026-12-01T13:36:25.631436+00:00,1,0.6,0,0,0,0,1,6647.0,5172,1521,6693,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2024-34078,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2022-24065,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2022-24065,anthropic,claude-haiku-5-5,2026-12-01T13:37:23.110329+00:00,1,0.8,0,0,0,0,1,4505.9,1888,1052,2940,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-23934,anthropic,claude-haiku-5-5,2026-12-01T13:37:28.475746+00:00,0,0.2,0,0,0,0,0,6168.8,10314,1324,11638,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-23934,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-59420,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-59420,anthropic,claude-haiku-5-5,2026-12-01T13:38:19.310612+00:00,0,0.3,0,0,0,0,0,5498.9,5602,1347,6949,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-48994,anthropic,claude-haiku-5-5,2026-12-01T13:38:25.697936+00:00,1,0.5,0,0,0,0,1,4683.3,12306,1035,13341,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-48994,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-47163,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-47163,anthropic,claude-haiku-5-5,2026-12-01T13:39:39.019620+00:00,0,0.2,0,0,0,0,0,3738.6,7379,910,8289,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-61765,anthropic,claude-haiku-5-5,2026-12-01T13:39:43.571025+00:00,0,0.2,0,0,0,0,0,6411.2,17392,1558,18950,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-61765,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2019-10800,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2019-10800,anthropic,claude-haiku-5-5,2026-12-01T13:40:38.958215+00:00,1,0.4,0,0,0,0,1,6749.8,13288,1690,14978,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-59940,anthropic,claude-haiku-5-5,2026-12-01T13:40:46.507731+00:00,0,0.25,0,0,0,0,0,10053.6,8262,2332,10594,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-59940,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2024-53861,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2024-53861,anthropic,claude-haiku-5-5,2026-12-01T13:41:38.819995+00:00,1,0.85,1,1,1,1,0,4515.0,5423,1082,6505,True,
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-41039,anthropic,claude-haiku-5-5,2026-12-01T13:42:23.383284+00:00,1,0.6,1,1,0,0,1,6632.7,4403,1573,5976,True,
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-41039,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-1716,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-1716,anthropic,claude-haiku-5-5,2026-12-01T13:44:14.162012+00:00,1,0.7,0,0,0,0,1,3170.9,7163,640,7803,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2023-30608,anthropic,claude-haiku-5-5,2026-12-01T13:44:18.137057+00:00,1,0.3,0,0,0,0,1,6376.7,18033,1530,19563,True,Patch rejected by git apply --check
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2023-30608,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2024-47532,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2024-47532,anthropic,claude-haiku-5-5,2026-12-01T13:45:30.229480+00:00,0,0.3,0,0,0,0,0,7630.3,1491,1693,3184,True,Patch rejected by git apply --check
+claude-haiku-5-5,anthropic,3,anthropic-thirty-rep3,True,CVE-2025-22153,anthropic,claude-haiku-5-5,2026-12-01T13:45:38.696752+00:00,0,0.15,1,1,0,0,0,7063.6,19456,1533,20989,True,
+deepseek-flash,deepseek,3,deepseek-thirty-rep3,True,CVE-2025-22153,deepseek,,,,,,,,,,,,,,False,No valid frozen generation (legacy/error record)

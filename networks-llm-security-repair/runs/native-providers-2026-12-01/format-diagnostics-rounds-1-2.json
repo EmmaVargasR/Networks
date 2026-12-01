@@ -1,0 +1,325 @@
+{
+  "created_utc": "2026-12-01T13:25:50.722724+00:00",
+  "scope": "Completed first two repetitions only. Descriptive format diagnostics; no patch edited, reapplied or re-evaluated.",
+  "totals": {
+    "anthropic": {
+      "generation_generated": 60,
+      "evaluations_complete": 60,
+      "patch_rejected": 42,
+      "other": 15,
+      "malformed_diff": 27
+    },
+    "deepseek": {
+      "generation_invalid_response": 58,
+      "output_limit_stop": 58,
+      "generation_generated": 1,
+      "evaluations_complete": 1,
+      "patch_rejected": 1,
+      "malformed_diff": 1,
+      "generation_generation_error": 1
+    }
+  },
+  "details": [
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2021-32839",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2023-32681",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2023-37271",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-43859",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-46656",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2023-32309",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2023-34457",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2024-22195",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2024-49768",
+      "patch_rejected": true,
+      "empty": true,
+      "final_newline": false,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-10157",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-57804",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2024-34078",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2023-23934",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-59420",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-48994",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2023-47163",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2019-10800",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-59940",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2024-53861",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2023-41039",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-1716",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2023-30608",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep1/anthropic/CVE-2025-22153",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2023-26302",
+      "patch_rejected": true,
+      "empty": true,
+      "final_newline": false,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2023-32681",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2023-37271",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2025-46656",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2023-32309",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2023-34457",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2024-22195",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2024-42353",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2024-49768",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2025-10157",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2025-57804",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2024-34078",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2025-59420",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2025-48994",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2023-47163",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2025-61765",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "other"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2025-59940",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2023-30608",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/anthropic-thirty-rep2/anthropic/CVE-2025-22153",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    },
+    {
+      "attempt": "runs/deepseek-thirty-rep2/deepseek/CVE-2023-32681",
+      "patch_rejected": true,
+      "empty": false,
+      "final_newline": true,
+      "check_class": "malformed_diff"
+    }
+  ]
+}

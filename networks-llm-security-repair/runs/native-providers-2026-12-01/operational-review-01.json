@@ -1,0 +1,8 @@
+{
+  "reviewed_utc": "2026-12-01T13:11:23.191958+00:00",
+  "reason": "Single HTTP 503 server response from DeepSeek. Preserve this failed generation as incomplete, skip its existing attempt on resume, and continue only subsequent independently scheduled jobs.",
+  "affected_attempt": "runs/deepseek-thirty-rep2/deepseek/CVE-2025-59940",
+  "generation_sha256": "998ef357666d6c9d762b7c9a3a7c6fdb9001c30f77960f1514cbb3b97a25d3b0",
+  "no_retry": true,
+  "no_protocol_or_script_change": true
+}

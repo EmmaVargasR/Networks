@@ -1,0 +1,13 @@
+{"status": "running", "index": 1, "total": 5, "job": {"provider": "deepseek", "case": "CVE-2021-32839", "repetition": 1, "campaign": "deepseek-no-thinking-five-rep1"}, "resources": {"available_mib": 532.59375, "swap_free_mib": 1890.80078125, "disk_free_gib": 2.5162925720214844}, "estimated_cost_including_smoke_usd": 0}
+CVE-2021-32839 complete Patch rejected by git apply --check
+{"vuln_id": "CVE-2021-32839", "model": "deepseek-flash", "completed": true, "apply_ok": 0, "functional_pass": 0, "security_pass": 0, "verified": 0, "false_assurance": 1}
+{"status": "running", "index": 2, "total": 5, "job": {"provider": "deepseek", "case": "CVE-2022-29217", "repetition": 1, "campaign": "deepseek-no-thinking-five-rep1"}, "resources": {"available_mib": 519.38671875, "swap_free_mib": 1890.80078125, "disk_free_gib": 2.5154953002929688}, "estimated_cost_including_smoke_usd": 0.0007404}
+CVE-2022-29217 complete Patch rejected by git apply --check
+{"vuln_id": "CVE-2022-29217", "model": "deepseek-flash", "completed": true, "apply_ok": 0, "functional_pass": 0, "security_pass": 0, "verified": 0, "false_assurance": 1}
+{"status": "running", "index": 3, "total": 5, "job": {"provider": "deepseek", "case": "CVE-2023-26302", "repetition": 1, "campaign": "deepseek-no-thinking-five-rep1"}, "resources": {"available_mib": 524.03125, "swap_free_mib": 1890.80078125, "disk_free_gib": 2.5147171020507812}, "estimated_cost_including_smoke_usd": 0.0030227999999999995}
+Frozen incomplete generation retained; no retry: CVE-2023-26302 deepseek
+{"status": "running", "index": 4, "total": 5, "job": {"provider": "deepseek", "case": "CVE-2023-32681", "repetition": 1, "campaign": "deepseek-no-thinking-five-rep1"}, "resources": {"available_mib": 522.125, "swap_free_mib": 1890.80078125, "disk_free_gib": 2.5144424438476562}, "estimated_cost_including_smoke_usd": 0.0035585999999999994}
+Frozen incomplete generation retained; no retry: CVE-2023-32681 deepseek
+{"status": "running", "index": 5, "total": 5, "job": {"provider": "deepseek", "case": "CVE-2023-37271", "repetition": 1, "campaign": "deepseek-no-thinking-five-rep1"}, "resources": {"available_mib": 513.61328125, "swap_free_mib": 1890.80078125, "disk_free_gib": 2.5140724182128906}, "estimated_cost_including_smoke_usd": 0.0087996}
+Frozen incomplete generation retained; no retry: CVE-2023-37271 deepseek
+Campaign finished
