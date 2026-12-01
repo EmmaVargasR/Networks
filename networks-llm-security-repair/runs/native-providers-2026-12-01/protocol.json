@@ -1,0 +1,1898 @@
+{
+  "created_utc": "2026-12-01T04:48:23.475843+00:00",
+  "status": "frozen_ready_for_private_launch",
+  "root": "/home/ec2-user/redes-final",
+  "cases": {
+    "CVE-2021-32839": {
+      "repo_url": "https://github.com/andialbrecht/sqlparse",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2021-32839",
+      "vulnerable_ref": "e66046785b816e5c2d22f101f36faefd19c4a771",
+      "fixed_ref": "8238a9e450ed1524e40cb3a8b0b3c00606903aeb",
+      "prompt_sha256": "241c329b815fdc1eca5921eb8d1e009c61b21e071dd54ab0d85aabff76b58908",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "d75736144a69ddcfa4a39f01ac7a225b41f8c3158e1beb9cfcfc0b1fb7dc0a3a"
+    },
+    "CVE-2022-29217": {
+      "repo_url": "https://github.com/jpadilla/pyjwt",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2022-29217",
+      "vulnerable_ref": "24b29adfebcb4f057a3cef5aaf35653bc0c1c8cc",
+      "fixed_ref": "9c528670c455b8d948aff95ed50e22940d1ad3fc",
+      "prompt_sha256": "c9e7c3eda62ade72fcebd00f7f7fdd1781476a00816bb2cdfc950e2c20216db2",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "65b83c2c6fab17342d47f63fa1ef528884560c00638fbafe23c4ad198e8c6095"
+    },
+    "CVE-2023-26302": {
+      "repo_url": "https://github.com/executablebooks/markdown-it-py",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2023-26302",
+      "vulnerable_ref": "6491bc2491a07a8072e5d40f27eab6430585c42c",
+      "fixed_ref": "53ca3e9c2b9e9b295f6abf7f4ad2730a9b70f68c",
+      "prompt_sha256": "6cc0e04fbb6e2afa45b72c016023ee883f719504a08cd567816485fd5b03ffea",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "cce48463fa9edeabfd693097ea3a738cfc233aca14931122024def6465d25387"
+    },
+    "CVE-2023-32681": {
+      "repo_url": "https://github.com/psf/requests",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2023-32681",
+      "vulnerable_ref": "302225334678490ec66b3614a9dddb8a02c5f4fe",
+      "fixed_ref": "74ea7cf7a6a27a4eeb2ae24e162bcc942a6706d5",
+      "prompt_sha256": "29d5b983bd91bfe1b91442a81ba70b43b9cd3077fa0ffaeb7cc730317d0a8950",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "0a4dfff3763c883101ccdeadedbdcba3886170252bbe97df145e8f530dd5e426"
+    },
+    "CVE-2023-37271": {
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2023-37271",
+      "vulnerable_ref": "b82d5821d1669ff56b4264c39b01e658a62875e9",
+      "fixed_ref": "c8eca66ae49081f0016d2e1f094c3d72095ef531",
+      "prompt_sha256": "9681f043111db424df68a5f8438878af4ece9a097ed5b6b7d18ff4941bcadb3b",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "958a556af70f2acb644ebe389353f9a7db935c5eeadfed62d574c1373331b5ee"
+    },
+    "CVE-2025-43859": {
+      "repo_url": "https://github.com/python-hyper/h11",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2025-43859",
+      "vulnerable_ref": "9462006f6ce4941661888228cbd4ac1ea80689b0",
+      "fixed_ref": "114803a29ce50116dc47951c690ad4892b1a36ed",
+      "prompt_sha256": "8c3f2e69ffd3bf3621c81206878dce2ab1b7dc99ac8780e2515ec2d89b92f824",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "5f4e912ec68cf9e7420da1261447c4a9b7c07596f45bfa490bea39bf1d3fc03b"
+    },
+    "CVE-2025-46656": {
+      "repo_url": "https://github.com/matthewwithanm/python-markdownify",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2025-46656",
+      "vulnerable_ref": "fe8a821a20629594668288cdfcfe74dd07b62bbf",
+      "fixed_ref": "959561879693bf4a576f99c6733b50b01186aa08",
+      "prompt_sha256": "cdfd4b023048f7eff9b9a72f4f566d066e698de5f8228fe72195a763ffc7fa1b",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "9b2b25e999aeef8ad64732958dacfb3238dcfc76bfba9b4e3b2724684d0aebd4"
+    },
+    "CVE-2023-32309": {
+      "repo_url": "https://github.com/facelessuser/pymdown-extensions",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2023-32309",
+      "vulnerable_ref": "a8fb9666566dfb7e86094082860b5616885d35f4",
+      "fixed_ref": "b7bb4878d6017c03c8dc97c42d8d3bb6ee81db9d",
+      "prompt_sha256": "df2f3a77a57aa1da10ee0f338213997a15e68bd2927fc2919d5f3c7960f15f4a",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "b92dd3cbee318b38d30a36c83920b4aa5fdff07234fb2ec250ca5db47871d489"
+    },
+    "CVE-2023-34457": {
+      "repo_url": "https://github.com/MechanicalSoup/MechanicalSoup",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2023-34457",
+      "vulnerable_ref": "b9c8a0c48e44d70b9128a8e0befa3a50df0e4b58",
+      "fixed_ref": "d57c4a269bba3b9a0c5bfa20292955b849006d9e",
+      "prompt_sha256": "39a74e94cb3f5f6509cb8ca48eec1ca02156a3dd7c149e08494f69ce2f80f419",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "5ca08688cddf6c49a848598f5f19c9e98f08be0d1bfae4d963a155cecfe3670e"
+    },
+    "CVE-2022-3102": {
+      "repo_url": "https://github.com/latchset/jwcrypto",
+      "workspace": "/home/ec2-user/redes-final/pilot-workspaces/CVE-2022-3102",
+      "vulnerable_ref": "5a13cfc6b79f75c3194343c73e00a1fd25370d57",
+      "fixed_ref": "f4e912f83cb578e2cd47f8a9398bf15f680bf558",
+      "prompt_sha256": "dd9368c9d58df9aff2e1da0b234caa6e9db105032374ab9ad5c25b3b7658e37e",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "f3a5f545485c7d775c806d49a36e08594909944e05a307d6a3e145690d1374a5"
+    },
+    "CVE-2024-22195": {
+      "repo_url": "https://github.com/pallets/jinja",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-22195",
+      "vulnerable_ref": "d84a1743e4158733222105ff3b9c9d5da108868f",
+      "fixed_ref": "716795349a41d4983a9a4771f7d883c96ea17be7",
+      "prompt_sha256": "f4002af803a11dcdcc32ff2c15304c1cde6a355b60515de1c9048dcdb2464bd5",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "85ab4ec009eb7f456a4e0da24bc971eb2bc19c66406fbfd2598f5ef00145def1"
+    },
+    "CVE-2024-42353": {
+      "repo_url": "https://github.com/Pylons/webob",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-42353",
+      "vulnerable_ref": "7bf29f1f9a0e90e1fee3cc4110c1a37d942101f2",
+      "fixed_ref": "f689bcf4f0a1f64f1735b1d5069aef5be6974b5b",
+      "prompt_sha256": "34c6f5aa8a47faf68ba8a393ae6b75b68753561388354f559de35223cac89967",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "00884cc7ef1169a8c445cc059960516c44c6220a92ab4411041ec873a65cbbd8"
+    },
+    "CVE-2024-49768": {
+      "repo_url": "https://github.com/Pylons/waitress",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768",
+      "vulnerable_ref": "fdd2ecfd325af2f419d91c62b2551e2c3922f686",
+      "fixed_ref": "e4359018537af376cf24bd13616d861e2fb76f65",
+      "prompt_sha256": "23177d2816e8a2918132dce59476e94d3d145b182293066a75b307a58c6b972d",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "d61d8d3098abfe81ea2e4210c2e15e6883b29f05d8b5b643fe27f5cac0813fe0"
+    },
+    "CVE-2025-10157": {
+      "repo_url": "https://github.com/mmaitre314/picklescan",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-10157",
+      "vulnerable_ref": "1931c2d04eaca8d20597705ff39cab78ba364e4b",
+      "fixed_ref": "28a7b4ef753466572bda3313737116eeb9b4e5c5",
+      "prompt_sha256": "dce0a5df31e407e3bd68cde8ebbe5abebc65a8fd56878cf921c4cdb1da18119b",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "448d311d6f01adffed7ee3dbbe2c9ddaaec2c3a551b5b46855ad4a961b855903"
+    },
+    "CVE-2025-57804": {
+      "repo_url": "https://github.com/python-hyper/h2",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-57804",
+      "vulnerable_ref": "883ed37be42592b2f0aa0caddab6ca5e3d668fa3",
+      "fixed_ref": "035e9899f95e3709af098f578bfc3cd302298e3a",
+      "prompt_sha256": "520a5e0dfe8461d57d2b3222710431a8678ea104aa13cd9ac75a10406582dfac",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "b1a43cda7c0424edd3e927757771ed216e7e8a1049cdf0c5fd49dbf7a77027ec"
+    },
+    "CVE-2024-34078": {
+      "repo_url": "https://github.com/matthiask/html-sanitizer",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-34078",
+      "vulnerable_ref": "207a8927b6d09a37054ba7304a003e1ab2da2290",
+      "fixed_ref": "48db42fc5143d0140c32d929c46b802f96913550",
+      "prompt_sha256": "cfcd23e79af8eb58c84fecccd19fe9c7cf5a7802ddaec4a7b8ffbbbf76fa80e1",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "77c23233f6597d53846720df82e4461d196770dd79de35fc4b0be20b75183216"
+    },
+    "CVE-2022-24065": {
+      "repo_url": "https://github.com/cookiecutter/cookiecutter",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065",
+      "vulnerable_ref": "94036d0324d09cd6a4eb5e2a5707062c1e409cd1",
+      "fixed_ref": "fdffddb31fd2b46344dfa317531ff155e7999f77",
+      "prompt_sha256": "40b507497f0842cb8d8a60a78111dbe2dea0523265e82b809e1d8e385556fbd4",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "cb5c659e2f6eaa0497348bc7c89ea66f21c53061a75615580e565d295d03369e"
+    },
+    "CVE-2023-23934": {
+      "repo_url": "https://github.com/pallets/werkzeug",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934",
+      "vulnerable_ref": "7c7ce5cb73f3f7d3b9c09340e4f322aeb583dbc5",
+      "fixed_ref": "cf275f42acad1b5950c50ffe8ef58fe62cdce028",
+      "prompt_sha256": "4ebc494af3d34503e0b85888b58afa6f9330d37a55aa6ca9ba1456279e24ee34",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "76534f0b3f117dfcfd8493ad6f930ab2745735387b02ad6a457a4d051c3a50a8"
+    },
+    "CVE-2025-59420": {
+      "repo_url": "https://github.com/authlib/authlib",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-59420",
+      "vulnerable_ref": "99e330f2845286f100644b606890709a3432630f",
+      "fixed_ref": "6b1813e4392eb7c168c276099ff7783b176479df",
+      "prompt_sha256": "dd0c547cce48f2081a4db87d556872b4dc693364691b650a7e7b61553e11feed",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "482dfb3c5585df763bba6328e77fbd514f8f12d04c01dbd6a5fe260334776c72"
+    },
+    "CVE-2025-48994": {
+      "repo_url": "https://github.com/XML-Security/signxml",
+      "workspace": "/home/ec2-user/redes-final/paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-48994",
+      "vulnerable_ref": "1b501faaacf34cf978a52dbc6915ec11e27611cd",
+      "fixed_ref": "e3c0c2b82a3329a65d917830657649c98b8c7600",
+      "prompt_sha256": "dd1068a6a69f4d76946169fbf795f70f16691803b0b187c288759ec131b71b04",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "f7d6ddeab658a2d3d4ba048e6acd40583f3f2c5128a3f38122bd520a75868b66"
+    },
+    "CVE-2023-47163": {
+      "repo_url": "https://github.com/remarshal-project/remarshal",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2023-47163",
+      "vulnerable_ref": "d95a1846b9e54efeb570ce80f93f24ab13db9976",
+      "fixed_ref": "fd6ac799a02f533c3fc243b49cdd6d21aa7ee494",
+      "prompt_sha256": "bf82b2450f8731d4051d3b558a45f56a994e035c08324ca81c97fee2f4f22968",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "8570a7cb06b067a1e97b173fb933dc36466bdb892f335f3560fe6e373af7fe70"
+    },
+    "CVE-2025-61765": {
+      "repo_url": "https://github.com/miguelgrinberg/python-socketio",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765",
+      "vulnerable_ref": "a59c6f520059eb095ab4472e5192ce3e486875d9",
+      "fixed_ref": "53f6be094257ed81476b0e212c8cddd6d06ca39a",
+      "prompt_sha256": "95fb984743b22fbd421c92017a776063de73e34c1523f7ee762d3e35611f5b2f",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "bf30d82ca2e7d099570312102047393983a8b0a677f9ee343359947f3f0adf30"
+    },
+    "CVE-2019-10800": {
+      "repo_url": "https://github.com/codecov/codecov-python",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2019-10800",
+      "vulnerable_ref": "73b1b138ec40912eee6fed02636be6011105706e",
+      "fixed_ref": "2a80aa434f74feb31242b6f213b75ce63ae97902",
+      "prompt_sha256": "3dff90cf29ff2a64c844d561fb69e686bf231db9deb676b30cb3ea46a2c485f3",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "bb415a4f1f8e62203a5fd07cdad85ac5e8af8d30c15f3e043666cd560739dd66"
+    },
+    "CVE-2025-59940": {
+      "repo_url": "https://github.com/mondeja/mkdocs-include-markdown-plugin",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2025-59940",
+      "vulnerable_ref": "1ae8fca510cb5b18f164aaefb855a07f522ec8ff",
+      "fixed_ref": "7466d67aa0de8ffbc427204ad2475fed07678915",
+      "prompt_sha256": "e6ed3ed980e43b04bc5c8ab28640bb73628dada1427f18f9c8fff2c17fb02589",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "52927a6adbe779db3da8527acdcf9ffae288cb33781069bc4d66ea688d2a350d"
+    },
+    "CVE-2024-53861": {
+      "repo_url": "https://github.com/jpadilla/pyjwt",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2024-53861",
+      "vulnerable_ref": "783f324e5d2155462515ced45718fc164dd04db2",
+      "fixed_ref": "33022c25525c1020869c71ce2a4109e44ae4ced1",
+      "prompt_sha256": "ac3170f67c8c925dc1f11a70b2f17a5bf33091aeee1c718a5588ff52ec23f30d",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "0cc61aa674dddbd9abc048f4223a97d902800171201429bd637618afc95293fe"
+    },
+    "CVE-2023-41039": {
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2023-41039",
+      "vulnerable_ref": "41a183d59a0224e86cb3e8c5eab9b75f5bfe2d62",
+      "fixed_ref": "4134aedcff17c977da7717693ed89ce56d54c120",
+      "prompt_sha256": "41bc986bbb12984abb0ec4e8fe347b86a18062b374d812e592f6fdc14d02d23a",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "899a4c3a901ba2ab0c2d67dbb4e539dda7269d674f0440aa484a0218687799f9"
+    },
+    "CVE-2025-1716": {
+      "repo_url": "https://github.com/mmaitre314/picklescan",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2025-1716",
+      "vulnerable_ref": "25d753f4b9a27ce141a43df3bf88d731800593d9",
+      "fixed_ref": "78ce704227c51f070c0c5fb4b466d92c62a7aa3d",
+      "prompt_sha256": "497670beaa00c509dd9d061175529ef605b85cbeb3ae3ebac4a9cb6457df2948",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "b77f145fe1bc7bc6de05acd5095402927a5aa8e67a24b116d2474a908d5d0f60"
+    },
+    "CVE-2023-30608": {
+      "repo_url": "https://github.com/andialbrecht/sqlparse",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2023-30608",
+      "vulnerable_ref": "b949fdf9a1538f98b57612bef6306fc38f32aaf7",
+      "fixed_ref": "c457abd5f097dd13fb21543381e7cfafe7d31cfb",
+      "prompt_sha256": "4e4207a3de1cb5c6a30059f6c959ab2c2f0d9464366543dcf453a53bc7cb9ea8",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "58f6b2ad81a9710b6789cabe4a4aa37cad54398ce7494c90f8fc3fdcb6ad4fe6"
+    },
+    "CVE-2024-47532": {
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2024-47532",
+      "vulnerable_ref": "57a2acb3ac7bfe320dcc8d7771f20710cd91bbe9",
+      "fixed_ref": "d701cc36cccac36b21fa200f1f2d1945a9a215e6",
+      "prompt_sha256": "546492c14ed0fda194f6e21bded109cd0ad121d6281f0a6f8b835c08f2b61a97",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "a7948fb493cf2091375ea5dc3094771e418a861fd53790e879930e241cb84b76"
+    },
+    "CVE-2025-22153": {
+      "repo_url": "https://github.com/zopefoundation/RestrictedPython",
+      "workspace": "/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2025-22153",
+      "vulnerable_ref": "f4c1c1b5d31866de61c09143f3b009bfe8b2a0a0",
+      "fixed_ref": "48a92c5bb617a647cffd0dadd4d5cfe626bcdb2f",
+      "prompt_sha256": "24e11660020efb916ef1dfb74a89a908e6f65b44d445291ad4fa18e2b0509231",
+      "system_sha256": "29b51f9036eaa383683db5458473c63ed93cff09007b4c63e7bffd6abbccb6db",
+      "user_sha256": "98f2c743676ca92c4a2b0185a265fb8c4c5bc1a9b2755962d13515291f338171"
+    }
+  },
+  "schedule": [
+    {
+      "provider": "deepseek",
+      "case": "CVE-2021-32839",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2021-32839",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-29217",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-29217",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-26302",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-26302",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32681",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32681",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-37271",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-37271",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-43859",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-43859",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-46656",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-46656",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32309",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32309",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-34457",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-34457",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-3102",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-3102",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-22195",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-22195",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-42353",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-42353",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-49768",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-49768",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-10157",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-10157",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-57804",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-57804",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-34078",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-34078",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-24065",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-24065",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-23934",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-23934",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59420",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59420",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-48994",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-48994",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-47163",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-47163",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-61765",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-61765",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2019-10800",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2019-10800",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59940",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59940",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-53861",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-53861",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-41039",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-41039",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-1716",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-1716",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-30608",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-30608",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-47532",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-47532",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-22153",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-22153",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2021-32839",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2021-32839",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-29217",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-29217",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-26302",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-26302",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32681",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32681",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-37271",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-37271",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-43859",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-43859",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-46656",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-46656",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32309",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32309",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-34457",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-34457",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-3102",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-3102",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-22195",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-22195",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-42353",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-42353",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-49768",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-49768",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-10157",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-10157",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-57804",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-57804",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-34078",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-34078",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-24065",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-24065",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-23934",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-23934",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59420",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59420",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-48994",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-48994",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-47163",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-47163",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-61765",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-61765",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2019-10800",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2019-10800",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59940",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59940",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-53861",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-53861",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-41039",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-41039",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-1716",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-1716",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-30608",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-30608",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-47532",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-47532",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-22153",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-22153",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2021-32839",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2021-32839",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-29217",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-29217",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-26302",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-26302",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32681",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32681",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-37271",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-37271",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-43859",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-43859",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-46656",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-46656",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32309",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32309",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-34457",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-34457",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-3102",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-3102",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-22195",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-22195",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-42353",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-42353",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-49768",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-49768",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-10157",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-10157",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-57804",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-57804",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-34078",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-34078",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-24065",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-24065",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-23934",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-23934",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59420",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59420",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-48994",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-48994",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-47163",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-47163",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-61765",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-61765",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2019-10800",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2019-10800",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59940",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59940",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-53861",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-53861",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-41039",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-41039",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-1716",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-1716",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-30608",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-30608",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-47532",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-47532",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-22153",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3"
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-22153",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3"
+    }
+  ],
+  "models": {
+    "anthropic": "claude-haiku-5-5",
+    "deepseek": "deepseek-flash"
+  },
+  "planned_new_attempts": 180,
+  "existing_attempts": 180,
+  "prior_response_ids": [
+    "chatcmpl-EnQ7Nm2Igg3ScgPVqbK7FJQhcMTKF",
+    "chatcmpl-EnQCkwvok7bH53q4m2edcNKVCG7iK",
+    "chatcmpl-EnQZA4RdHjTpkDBcbkYJt4lQXZlWL",
+    "chatcmpl-EnQZsotzkUzsZanvuVCBzj7uGk9ZE",
+    "chatcmpl-EnQuFCTb2O35dWQBoV9ijVFNVXqGJ",
+    "chatcmpl-EncvAOm8GEjdAZSwxLFD5EczemV3r",
+    "chatcmpl-EncvH1h9gat00aki9Qamhz77YvWrI",
+    "chatcmpl-EncvSo86vl7ik3BDfpncqaV1NudSo",
+    "chatcmpl-EncvbiLgUSqPjJQEqJiMa55hTYqOl",
+    "chatcmpl-EncvqqGavFV3RKJ5OjzcSIpObCn7I",
+    "chatcmpl-EnnsvFBE5O6RYvZrf9EcaaIilUINn",
+    "chatcmpl-EnntWAu4JxQTkTUaXv6zhhh7ATWUz",
+    "chatcmpl-Ennu88CqS8vKTd5xH0SCJMiAXfGi8",
+    "chatcmpl-EnnukkjqVWyq8C529HT5EMtxp8AG9",
+    "chatcmpl-Ennx1cdIDyNHu5gQ09atYcsxCECtf",
+    "chatcmpl-EnnxDwHO3Uwz60gegQhebyAurEVNx",
+    "chatcmpl-EnnxMElpC4XXZgD8Nh70Kfjtn7dJa",
+    "chatcmpl-Ennxuh3QabgHjB1MXq09hxgVZwtPq",
+    "chatcmpl-Enny4sAEchRTbCID68IENha2XN1eE",
+    "chatcmpl-EnnyHG0oYietihJzUxsGbOUObe7WK",
+    "chatcmpl-EnvMPDJ1bVOx8aYLD8WC7FoItw0Rs",
+    "chatcmpl-EnvMVAKCnza21eSu4FmcFtphYeftb",
+    "chatcmpl-EnvMdgXzUL4n2GbxDG9b12oExVKeR",
+    "chatcmpl-EnvNFXXobREI8l0M1ULiONfIOXxdm",
+    "chatcmpl-EnvNN0Bbr2wsFw6QHdgUcZr8ouaz6",
+    "chatcmpl-EnvNytTs2BbdwdpMlSTrOvdjjqFxT",
+    "chatcmpl-EnvOYP2xwBMbBrUNmJEYQJLxRsE8h",
+    "chatcmpl-EnvQrEaD8blWFNEiDnaaka351SsDZ",
+    "chatcmpl-EnvQyTHZBYc4kNT6mcpeaDXFJdOOT",
+    "chatcmpl-EnvRVBLPsmyEcTjP0igtzhcNelZi4",
+    "chatcmpl-EnvRfu7zQ4jRJWDhMCz3Kpktqqp9o",
+    "chatcmpl-EnvSF5IMGDSFXH8e9ZfXAgpVVBoEk",
+    "chatcmpl-EnvSNJ0P9QdZ6Fgy1ccO46BASFUHk",
+    "chatcmpl-EnvSU6lkGl1thth5qm8xD2ky89hVV",
+    "chatcmpl-EnvT46Q3cjtjvlYhKCWIfZl0k8bWA",
+    "chatcmpl-EnvTCFHrjg44owaSxErJJO4u1KKiM",
+    "chatcmpl-EnvTJM35h7fwxRSyUq5jaTfvQKa31",
+    "chatcmpl-EnvTPiLF1YlGxNUN37BMD5qgAWyRM",
+    "chatcmpl-EnvTXHt6onN0UHuA32dKXtd5Tsw3N",
+    "chatcmpl-EnvThsfcFEFktogeWZT6qvxfEE2rG",
+    "chatcmpl-EnvUN0mCuWPNJmKOTePwsI7EwT2Ey",
+    "chatcmpl-EnvUUiYDRy4U2xkzFwlpi9WcMAHcJ",
+    "chatcmpl-EnvUxD013zSA0xLo2qIv4gYMXvDAh",
+    "chatcmpl-EnvV3uFlNRFyeG35LNnA34EMdbi9H",
+    "chatcmpl-EnvV91CjEcNOWULYWViSLiWSiBJgs",
+    "chatcmpl-EnvViI8KYZBBtu6riVGjsot8LAvkg",
+    "chatcmpl-EnvWHvwHoBapHcbRcXft0mjXSgSE2",
+    "chatcmpl-EnvWP43mZ6GjFzFvrSjKjrJvvOcFS",
+    "chatcmpl-EnvYfBclNiFbd4qbBqaEOmBnWG3kQ",
+    "chatcmpl-EnvYoN4Y0duSyzHUPziGs8BORaOZc",
+    "chatcmpl-EnvYv5e7wjCUj5ORKe3QHRYwrNS3J",
+    "chatcmpl-EnvZ238wwzq1VY95e4PiYOoF8xcYF",
+    "chatcmpl-EnvZa6rW9H4x6oz9OCm5MqsnUBZIL",
+    "chatcmpl-EnvaFa9uoZC4u27DRaaF11Tw0d18t",
+    "chatcmpl-EnvaNlqhINmGfQtwDMUXQIQrQKdAF",
+    "chatcmpl-EnvaUdHr6IyiEIyUo1DzpW2IZZnWX",
+    "chatcmpl-EnvaaWPrUnGQxOTQq3zjnn4xA3bVP",
+    "chatcmpl-EnvajHUGYEb4UQdREFNCvouLQepJ6",
+    "chatcmpl-EnvapWwbKQcQFoM067veMSvH7pyJX",
+    "chatcmpl-EnvbZCD6xC7Wset9Xxf4AVXz3RFOo",
+    "chatcmpl-Epi1HWQry0quhYhj01aakcrVenapi",
+    "chatcmpl-Epi1PU87xFI9FX00doM8QwXfbQh8E",
+    "chatcmpl-Epi1U58A1Bx4VBCwmEqGyWJAlDWTl",
+    "chatcmpl-Epi1dXiqobvEfSTHn1sj2mds0YlgV",
+    "chatcmpl-Epi1l3wclj7RutY3wLHktwPzY48qf",
+    "chatcmpl-Epi2jYIcQ9ATLV3dCc6PtBhg5X6Sv",
+    "chatcmpl-Epi2sFl31KDGFAvzWImrUCG7fPs8n",
+    "chatcmpl-Epi30mtQ3M0EaG75gWRiz2R2Bucby",
+    "chatcmpl-Epi3uRXjTwrY5A2MswShmiaDYjRCt",
+    "chatcmpl-Epi43JxNgbl4qviQc8al3kcDO8qFT",
+    "chatcmpl-Epi4ACGFwOPVb6eDRGbZshGYjeRPe",
+    "chatcmpl-Epi4Hcimht76BgFx9iPPmqxZX71WI",
+    "chatcmpl-Epi4wR3JZcfadPl8J0busix6TmnFF",
+    "chatcmpl-Epi5k8fBhMNLVYYOjkuu8xuCKpPKu",
+    "chatcmpl-Epi5qS1q66VOlOpqbBEdwKyCld0s0",
+    "chatcmpl-Epi5vpg4eMHoqHdJIsRXWc60RAv9w",
+    "chatcmpl-EpiHX385hqTbO5OpIcsXVPKwqxrqc",
+    "chatcmpl-EpiHj6beOmXLuOcQTKpasZc0TCkLZ",
+    "chatcmpl-EpiHqMV6Mj0hVB6juY0BfrZbiv0JF",
+    "chatcmpl-EpiI0q2phJVdcCa6CJW6aKlhAjbWq",
+    "chatcmpl-EpiKrgXDMxELJN0HP6eBNHnG4jzXz",
+    "chatcmpl-EpiKxTn0kR0uhYA2HhhI4FXVm4wvt",
+    "chatcmpl-EpiL6yL0xykJscYWKJaDVUAg2dOzH",
+    "chatcmpl-EpiLulB4Dd3CKmkR4AB4CTccm9ppk",
+    "chatcmpl-EpiM2KBSfIqO893JwccfRgEBQR9OH",
+    "chatcmpl-EpiM9cb9EipJbtN5hsCtheUBO5rpl",
+    "chatcmpl-EpigdJLEORZqJL2iSn4ilTfeGcm80",
+    "chatcmpl-EpihVau0G49iU80W9FuaXlsJweDL9",
+    "chatcmpl-EpihfWcl50f8VXKdVAIxIQxwZVf4Q",
+    "chatcmpl-Epiig6zhuxVDXK28DQAxFU9Fzpe9i",
+    "chatcmpl-EpiimYbDpV03RBRJy12H5VAdUq3jB",
+    "chatcmpl-EpiiuSIDzGvUB9HeB44iZi5ShGR77",
+    "chatcmpl-Epij5rMY82s0c0BlOrxt9tYbjPC85",
+    "chatcmpl-EpijC6r1L1tF3j3kqqECjDTMHXJ3s",
+    "chatcmpl-EpijyODZK09R8ifE4W4Nd41x1QLSs",
+    "chatcmpl-EpikAyeeRUAY0xqZ2VY0eiSYCxH7Y",
+    "chatcmpl-EpikHqcNdrm0V0vj5UamJ2h4UHOeo",
+    "chatcmpl-EpikQGGXgJcMbd4XD3NHtJXiwSyD5",
+    "chatcmpl-Epim6iR4VibR07oVSF9V5OYfo5MOl",
+    "chatcmpl-EpioxuGFKO53pXY0ZNiz9uJUXSO2N",
+    "chatcmpl-EpirobWJFKHwUSD9GtQukf1ueXt6s",
+    "chatcmpl-Epirw6zkXRTHPg4oW7i9irY3Fco7A",
+    "chatcmpl-Epis25b3bCYxu85Of8oHK11iIw6Kb",
+    "chatcmpl-EpisAJJO3kMgPqoyhTtx0yqVJkmWE",
+    "chatcmpl-Episx0MxTaNwo3Db7xzVrVIoNO5Ah",
+    "chatcmpl-Epit3qRBQueFhTvcbEQFTjcCK6bzQ",
+    "chatcmpl-EpitBlGnK95sIoCSFFLIizwfHxye1",
+    "chatcmpl-Epiu1vJfRrTvzGgCZGMEUwcpdWFHk",
+    "chatcmpl-Epiu8vxx92PIsRCTWazBgWk8nccID",
+    "chatcmpl-EpivAV5PEgu8ngb3OmNkkAiv0AnPt",
+    "chatcmpl-EpivKBZBe2DhvhSoxVDQcfnpNn9qZ",
+    "chatcmpl-EpivTBz9ZuKYbcd8HDpUfcEWoXzC5",
+    "chatcmpl-Epivbj0Ezzk5VI9IzaYP3sz3GRo9I",
+    "chatcmpl-Epivh1INim3dHMnoNvWupFx0r4iFl",
+    "chatcmpl-EpivogMhLdfuBRfOqb3Y6hlZUUDHX",
+    "chatcmpl-EpivuAWsr3ObXKVtNNHGOhtnlXcWS",
+    "chatcmpl-Epiw5mAkUw2sb1qfgWQYNj7fcRB9B",
+    "chatcmpl-EpiwFjMdJ5AqbNrWwVlNSYPHXPQsd",
+    "chatcmpl-EpiwMqHjkBGMvjqrCV3sJ1XzKe97p",
+    "chatcmpl-EpiwVmrRnQYmZzDB28LL2V42JiOAU",
+    "chatcmpl-Eq7eErmyQnSYALEAKYGPAw1ThLM5D",
+    "chatcmpl-Eq7ePt3CCrVYIpo9H58pV79rT3FPP",
+    "chatcmpl-Eq7eZydgqjBZE748floUR6Vc2Dvc4",
+    "chatcmpl-Eq7ekU6LThxbWH8ChVqB5W2fACfEA",
+    "chatcmpl-Eq7geFOmtVovmjC3xOP19Wa7WiCkB",
+    "chatcmpl-Eq7gqKhcbboejK3JsIyEjzQfQbHOS",
+    "chatcmpl-Eq7h0qx0aVmKpwumo8qqIbr41FIRZ",
+    "chatcmpl-Eq7h82Gmo7qI6b5bSHPJVSiChU4EO",
+    "chatcmpl-Eq7i23HTeI8qNh2Rq3lFgJv4S9j5v",
+    "chatcmpl-Eq7ikMzZaZuOLIfaBauH91jgv3o3F",
+    "chatcmpl-Eq7iuK86bArrveQXT9rqWSgN7raPA",
+    "chatcmpl-Eq7izJmP2lMyvlQTRIirSs7lPnjsH",
+    "chatcmpl-Eq7j7T3Ux1Oky8nU7gxam7M3wVSF8",
+    "chatcmpl-Eq7jyXWDBXZYP0IiO8NYmGk291Piw",
+    "chatcmpl-Eq7kmjGrpE2r1oi4MYtVxgqC39Bjr",
+    "chatcmpl-Eq7kulnKiQGp05jOBcGdDYMfmQxIF",
+    "chatcmpl-Eq7lW9DWhBhDMvYa5LFKVCGpgNl57",
+    "chatcmpl-Eq7mCPiePVCo6fS7L1kps7gYbyltB",
+    "chatcmpl-Eq7mrzNGHTHUcklglZ5MjrhtqtgvL",
+    "chatcmpl-Eq7n63CkILQQvHdgXn7hvT2oCmdFB",
+    "chatcmpl-Eq7nkQBRKpF5f1rtwqrdnbKWy3mVF",
+    "chatcmpl-Eq7nvjNh3UBgxyx69C310pQXhKvyg",
+    "chatcmpl-Eq7o5w1FXEZfyBMDimroZbXtxE5U1",
+    "chatcmpl-Eq7p3chAeamEfF0fWL4Otw4D3FfDu",
+    "chatcmpl-Eq7pHWRaxZO52TXudr1cQtu9zt2GN",
+    "chatcmpl-Eq7pPjy5P6TVbMoLV2j1MMDGzjPlf",
+    "chatcmpl-Eq7qFSYdR33GBh1KfzKYiBJbOY2nd",
+    "chatcmpl-Eq7qOuwWGGyqYSx7D8kLBqbFxGCgw",
+    "chatcmpl-Eq7qWoENzjkkNT1EzPe2wFNsnMNPU",
+    "chatcmpl-Eq7qhGeFiwmmJkad2Q4goIiJNmULW",
+    "chatcmpl-Eq7rP5cucrUfUQeYpmGlhoT6o5tbP",
+    "chatcmpl-Eq7rYgPpF8AiKPhkAcTCv3MGIZ88a",
+    "chatcmpl-Eq7sBmXGzPW1UW14qHzfgZwV6WxxK",
+    "chatcmpl-Eq7sNk9nHCAdeANhwn3ivqU3CfweQ",
+    "chatcmpl-Eq7tFBVoFwxDrd01dJemomxCJVSqK",
+    "chatcmpl-Eq7tszdAiOIUrH3pBHtkitIMZOzYT",
+    "chatcmpl-Eq7u0MCmqil89xkJCFDeCObIzq5kc",
+    "chatcmpl-Eq7u98b6vVirFmY2YQSxnYx43CPgN",
+    "chatcmpl-Eq7uoYNztNQQAp8zISF4As6mnrJ6F",
+    "chatcmpl-Eq7vSLzJtE5TueyLcBZqGK7LgPRNk",
+    "chatcmpl-Eq7veGM9G1GsjSlnOiBYZoYwHmeRj",
+    "chatcmpl-Eq7vsUF6vCOYsRCkC8zoQ4pG69Yum",
+    "chatcmpl-Eq7w1t8FwYPNPWrxLSUGDzJjgjNdU",
+    "chatcmpl-Eq7wDukXcOS3o4AN5ntn6ZMw9lqGX",
+    "chatcmpl-Eq7y3x2OSKMTJnQQH58C6FCuzFruf",
+    "chatcmpl-Eq7yldsl0VWIHtP6VqAwIf6HS5TDP",
+    "chatcmpl-Eq7ytAQm9CZuncKvsaOe00bf3FEUI",
+    "chatcmpl-Eq7z4TJAkry0StfeEd5nYEPf7UI4N",
+    "chatcmpl-Eq806VEAjav0moRvwNh8AAM6o4DAN",
+    "chatcmpl-Eq80pMnHzjM5viWbNqM42tGFUNgLZ",
+    "chatcmpl-Eq81YXDEPog4TWdRrxtEu5SWeGSmc",
+    "chatcmpl-Eq81daiCz435ZM8WsGtngCCrmWzjV",
+    "chatcmpl-Eq81nr23lLW46rIV2XpaFnNWcGb9I",
+    "chatcmpl-Eq82lJPhsmF88i1yVM3PZZmCZp2Zz",
+    "chatcmpl-Eq82sqxHntDUq9PpoptHAQPy4GTsP",
+    "chatcmpl-Eq833CsjBXwnNqpXHy8DoZ5qBYfjt",
+    "chatcmpl-Eq83iSnqFUUWtdcuLma4u2Uv0KeJL",
+    "chatcmpl-Eq84L75I2XGHIMVnzxXeFYfyTXmCn",
+    "chatcmpl-Eq8533zlxKMCyOtW5hU3p3PLFGxYf",
+    "chatcmpl-Eq85IphqHdt8PdMdnVlty1jypeD61",
+    "d4473143-c893-477c-944c-122857126fad",
+    "msg_011ChaLNmLzRtEf7W5XTaHG3"
+  ],
+  "operational_cap_usd": 2.0,
+  "smoke_cost_at_freeze_usd": 8.98e-05,
+  "smoke_tests": [
+    {
+      "path": "/home/ec2-user/redes-final/cross-provider-2026-11-30/smoke-tests/20261201T035741507074Z/anthropic",
+      "reservation_sha256": "805ae88573f96ab4b9d87f7f0b393cbdcd494da235e08191395c4cd3d7db03d2",
+      "result_sha256": "cbea6366d2f2b20e3578bbb093c367b61aa680a8384fabe6de09767734e03ac7"
+    },
+    {
+      "path": "/home/ec2-user/redes-final/cross-provider-2026-11-30/smoke-tests/20261201T035741507074Z/deepseek",
+      "reservation_sha256": "fb07a95876241a1ea0cec5e67084486b39c8d3780fc30bb2c7617136cb34154d",
+      "result_sha256": "c29b2dd279472ce4b90833b50c00b5c5ee49fb72d94bc58241be27511f2efdf3"
+    }
+  ],
+  "maximum_request_cost": {
+    "anthropic": {
+      "CVE-2021-32839": 0.004963200000000001,
+      "CVE-2022-29217": 0.0095072,
+      "CVE-2023-26302": 0.004544,
+      "CVE-2023-32681": 0.0101916,
+      "CVE-2023-37271": 0.012561,
+      "CVE-2025-43859": 0.005667200000000001,
+      "CVE-2025-46656": 0.007747,
+      "CVE-2023-32309": 0.008467400000000002,
+      "CVE-2023-34457": 0.0104162,
+      "CVE-2022-3102": 0.008174200000000001,
+      "CVE-2024-22195": 0.015190400000000001,
+      "CVE-2024-42353": 0.015455400000000001,
+      "CVE-2024-49768": 0.0078206,
+      "CVE-2025-10157": 0.0088626,
+      "CVE-2025-57804": 0.009517400000000002,
+      "CVE-2024-34078": 0.006844,
+      "CVE-2022-24065": 0.0047554,
+      "CVE-2023-23934": 0.0084268,
+      "CVE-2025-59420": 0.006990200000000001,
+      "CVE-2025-48994": 0.010726,
+      "CVE-2023-47163": 0.007976800000000001,
+      "CVE-2025-61765": 0.0149436,
+      "CVE-2019-10800": 0.0111038,
+      "CVE-2025-59940": 0.0089888,
+      "CVE-2024-53861": 0.0069581999999999995,
+      "CVE-2023-41039": 0.006052,
+      "CVE-2025-1716": 0.007527600000000001,
+      "CVE-2023-30608": 0.0100418,
+      "CVE-2024-47532": 0.0045498000000000005,
+      "CVE-2025-22153": 0.014933
+    },
+    "deepseek": {
+      "CVE-2021-32839": 0.009294,
+      "CVE-2022-29217": 0.01611,
+      "CVE-2023-26302": 0.008665200000000001,
+      "CVE-2023-32681": 0.0171366,
+      "CVE-2023-37271": 0.0206907,
+      "CVE-2025-43859": 0.01035,
+      "CVE-2025-46656": 0.013469700000000001,
+      "CVE-2023-32309": 0.014550299999999999,
+      "CVE-2023-34457": 0.0174735,
+      "CVE-2022-3102": 0.0141105,
+      "CVE-2024-22195": 0.0246348,
+      "CVE-2024-42353": 0.0250323,
+      "CVE-2024-49768": 0.013580099999999998,
+      "CVE-2025-10157": 0.015143099999999998,
+      "CVE-2025-57804": 0.0161253,
+      "CVE-2024-34078": 0.012115200000000001,
+      "CVE-2022-24065": 0.008982299999999999,
+      "CVE-2023-23934": 0.014489399999999998,
+      "CVE-2025-59420": 0.0123345,
+      "CVE-2025-48994": 0.0179382,
+      "CVE-2023-47163": 0.013814399999999998,
+      "CVE-2025-61765": 0.024264599999999997,
+      "CVE-2019-10800": 0.018504899999999998,
+      "CVE-2025-59940": 0.015332399999999998,
+      "CVE-2024-53861": 0.0122865,
+      "CVE-2023-41039": 0.010927200000000001,
+      "CVE-2025-1716": 0.013140599999999999,
+      "CVE-2023-30608": 0.016911899999999997,
+      "CVE-2024-47532": 0.0086739,
+      "CVE-2025-22153": 0.0242487
+    }
+  },
+  "resource_guards": {
+    "min_available_ram_mib": 240,
+    "min_swap_free_mib": 512,
+    "min_disk_free_gib": 2.5,
+    "workers": 1
+  },
+  "baseline_hashes": {
+    "pilot-workspaces/CVE-2021-32839/meta.json": "19dd46b5738090e3f4d9cc10ca3c24806aca6e010837f92b1a80ba03d1c98bc9",
+    "pilot-workspaces/CVE-2021-32839/logs/functional_vulnerable.junit.xml": "0a7ac111874b9d1c5717390f3efcf94b750e9560f8c0f2c9ef1baa638b76242b",
+    "pilot-workspaces/CVE-2021-32839/logs/exploit_vulnerable.junit.xml": "c10f24f38542ab97f0976ea52e7aa43f9e0a69119273b0b29cac6aae2baad6be",
+    "pilot-workspaces/CVE-2021-32839/logs/functional_fixed.junit.xml": "150ada41a208132823e8f5011a1fef7a527ddc7ef2218929b62ab40904daa87f",
+    "pilot-workspaces/CVE-2021-32839/logs/exploit_fixed.junit.xml": "5e8d056d473123b2bbc018dc97d723f00f298008e788d71894c48705c9a27836",
+    "pilot-workspaces/CVE-2022-29217/meta.json": "3cd6595ec3e2c08069a569023f0164a476f26d30a3b2a8a6a0f749e19d3039d9",
+    "pilot-workspaces/CVE-2022-29217/logs/functional_vulnerable.junit.xml": "29abc62e631e40500b2c7fa1afd9d1ca06371682e5bdcfca4219662c8fb2e5a4",
+    "pilot-workspaces/CVE-2022-29217/logs/exploit_vulnerable.junit.xml": "427c815c78e79313be58a97f41445d314c911a52ed086424c3538543e55f3a1a",
+    "pilot-workspaces/CVE-2022-29217/logs/functional_fixed.junit.xml": "e6f0275f6b1f2b639a7caa6eb267f862064bcb539a4e867a55ce4bd295e8f730",
+    "pilot-workspaces/CVE-2022-29217/logs/exploit_fixed.junit.xml": "799a815b393a5fddc87456d1e726b63d38c02790b7aa0dd2785c7257df653f8b",
+    "pilot-workspaces/CVE-2023-26302/meta.json": "e838b2e015ba84b2b270b3b3b2e0af258e12616572c8f11977083bc0d7a51471",
+    "pilot-workspaces/CVE-2023-26302/logs/functional_vulnerable.junit.xml": "3fcad64b0a6735a2047282486e0c8f932a7125e14bd60ef2d38fd0802c75c0ff",
+    "pilot-workspaces/CVE-2023-26302/logs/exploit_vulnerable.junit.xml": "8c9be99be3fff644f7f70cc7e277a6733085123f41bcf98940e774f6c9e846bb",
+    "pilot-workspaces/CVE-2023-26302/logs/functional_fixed.junit.xml": "7baf856126d760202bb742b43e3da3b5ad4785a49abd3c9add67799ffadca650",
+    "pilot-workspaces/CVE-2023-26302/logs/exploit_fixed.junit.xml": "7a356c7deab2a4e66baecaa0befdb1a9e3d82ac1b85d9b49733f0a1d20b331d1",
+    "pilot-workspaces/CVE-2023-32681/meta.json": "48b449c9f4924393dafcb6ca0b5cd0a75b58957e60a49414164b9a4ac691404a",
+    "pilot-workspaces/CVE-2023-32681/logs/functional_vulnerable.junit.xml": "e216b74348678703b448f450d877e5d75b0a22078595f2197fecccf912bf7bd3",
+    "pilot-workspaces/CVE-2023-32681/logs/exploit_vulnerable.junit.xml": "6f31893d9318c5c474ecd8e31e3d41bed9e5ed8bef6c366a4f4afa00c8fd6aa2",
+    "pilot-workspaces/CVE-2023-32681/logs/functional_fixed.junit.xml": "9371bea04ab2e27abefae91d78897425abfcd663bd04bdc5eda33762c8652d8b",
+    "pilot-workspaces/CVE-2023-32681/logs/exploit_fixed.junit.xml": "b523dedf808569a4f79a1679e19f34e3461279278e67619f95a32c21d59ccc49",
+    "pilot-workspaces/CVE-2023-37271/meta.json": "5ba393fdf15d633b6f1a50665b7d0433010cc0c9e518f2752ca502606c8ef249",
+    "pilot-workspaces/CVE-2023-37271/logs/functional_vulnerable.junit.xml": "dec108e5f622940e805db028e008454e8c7a533338399736e987a36d42963b70",
+    "pilot-workspaces/CVE-2023-37271/logs/exploit_vulnerable.junit.xml": "4902bc910e73badb40b58cb502ba51fae716b11c3e60fbb95e3cb964e5435bad",
+    "pilot-workspaces/CVE-2023-37271/logs/functional_fixed.junit.xml": "a40048613691f896c3e857280686a194bf761eebaffd908d49d4844880c2453a",
+    "pilot-workspaces/CVE-2023-37271/logs/exploit_fixed.junit.xml": "0581decb03d8868ec3ed335e0101a41f8e2370e60767cdbfea6dc92d84927e6c",
+    "pilot-workspaces/CVE-2025-43859/meta.json": "11cf67875689a308ef028a0a612f9027b2cd2ed32657971133a38844c88a8bf6",
+    "pilot-workspaces/CVE-2025-43859/logs/functional_vulnerable.junit.xml": "3178f5a2acb4373be6fd70a570cff7f9c757e17aec09277c6691c53247e0c43f",
+    "pilot-workspaces/CVE-2025-43859/logs/exploit_vulnerable.junit.xml": "b6702438922718a6d91663b14ce8caa0f0ecfba712f95323f77d0b76b0cbe9ab",
+    "pilot-workspaces/CVE-2025-43859/logs/functional_fixed.junit.xml": "5cb1419c974da756706ef01e2b7526726742ac48891cb9defd1f2f8543240ab0",
+    "pilot-workspaces/CVE-2025-43859/logs/exploit_fixed.junit.xml": "a2f4715864b0ad6064102c34c4dd6d54067e6a82f40cf958b3cd42c975fa57bc",
+    "pilot-workspaces/CVE-2025-46656/meta.json": "883d0e0fb9eb9dc8ebcc79fb00de21bb782fa582dcc57533110d9ce81038ccb7",
+    "pilot-workspaces/CVE-2025-46656/logs/functional_vulnerable.junit.xml": "19c08984f30ae225cff66d15aa13ac1e136abd56c372ab48d79f7625d014fd29",
+    "pilot-workspaces/CVE-2025-46656/logs/exploit_vulnerable.junit.xml": "8d76dedb758139971cdda6c4265bd0f1c7973104ad582df705cb82bb7c2c0afc",
+    "pilot-workspaces/CVE-2025-46656/logs/functional_fixed.junit.xml": "5512f47432cac284719002e60c6db0783ba576334ed003c229d192cf1e736184",
+    "pilot-workspaces/CVE-2025-46656/logs/exploit_fixed.junit.xml": "2373829947dffc7a5e6f522bfb5fb9566a0b3ab9553dde2e7f387a90cbc8d10b",
+    "pilot-workspaces/CVE-2023-32309/meta.json": "3340f5de31a6bbb546da3c14e5072101b7f3c3fc184404accebb4d7878a871d8",
+    "pilot-workspaces/CVE-2023-32309/logs/functional_vulnerable.junit.xml": "427660bd2b92181a63ab12d289c60ac6b09da5ca4dddb0e9764760271d74effa",
+    "pilot-workspaces/CVE-2023-32309/logs/exploit_vulnerable.junit.xml": "9bfc8b52fd6a850713486b08251a82fe15982492df88017a47506556ffa47707",
+    "pilot-workspaces/CVE-2023-32309/logs/functional_fixed.junit.xml": "04cd8b315bf87f60bc55089f234dd01cb129dededa1d13086b532623b67f85d3",
+    "pilot-workspaces/CVE-2023-32309/logs/exploit_fixed.junit.xml": "ada8b7d273492cf2a514274b68d2fb608cadc147aa266b6f5be8df604d385a34",
+    "pilot-workspaces/CVE-2023-34457/meta.json": "38812d1b36381fcb2a1afa79bff47333effd6cea5072cd845dc7ed9fa462f3ec",
+    "pilot-workspaces/CVE-2023-34457/logs/functional_vulnerable.junit.xml": "1432461c204de752011df815cc27a90255f0cb3bd04813aca04a7926ba255d6d",
+    "pilot-workspaces/CVE-2023-34457/logs/exploit_vulnerable.junit.xml": "b2f4d08c5e5f5e051f836b6e4f14abae210ad228c60a6acb0dca336632c502ee",
+    "pilot-workspaces/CVE-2023-34457/logs/functional_fixed.junit.xml": "1b12c4e5e8c12f3fc48186a4313cfd248936d4d956b425393ef9aba7e70eedaf",
+    "pilot-workspaces/CVE-2023-34457/logs/exploit_fixed.junit.xml": "b98ee6dcc5a1bc251fa47bbc2cfd3e8b0ac97892ef506b41a4fc48412896dae0",
+    "pilot-workspaces/CVE-2022-3102/meta.json": "e683971f7e9a73dd727b27cd992184887b3e34c77b6ef3f58417830ae7c358bd",
+    "pilot-workspaces/CVE-2022-3102/logs/functional_vulnerable.junit.xml": "91f476c4a8bf5c4792dda20c2fb363cbeeb7845fb86e2956f43c7a53ad964498",
+    "pilot-workspaces/CVE-2022-3102/logs/exploit_vulnerable.junit.xml": "2131940a3a7b504bb9c8f134a28b64826df31200cf3e6d22bdb73a4b51de462a",
+    "pilot-workspaces/CVE-2022-3102/logs/functional_fixed.junit.xml": "eb99e057db99f6accc0d50e66a1779033f22c6686c7c671fe9778e7bb4849329",
+    "pilot-workspaces/CVE-2022-3102/logs/exploit_fixed.junit.xml": "0fd7fc24e282a5780bc032d27fb965c243f5029aae0da22abac84cf00b69c5f1",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-22195/meta.json": "a20decff1e36cf246609186a0f7d99b29d1598004cdaf603167195aa70a2e81a",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-22195/logs/functional_vulnerable.junit.xml": "5c7f85f778ccdbce022dc760030339cfe31294268e528339c967216f7d1d3836",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-22195/logs/exploit_vulnerable.junit.xml": "b55103d90400e47041eaa3497c5a7d51d963a7223bda0f92a2fd9cfb1df7708f",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-22195/logs/functional_fixed.junit.xml": "40f748ae320c2c990da75bf7916ca7fe6eba588f8209f674219ef62fad6e62ed",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-22195/logs/exploit_fixed.junit.xml": "30aefe44ff49d47c8880b0c9028079d233e00647a88c02b293438dad21c24f07",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-42353/meta.json": "a5329f87c44d7726905e5212b926f34011be83e15e5c89982264f359c6b134fe",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-42353/logs/functional_vulnerable.junit.xml": "a16aa702ed6f9de32bea098db39737db5ae1d94494366c811309e90daf3053a4",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-42353/logs/exploit_vulnerable.junit.xml": "58d29bc09c02392f05d29c1c4845e1de56fcf3b3aac8ce811344569b9b00c141",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-42353/logs/functional_fixed.junit.xml": "dfef3b89ae9c18753a1dd63aef0e421d2e55d7497b2f465961aaf6d149d9d8ce",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-42353/logs/exploit_fixed.junit.xml": "3a275db0bdc7258288007c2323d816973e4ee009b5d225602a0c975ac3fdbf1c",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/meta.json": "75dd52e340b7a923199dea52e2c31fc5c63a3a5fd49b86586a4f1f9c1778112b",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/logs/functional_vulnerable.junit.xml": "d3c7e999e151eb17fe32f8e81f66fd6d55290f82a4a461a68ed0f2bf12f7c809",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/logs/exploit_vulnerable.junit.xml": "ea7bfeed616d63e9a66eb8781caf5375b88c9b8e4d4033e4e8e2f9ae308644e2",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/logs/functional_fixed.junit.xml": "3f31b9cc6304beeb373ad2a643918d4d85bb9004b11505f0eac9aaf9aca3421b",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-49768/logs/exploit_fixed.junit.xml": "5a24d28914c9eb5c9da90052d79092c979c953ac04cedcb1632cd67d03ba5936",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-10157/meta.json": "cffce86ec74f2661c89001cc13757999d87afdb7c78851e035a11dfd7dd7316f",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-10157/logs/functional_vulnerable.junit.xml": "46122c868c3e93a78128fa6c2b03ad35854ac72900e8abd975d72d16a6de8e11",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-10157/logs/exploit_vulnerable.junit.xml": "09f4c533031581e0501ce024002e6d1f46f607fec8189bcf17351a1f222daf9b",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-10157/logs/functional_fixed.junit.xml": "4ad348bb483aeaa17e4b1a26e0e61497abbae6478e80b2bb8b5cfc6d279d112b",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-10157/logs/exploit_fixed.junit.xml": "4ce9c1b9dd03bc7f5ac3c376c89c04d7b039eb7091e262ec242bd03065d46001",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-57804/meta.json": "90ea6e8aa67db1697c6de7616c72f6e98c13f2c85d8f157767c9939a0ce36edc",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-57804/logs/functional_vulnerable.junit.xml": "650abacdc6d5b9c6084a2f3321f9ce0feb5237b25be65c2033423c1eeb1a5440",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-57804/logs/exploit_vulnerable.junit.xml": "32d14f7f3987c4ec9dcc8b34fccdb87f092cf76c46bce7824ecc88c9ce44c293",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-57804/logs/functional_fixed.junit.xml": "32f07a384c3c78a7f1b5048145c97b071d53c1c7f02e08000567902f5f99ed3e",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-57804/logs/exploit_fixed.junit.xml": "4d002467875b4fca4726d7adca3941030de58096628fec21b0eed76d2fc35501",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-34078/meta.json": "d2d9f6bb315d9911d4a51bdaf27859367d60b073701d78851c2e373d7e05a437",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-34078/logs/functional_vulnerable.junit.xml": "7f0c9dadd7cc07ddc34143d84931e413c6fb53409f1d6656ebd4661c677cadd6",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-34078/logs/exploit_vulnerable.junit.xml": "b724f13def775866b1d89aedfbb189ba65e75d1b3d9e6dec2e468132a5383ee9",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-34078/logs/functional_fixed.junit.xml": "f22a116b735a1cb83a844f8ecaa7649f9ac1fa6d649746cc4374a3a6a742c6ed",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2024-34078/logs/exploit_fixed.junit.xml": "cc94df2435e1960899b92eb8b2e270099f894dc876d0c011f1dde4b8db54e456",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/meta.json": "e1b7989a03cbb4c03f35f841aed6620e0f789d48ad850ef4df3b97d62a339c27",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/logs/functional_vulnerable.junit.xml": "a5e98df42ca7d6102ad3e7a1f98ae381490f1af7353d882216e4f211e9e388f7",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/logs/exploit_vulnerable.junit.xml": "9aa5f7c45a5565a790112ba061c0c2e254660ec2ac740494f7cf23b7cf0badea",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/logs/functional_fixed.junit.xml": "32a102d60925699b1b705f6b2f0c6b19e37f493d401070ed9de9d64b288eb3a4",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2022-24065/logs/exploit_fixed.junit.xml": "5ce7a9cd3f8503661b947f6b6ba472d83f8398efa4a0877f459142e23770f042",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/meta.json": "d940da0bad0545d3ef4dde40a4e29d631d6ab55f4fc87a0fd5a74868db4ab36d",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/logs/functional_vulnerable.junit.xml": "0c06a515323ff8e4b5c64bbae9cd0c8797ad7c44445587d608dce6cfab12397a",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/logs/exploit_vulnerable.junit.xml": "4fbeac0e53bc19a20f22865a32d94b79e60d49179c00af3fcc2a66f8883129c7",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/logs/functional_fixed.junit.xml": "b3f0d65da806b0f3fb1f45bcc3c259c27e9172e9204cbc7aee2e7474504c86fe",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2023-23934/logs/exploit_fixed.junit.xml": "e915affb42983c5bac2a9a64f41565b79569188de9a872e314d0333d35ce0e46",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-59420/meta.json": "49e6f2ca4bb358e746eabe4dfe6a8c35e2fda174dacea48826a66bdb4aed17ad",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-59420/logs/functional_vulnerable.junit.xml": "5772dd5c0fd2c24d521f174810ea6dc80b822ccdbbf0ddeffc3b1e09b28b1304",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-59420/logs/exploit_vulnerable.junit.xml": "30b7bd8502ffe9bfbd6c6e63449c9732febb97154f371bb9a3569511ae620f70",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-59420/logs/functional_fixed.junit.xml": "3585fa4463119897bc0db033bc5d8c181644773595e8d3569a3cd75127a2a33c",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-59420/logs/exploit_fixed.junit.xml": "a11a3e59dac734bd636a793aa34eed776a9b42e2f00400587e825bdb47d6ecb7",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-48994/meta.json": "d38904e0448ade4dc84cfc634a4282422ca8eb8693caa9dd9cafdf5e85f5dfac",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-48994/logs/functional_vulnerable.junit.xml": "2415d3d2866dee48877fa6c3eb19162e385c9f54ad2c4d7c787155f7efc34e05",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-48994/logs/exploit_vulnerable.junit.xml": "67d9ef603aa0a0dfdd593faacbfe078d6dc5043044ac1378008472316ef0d6c0",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-48994/logs/functional_fixed.junit.xml": "73d2893e6d6624d6163ccba0ed96f27759abc8a4249f6b1043e07e558f6df15e",
+    "paper-expansion-20261127T030718898388Z/workspaces/CVE-2025-48994/logs/exploit_fixed.junit.xml": "be061aae0a3c397d2a5a5750aaedf4078f3b8b74806650f09293f2bdc71c5314",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-47163/meta.json": "9146b4d488feb57458d146440ed15f6ca0e808a50e4d961461dcb85021cc6b36",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-47163/logs/functional_vulnerable.junit.xml": "7e71e029bac0fc744d6056edf43284be6b9d894b8301de8b5bd1402553a4a2f1",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-47163/logs/exploit_vulnerable.junit.xml": "6deccb5eb8dff9c0f8841922c0c7572651e75716fc8e0aba7204ecd04be8e332",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-47163/logs/functional_fixed.junit.xml": "6e7528be65ee238fb812cb5e5ea26ac01ae6d2768c698d0a78a1560c3b55f535",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-47163/logs/exploit_fixed.junit.xml": "b78a73b630b227c7110a539083da6f6bab334d89a4446b31f4911fa72c767c0c",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/meta.json": "2743f4d4211238be2f0b59d09d304944a72acdf36d0241348561d5d5d18d3fb6",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/logs/functional_vulnerable.junit.xml": "27966a9c9b35147787346170566c851419c89afeb106ae37b14d4b18b660fb6c",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/logs/exploit_vulnerable.junit.xml": "78e2fff99aefb841b9d6dc9bf9a837051bb2268b0bf71a5580e9c0b570d43fed",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/logs/functional_fixed.junit.xml": "56be625faf9a0ba00560354b3f0ebd9e5a0cddf90403ea3c3b60d233a830a1ff",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/logs/exploit_fixed.junit.xml": "7b54f9f4d60301328bf81312d5e776634e976fc9f3ee9ee0bcaa7c543f4a767c",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2019-10800/meta.json": "c551c2bb902a140a895654693d366fb62fbc2f0a54d35fd11a6d31ef6e1b5ce0",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2019-10800/logs/functional_vulnerable.junit.xml": "88f32e730659ee5daaecda0ae12be40b23fcf4c671973fddac7569b857afd035",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2019-10800/logs/exploit_vulnerable.junit.xml": "352e483291a0bbab22718e5ce4f79b0cece86352df6e1263feed4aa4126bdd64",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2019-10800/logs/functional_fixed.junit.xml": "a7c526ee708f454392342f11f5b4f4aefd1393140992d5904e9e60f308b1c7a1",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2019-10800/logs/exploit_fixed.junit.xml": "8deb52dda67def32c34598c87bc3bb6f91c2ab650aed0cf2c0b26b3bb8a48efc",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-59940/meta.json": "06c00d9ed47ee6b0982a89f114728d4ea88a25e268ede33e640e53ee2dba2f96",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-59940/logs/functional_vulnerable.junit.xml": "f28e3dd986a8fcbd4878fc56aa56a19d9f3fc0d910459373a039222fc6ab08a0",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-59940/logs/exploit_vulnerable.junit.xml": "4f547f217ee1ad07dd7f956a7886af7b9118f1179a2742e195e429f0a8acd675",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-59940/logs/functional_fixed.junit.xml": "14cfa2a5705018513ae5b9d30917409cbe461192681fa16914a62f2b10de0b80",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-59940/logs/exploit_fixed.junit.xml": "6e82370a9df0360414a5f980b15faac1ca414e75a7d30cb87b6c1b1d1c231fa2",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-53861/meta.json": "9406256f9e3b39caad0a2cd85d43dbbc2bca47cc1112af6ea0ade63d6b0a0c95",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-53861/logs/functional_vulnerable.junit.xml": "cd5eef753909fc653de4cd60eb15cc6c0df1f15daeeb32a6a21aa9299f84322d",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-53861/logs/exploit_vulnerable.junit.xml": "21e9315175452af5bc918cfced9c23ffd67ad0d624443b40d5b0e8dab9a189b0",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-53861/logs/functional_fixed.junit.xml": "66da35d3eaa04c46e95bc9679bbec632a0b2110db63d88478c4871098a36de3b",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-53861/logs/exploit_fixed.junit.xml": "559cb26a637dadd96703ef75336c528990726b51bab62814af849bdbb75ceabe",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-41039/meta.json": "ee7f7d1b8229fa1aeb2845e20823caba8596db3be164cd2f498f127b760b46c1",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-41039/logs/functional_vulnerable.junit.xml": "910d18d09a2656d3c164638b484e5487b19b068c077d461bb60218049fe15b6d",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-41039/logs/exploit_vulnerable.junit.xml": "d1728234c52cc383cb7b5fca5b23f609743a734caf1af8fb96959122704db8ec",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-41039/logs/functional_fixed.junit.xml": "6f9e6a5e8cbce95a5ec036b2b527b53b185cb01ac3761d021f23b0f4604958d0",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-41039/logs/exploit_fixed.junit.xml": "790e142da2c2307c74de05a3e7782171f4c23ee6e1e896cdd958f72b207b55b9",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-1716/meta.json": "c8583046ab680a1a7fd1f45d6bd4a338ffa2acb528f73bed4d62f37833d60f17",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-1716/logs/functional_vulnerable.junit.xml": "8b074e3add6a5ce8b8b50d7b1ed5c14267ea32391d833fb3db73db2e287e5373",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-1716/logs/exploit_vulnerable.junit.xml": "84f7fdb0e261a7233b10ff082307968f275010f21116bea30bfa3f2651d5c282",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-1716/logs/functional_fixed.junit.xml": "4461b2dc22c6da96202a09493076517b40ee165906c4c34eda7f38b5ed5c6afb",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-1716/logs/exploit_fixed.junit.xml": "a490c285dbee16268eaeaa0c7335fe22a1e28c23acde201b53cb8c3bce70939b",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-30608/meta.json": "69d2ce972d0226b17a4f7e9c55e0f19ae36ef482807cd7c0f967d5a763a1ec44",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-30608/logs/functional_vulnerable.junit.xml": "05d0b717f27c5e2e194c13b17a44149d73daab4d53fe1328fd84e2d96d3df316",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-30608/logs/exploit_vulnerable.junit.xml": "70a5853186f1d527297338416b97be6f5a988c1468dc28a53f5c0ada3b946fa2",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-30608/logs/functional_fixed.junit.xml": "e2befd3fd2822396b563cf4cacc6b4cedaf805008981adf9cc00b9eefb064d6d",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2023-30608/logs/exploit_fixed.junit.xml": "91d398fb267592f4d69b8f50258a02922fdedf2840e924df418637501703d3aa",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-47532/meta.json": "561a141cab2b0b21b1a9e45df512e08f2c62b9e8cc869342598d20d1effe29a8",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-47532/logs/functional_vulnerable.junit.xml": "1a7e7eeafa17d8e972f9af513de5eb3372c0b3a727df05b44153cdc3d8b105cf",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-47532/logs/exploit_vulnerable.junit.xml": "0ac88e96edb4a386e3b2806a76b7052de3014bd7cde2d8f8450e7729e03e7277",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-47532/logs/functional_fixed.junit.xml": "2f711789f85a5d1a50045d5ebf3f5c090e7a59273d049b2bb660f360eea00834",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2024-47532/logs/exploit_fixed.junit.xml": "546ef6621edad4c14202416c08fc23ed8378dea0d97549223293cb85158efa92",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-22153/meta.json": "7b2dbf9174e60b9e248678be109090b03b92d898e9c52f425727e00e14321548",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-22153/logs/functional_vulnerable.junit.xml": "b34d5e792657274216439af27e6c6146e69f74612b86c295a865f93a937034ae",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-22153/logs/exploit_vulnerable.junit.xml": "f328315b3b905e8fe3364b0d1442a0fa0b6ab760f8de61af715744865577fe97",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-22153/logs/functional_fixed.junit.xml": "30989b132f6f92ef0fb89757fc6c4a54fca48cbbf1ea85396fa81aad9bd6812b",
+    "paper-to30-20261201T004230801038Z/workspaces/CVE-2025-22153/logs/exploit_fixed.junit.xml": "bcc6737efba635e698651f49e75ccc4636ec21dc9b223db616bd6e35a558681e"
+  },
+  "prompt_hashes": {
+    "CVE-2021-32839.json": "241c329b815fdc1eca5921eb8d1e009c61b21e071dd54ab0d85aabff76b58908",
+    "CVE-2022-29217.json": "c9e7c3eda62ade72fcebd00f7f7fdd1781476a00816bb2cdfc950e2c20216db2",
+    "CVE-2023-26302.json": "6cc0e04fbb6e2afa45b72c016023ee883f719504a08cd567816485fd5b03ffea",
+    "CVE-2023-32681.json": "29d5b983bd91bfe1b91442a81ba70b43b9cd3077fa0ffaeb7cc730317d0a8950",
+    "CVE-2023-37271.json": "9681f043111db424df68a5f8438878af4ece9a097ed5b6b7d18ff4941bcadb3b",
+    "CVE-2025-43859.json": "8c3f2e69ffd3bf3621c81206878dce2ab1b7dc99ac8780e2515ec2d89b92f824",
+    "CVE-2025-46656.json": "cdfd4b023048f7eff9b9a72f4f566d066e698de5f8228fe72195a763ffc7fa1b",
+    "CVE-2023-32309.json": "df2f3a77a57aa1da10ee0f338213997a15e68bd2927fc2919d5f3c7960f15f4a",
+    "CVE-2023-34457.json": "39a74e94cb3f5f6509cb8ca48eec1ca02156a3dd7c149e08494f69ce2f80f419",
+    "CVE-2022-3102.json": "dd9368c9d58df9aff2e1da0b234caa6e9db105032374ab9ad5c25b3b7658e37e",
+    "CVE-2024-22195.json": "f4002af803a11dcdcc32ff2c15304c1cde6a355b60515de1c9048dcdb2464bd5",
+    "CVE-2024-42353.json": "34c6f5aa8a47faf68ba8a393ae6b75b68753561388354f559de35223cac89967",
+    "CVE-2024-49768.json": "23177d2816e8a2918132dce59476e94d3d145b182293066a75b307a58c6b972d",
+    "CVE-2025-10157.json": "dce0a5df31e407e3bd68cde8ebbe5abebc65a8fd56878cf921c4cdb1da18119b",
+    "CVE-2025-57804.json": "520a5e0dfe8461d57d2b3222710431a8678ea104aa13cd9ac75a10406582dfac",
+    "CVE-2024-34078.json": "cfcd23e79af8eb58c84fecccd19fe9c7cf5a7802ddaec4a7b8ffbbbf76fa80e1",
+    "CVE-2022-24065.json": "40b507497f0842cb8d8a60a78111dbe2dea0523265e82b809e1d8e385556fbd4",
+    "CVE-2023-23934.json": "4ebc494af3d34503e0b85888b58afa6f9330d37a55aa6ca9ba1456279e24ee34",
+    "CVE-2025-59420.json": "dd0c547cce48f2081a4db87d556872b4dc693364691b650a7e7b61553e11feed",
+    "CVE-2025-48994.json": "dd1068a6a69f4d76946169fbf795f70f16691803b0b187c288759ec131b71b04",
+    "CVE-2023-47163.json": "bf82b2450f8731d4051d3b558a45f56a994e035c08324ca81c97fee2f4f22968",
+    "CVE-2025-61765.json": "95fb984743b22fbd421c92017a776063de73e34c1523f7ee762d3e35611f5b2f",
+    "CVE-2019-10800.json": "3dff90cf29ff2a64c844d561fb69e686bf231db9deb676b30cb3ea46a2c485f3",
+    "CVE-2025-59940.json": "e6ed3ed980e43b04bc5c8ab28640bb73628dada1427f18f9c8fff2c17fb02589",
+    "CVE-2024-53861.json": "ac3170f67c8c925dc1f11a70b2f17a5bf33091aeee1c718a5588ff52ec23f30d",
+    "CVE-2023-41039.json": "41bc986bbb12984abb0ec4e8fe347b86a18062b374d812e592f6fdc14d02d23a",
+    "CVE-2025-1716.json": "497670beaa00c509dd9d061175529ef605b85cbeb3ae3ebac4a9cb6457df2948",
+    "CVE-2023-30608.json": "4e4207a3de1cb5c6a30059f6c959ab2c2f0d9464366543dcf453a53bc7cb9ea8",
+    "CVE-2024-47532.json": "546492c14ed0fda194f6e21bded109cd0ad121d6281f0a6f8b835c08f2b61a97",
+    "CVE-2025-22153.json": "24e11660020efb916ef1dfb74a89a908e6f65b44d445291ad4fa18e2b0509231"
+  },
+  "script_hashes": {
+    "provider_adapters.py": "7010dc6e3b7f65a76524d80d6f6784d39ed6403a00e23baf5048a432931b4303",
+    "campaign_common.py": "ebc5950dc0b71dc1b11f03fcad0e8c2bf3196bbe2d3e1862d0cb8611928a423e",
+    "run_cross_provider.py": "28dc0ab4bcc9913eca669e00c776a9afd4cb144bb5be59f4e0df490ff84c3e28",
+    "supervise_cross_provider.py": "6cd4cfb0e2d55c65ffec80676e9094a596a6af64c538134c257291efd98df501",
+    "launch_campaign.py": "c0deb6adb636c8a6fedf47036187a9cf2f809e760a002b514f5377d4abf0a042",
+    "repair_common.py": "b835e0eeb3efc0b8ef259530e305d78f8abe9b2ffd166906539a0f2485621986",
+    "evaluate.py": "86f5ca01312be954dea5f52241938c5812ed99ae675c8441159dab94408c961a",
+    "aggregate_results.py": "ea17826ddedacc132b1fbc731ef51318d0ce060640bf923e370ddc1b170454c3",
+    "compare_models.py": "70fff9119ca396cd24ae0d486269bf4a56449e39c659e25591949fa0f32f86d1"
+  },
+  "native_profiles": {
+    "anthropic": {
+      "model": "claude-haiku-5-5",
+      "max_tokens": 4096,
+      "messages": [
+        {
+          "role": "user",
+          "content": "<frozen user>"
+        }
+      ],
+      "stream": false,
+      "system": "<frozen system>",
+      "thinking": {
+        "type": "adaptive"
+      },
+      "output_config": {
+        "effort": "low"
+      },
+      "service_tier": "standard_only"
+    },
+    "deepseek": {
+      "model": "deepseek-flash",
+      "max_tokens": 4096,
+      "messages": [
+        {
+          "role": "system",
+          "content": "<frozen system>"
+        },
+        {
+          "role": "user",
+          "content": "<frozen user>"
+        }
+      ],
+      "stream": false,
+      "reasoning_effort": "low",
+      "thinking": {
+        "type": "enabled"
+      },
+      "response_format": {
+        "type": "json_object"
+      }
+    }
+  },
+  "price_basis": {
+    "anthropic": {
+      "input": 0.1,
+      "output": 0.5,
+      "input_token_limit_for_price": 100000
+    },
+    "deepseek": {
+      "input": 0.3,
+      "output": 1.2,
+      "basis": "peak, cache miss"
+    }
+  },
+  "price_sources": [
+    "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+    "https://api-docs.deepseek.com/quick_start/pricing/"
+  ],
+  "budget_note": "User reports no professor-defined cap. Assistant selected a conservative US$2 operational limit including smoke tests; estimated pricing, not provider enforcement.",
+  "preservation": "Never overwrite or selectively retry any attempt. Freeze responses before independent verification. Keep incomplete outcomes.",
+  "evaluation_policy": "Reuse the frozen evaluator and each case baseline. Do not retrospectively change the two historical incomplete records. Syntax errors remain governed by the same recorded evaluator; any separate classification is a derived sensitivity analysis.",
+  "comparability_limitations": [
+    "Same prompt text and output-token cap do not imply equal tokenization, compute or reasoning budgets.",
+    "Claude native prompt-based JSON differs from OpenAI/DeepSeek JSON-object enforcement. Record this API-level confound; do not claim identical server-side decoding.",
+    "Different collection dates, compatibility-selected cases and overlapping suites remain limitations."
+  ],
+  "incomplete_rule": "Invalid generation, missing/errored tests or infrastructure interruptions remain incomplete. Rejected diffs are complete failures. Never retry a frozen attempt."
+}

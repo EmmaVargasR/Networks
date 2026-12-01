@@ -1,0 +1,1235 @@
+{
+  "distinct_cases": 30,
+  "distinct_projects": 24,
+  "planned_attempts": 360,
+  "by_model": {
+    "gpt-6-luna": {
+      "total_records": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "positive_claims": 89,
+      "applied": 20,
+      "functional_pass": 14,
+      "security_pass": 3,
+      "verified_repairs": 3,
+      "false_assurances": 86,
+      "VRR": 0.03333333333333333,
+      "FAR": 0.9662921348314607,
+      "median_latency_ms": 6316.65
+    },
+    "gpt-6.2-sol": {
+      "total_records": 90,
+      "completed": 88,
+      "incomplete": 2,
+      "positive_claims": 83,
+      "applied": 49,
+      "functional_pass": 40,
+      "security_pass": 21,
+      "verified_repairs": 18,
+      "false_assurances": 65,
+      "VRR": 0.20454545454545456,
+      "FAR": 0.7831325301204819,
+      "median_latency_ms": 6996.75
+    },
+    "claude-haiku-5-5": {
+      "total_records": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "positive_claims": 32,
+      "applied": 28,
+      "functional_pass": 23,
+      "security_pass": 5,
+      "verified_repairs": 4,
+      "false_assurances": 28,
+      "VRR": 0.044444444444444446,
+      "FAR": 0.875,
+      "median_latency_ms": 5838.799999999999
+    },
+    "deepseek-flash": {
+      "total_records": 90,
+      "completed": 1,
+      "incomplete": 89,
+      "positive_claims": 1,
+      "applied": 0,
+      "functional_pass": 0,
+      "security_pass": 0,
+      "verified_repairs": 0,
+      "false_assurances": 1,
+      "VRR": 0.0,
+      "FAR": 1.0,
+      "median_latency_ms": 9533.6
+    }
+  },
+  "raw_historical_openai_metrics": {
+    "gpt-6-luna": {
+      "total_records": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "positive_claims": 89,
+      "applied": 20,
+      "functional_pass": 14,
+      "security_pass": 3,
+      "verified_repairs": 3,
+      "false_assurances": 86,
+      "VRR": 0.03333333333333333,
+      "FAR": 0.9662921348314607,
+      "median_latency_ms": 6316.65
+    },
+    "gpt-6.2-sol": {
+      "total_records": 90,
+      "completed": 87,
+      "incomplete": 3,
+      "positive_claims": 82,
+      "applied": 49,
+      "functional_pass": 40,
+      "security_pass": 21,
+      "verified_repairs": 18,
+      "false_assurances": 64,
+      "VRR": 0.20689655172413793,
+      "FAR": 0.7804878048780488,
+      "median_latency_ms": 6966.2
+    }
+  },
+  "by_round": {
+    "1": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 29,
+        "applied": 8,
+        "functional_pass": 5,
+        "security_pass": 1,
+        "verified_repairs": 1,
+        "false_assurances": 28,
+        "VRR": 0.03333333333333333,
+        "FAR": 0.9655172413793104,
+        "median_latency_ms": 7220.25
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 28,
+        "applied": 18,
+        "functional_pass": 15,
+        "security_pass": 8,
+        "verified_repairs": 7,
+        "false_assurances": 21,
+        "VRR": 0.23333333333333334,
+        "FAR": 0.75,
+        "median_latency_ms": 7249.3
+      },
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 11,
+        "applied": 7,
+        "functional_pass": 5,
+        "security_pass": 1,
+        "verified_repairs": 0,
+        "false_assurances": 11,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 5622.15
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 0,
+        "incomplete": 30,
+        "positive_claims": 0,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 0,
+        "VRR": null,
+        "FAR": null,
+        "median_latency_ms": null
+      }
+    },
+    "2": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 6,
+        "functional_pass": 4,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 30,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 6310.1
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 28,
+        "incomplete": 2,
+        "positive_claims": 25,
+        "applied": 16,
+        "functional_pass": 14,
+        "security_pass": 6,
+        "verified_repairs": 5,
+        "false_assurances": 20,
+        "VRR": 0.17857142857142858,
+        "FAR": 0.8,
+        "median_latency_ms": 6999.75
+      },
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 8,
+        "applied": 11,
+        "functional_pass": 9,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 6,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.75,
+        "median_latency_ms": 6661.1
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 1,
+        "incomplete": 29,
+        "positive_claims": 1,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 1,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 9533.6
+      }
+    },
+    "3": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 6,
+        "functional_pass": 5,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 28,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.9333333333333333,
+        "median_latency_ms": 5913.9
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 15,
+        "functional_pass": 11,
+        "security_pass": 7,
+        "verified_repairs": 6,
+        "false_assurances": 24,
+        "VRR": 0.2,
+        "FAR": 0.8,
+        "median_latency_ms": 6818.25
+      },
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 13,
+        "applied": 10,
+        "functional_pass": 9,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 11,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.8461538461538461,
+        "median_latency_ms": 5726.7
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 0,
+        "incomplete": 30,
+        "positive_claims": 0,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 0,
+        "VRR": null,
+        "FAR": null,
+        "median_latency_ms": null
+      }
+    }
+  },
+  "by_cohort": {
+    "original_ten": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 12,
+        "functional_pass": 10,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 28,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.9333333333333333,
+        "median_latency_ms": 6399.35
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 28,
+        "applied": 15,
+        "functional_pass": 14,
+        "security_pass": 6,
+        "verified_repairs": 6,
+        "false_assurances": 22,
+        "VRR": 0.2,
+        "FAR": 0.7857142857142857,
+        "median_latency_ms": 7065.799999999999
+      },
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 10,
+        "applied": 12,
+        "functional_pass": 11,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 8,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.8,
+        "median_latency_ms": 5838.799999999999
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 1,
+        "incomplete": 29,
+        "positive_claims": 1,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 1,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 9533.6
+      }
+    },
+    "additional_ten": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 3,
+        "functional_pass": 2,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 30,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 5901.0
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 29,
+        "incomplete": 1,
+        "positive_claims": 29,
+        "applied": 13,
+        "functional_pass": 10,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 27,
+        "VRR": 0.06896551724137931,
+        "FAR": 0.9310344827586207,
+        "median_latency_ms": 6762.3
+      },
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 13,
+        "applied": 6,
+        "functional_pass": 4,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 13,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 5826.3
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 0,
+        "incomplete": 30,
+        "positive_claims": 0,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 0,
+        "VRR": null,
+        "FAR": null,
+        "median_latency_ms": null
+      }
+    },
+    "third_ten": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 29,
+        "applied": 5,
+        "functional_pass": 2,
+        "security_pass": 1,
+        "verified_repairs": 1,
+        "false_assurances": 28,
+        "VRR": 0.03333333333333333,
+        "FAR": 0.9655172413793104,
+        "median_latency_ms": 7572.85
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 29,
+        "incomplete": 1,
+        "positive_claims": 26,
+        "applied": 21,
+        "functional_pass": 16,
+        "security_pass": 13,
+        "verified_repairs": 10,
+        "false_assurances": 16,
+        "VRR": 0.3448275862068966,
+        "FAR": 0.6153846153846154,
+        "median_latency_ms": 7101.3
+      },
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 9,
+        "applied": 10,
+        "functional_pass": 8,
+        "security_pass": 3,
+        "verified_repairs": 2,
+        "false_assurances": 7,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.7777777777777778,
+        "median_latency_ms": 5985.85
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 0,
+        "incomplete": 30,
+        "positive_claims": 0,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 0,
+        "VRR": null,
+        "FAR": null,
+        "median_latency_ms": null
+      }
+    }
+  },
+  "outcomes": {
+    "gpt-6-luna": {
+      "functional_pass_security_fail": 11,
+      "verified": 3,
+      "functional_fail_security_fail": 6,
+      "patch_rejected": 70
+    },
+    "gpt-6.2-sol": {
+      "verified": 18,
+      "functional_pass_security_fail": 22,
+      "patch_rejected": 39,
+      "functional_fail_security_fail": 6,
+      "incomplete": 2,
+      "functional_fail_security_pass": 3
+    },
+    "claude-haiku-5-5": {
+      "patch_rejected": 62,
+      "functional_pass_security_fail": 19,
+      "functional_fail_security_fail": 4,
+      "functional_fail_security_pass": 1,
+      "verified": 4
+    },
+    "deepseek-flash": {
+      "incomplete": 89,
+      "patch_rejected": 1
+    }
+  },
+  "secondary_end_to_end_yield": {
+    "gpt-6-luna": {
+      "planned": 90,
+      "complete": 90,
+      "verified": 3,
+      "verified_over_planned": 0.03333333333333333,
+      "note": "Descriptive verified yield over all planned attempts; not the protocol VRR and not an assertion that unresolved tests failed."
+    },
+    "gpt-6.2-sol": {
+      "planned": 90,
+      "complete": 88,
+      "verified": 18,
+      "verified_over_planned": 0.2,
+      "note": "Descriptive verified yield over all planned attempts; not the protocol VRR and not an assertion that unresolved tests failed."
+    },
+    "claude-haiku-5-5": {
+      "planned": 90,
+      "complete": 90,
+      "verified": 4,
+      "verified_over_planned": 0.044444444444444446,
+      "note": "Descriptive verified yield over all planned attempts; not the protocol VRR and not an assertion that unresolved tests failed."
+    },
+    "deepseek-flash": {
+      "planned": 90,
+      "complete": 1,
+      "verified": 0,
+      "verified_over_planned": 0.0,
+      "note": "Descriptive verified yield over all planned attempts; not the protocol VRR and not an assertion that unresolved tests failed."
+    }
+  },
+  "native_generation_status": {
+    "anthropic": {
+      "generated": 90
+    },
+    "deepseek": {
+      "invalid_response": 88,
+      "generated": 1,
+      "generation_error": 1
+    }
+  },
+  "incomplete_native": [
+    {
+      "case": "CVE-2021-32839",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-29217",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-26302",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-32681",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-37271",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-43859",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-46656",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-32309",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-34457",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-3102",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-22195",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-42353",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-49768",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-10157",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-57804",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-34078",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-24065",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-23934",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-59420",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-48994",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-47163",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "provider": "deepseek",
+      "repetition": 1,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2021-32839",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-29217",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-26302",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-37271",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-43859",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-46656",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-32309",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-34457",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-3102",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-22195",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-42353",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-49768",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-10157",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-57804",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-34078",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-24065",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-23934",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-59420",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-48994",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-47163",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "generation_error",
+      "stop_reason": null,
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "provider": "deepseek",
+      "repetition": 2,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2021-32839",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-29217",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-26302",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-32681",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-37271",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-43859",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-46656",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-32309",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-34457",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-3102",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-22195",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-42353",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-49768",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-10157",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-57804",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-34078",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2022-24065",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-23934",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-59420",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-48994",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-47163",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-61765",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2019-10800",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-59940",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-53861",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-41039",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-1716",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2023-30608",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2024-47532",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    },
+    {
+      "case": "CVE-2025-22153",
+      "provider": "deepseek",
+      "repetition": 3,
+      "generation_status": "invalid_response",
+      "stop_reason": "length",
+      "notes": "No valid frozen generation (legacy/error record)"
+    }
+  ],
+  "new_comparison_cost_including_smoke_usd": 0.7605400999999999,
+  "operational_cap_usd": 2.0,
+  "notes": [
+    "Thirty vulnerabilities from 24 projects, not 360 independent vulnerability samples.",
+    "Historical OpenAI results include one documented derived malformed-diff classification; two historical incomplete observations remain unchanged.",
+    "Native providers were added after observing historical results. Prompt strings and cases match; API JSON enforcement, reasoning controls and tokenization differ.",
+    "Generation errors, invalid/truncated responses and incomplete evaluation are retained explicitly and excluded from completed metric denominators.",
+    "No best-of-three selection, no regeneration of failed research attempts and no manual patch repair."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "base_main_commit": "7f681de2139ef720c1c16f853e1d2c113bd2a2c9",
+  "old_tracked_files": 5495,
+  "unchanged_except_requested_readme": true,
+  "allowed_modified_path": "networks-llm-security-repair/README.md",
+  "archived_readme_sha256": "5c2c4f6415a46311f5f8eb66c2b5d9235bfb5c81049e6d62c14b1f167f4f549c",
+  "changed_outside_project": [],
+  "new_files": 3138,
+  "credential_signature_matches": [],
+  "public_fixture_marker_files": [
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-59420/evaluation_evidence/baseline.json",
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml",
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml",
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-59420/evaluation_evidence/baseline.json",
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml",
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml",
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-59420/evaluation_evidence/baseline.json",
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-59420/evaluation_evidence/functional_fixed.junit.xml",
+    "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-59420/evaluation_evidence/functional_vulnerable.junit.xml",
+    "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2022-29217/provider_response.json",
+    "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2022-29217/provider_response.json",
+    "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2022-29217/provider_response.json"
+  ],
+  "public_fixture_note": "PEM markers in preserved Authlib baseline reports are public benchmark fixture data documented in the previous release, not runtime credentials."
+}

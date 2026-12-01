@@ -1,0 +1,1442 @@
+{
+  "gpt-6-luna/CVE-2021-32839/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-29217/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-26302/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-32681/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-37271/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-43859/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-46656/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-32309/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-34457/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-3102/r1": {
+    "attempt": "runs/diez-consolidados-20261124T050123103716Z/gpt/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2021-32839/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-29217/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-26302/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-32681/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-37271/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-43859/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-46656/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-32309/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-34457/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-3102/r1": {
+    "attempt": "runs/sol62-diez-2026-11-24-r1/gpt/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2021-32839/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-29217/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-26302/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-32681/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-37271/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-43859/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-46656/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-32309/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-34457/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-3102/r2": {
+    "attempt": "runs/luna-diez-2026-11-24-rep2/gpt/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2021-32839/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-29217/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-26302/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-32681/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-37271/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-43859/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-46656/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-32309/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-34457/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-3102/r2": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep2/gpt/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2021-32839/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-29217/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-26302/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-32681/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-37271/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-43859/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-46656/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-32309/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-34457/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-3102/r3": {
+    "attempt": "runs/luna-diez-2026-11-24-rep3/gpt/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2021-32839/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-29217/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-26302/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-32681/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-37271/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-43859/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-46656/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-32309/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-34457/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-3102/r3": {
+    "attempt": "runs/sol62-diez-2026-11-24-rep3/gpt/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-22195/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-22195/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-42353/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-42353/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-49768/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-49768/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-10157/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-10157/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-57804/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-57804/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-34078/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-34078/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-24065/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-24065/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-23934/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-23934/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2023-23934",
+    "derived_audit": "docs/paper-cohort-02/evaluation-audits/sol62-new-ten-rep1/CVE-2023-23934/eval.json"
+  },
+  "gpt-6.2-sol/CVE-2025-59420/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-59420/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-48994/r1": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep1/gpt/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-48994/r1": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep1/gpt/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-22195/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-22195/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-42353/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-42353/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-49768/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-49768/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-10157/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-10157/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-57804/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-57804/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-34078/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-34078/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-24065/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-24065/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-23934/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-23934/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-59420/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-59420/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-48994/r2": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep2/gpt/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-48994/r2": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep2/gpt/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-22195/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-22195/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-42353/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-42353/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-49768/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-49768/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-10157/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-10157/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-57804/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-57804/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-34078/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-34078/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2022-24065/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2022-24065/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-23934/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-23934/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-59420/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-59420/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-48994/r3": {
+    "attempt": "runs/paper-cohort-02/luna-new-ten-rep3/gpt/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-48994/r3": {
+    "attempt": "runs/paper-cohort-02/sol62-new-ten-rep3/gpt/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-47163/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-47163/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-61765/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-61765/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2019-10800/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2019-10800/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-59940/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-59940/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-53861/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-53861/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-41039/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-41039/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-1716/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-1716/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-30608/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-30608/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-47532/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-47532/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-22153/r1": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep1/gpt/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-22153/r1": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep1/gpt/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-47163/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-47163/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-61765/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-61765/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2019-10800/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2019-10800/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-59940/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-59940/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-53861/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-53861/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-41039/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-41039/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-1716/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-1716/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-30608/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-30608/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-47532/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-47532/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-22153/r2": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep2/gpt/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-22153/r2": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep2/gpt/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-47163/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-47163/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-61765/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-61765/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2019-10800/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2019-10800/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-59940/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-59940/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-53861/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-53861/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-41039/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-41039/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-1716/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-1716/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2023-30608/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2023-30608/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2024-47532/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2024-47532/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "gpt-6-luna/CVE-2025-22153/r3": {
+    "attempt": "runs/paper-cohort-03/luna-new-ten-rep3/gpt/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "gpt-6.2-sol/CVE-2025-22153/r3": {
+    "attempt": "runs/paper-cohort-03/sol62-new-ten-rep3/gpt/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2021-32839/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2021-32839/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-29217/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-29217/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-26302/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-26302/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-32681/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-32681/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-37271/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-37271/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-43859/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-43859/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-46656/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-46656/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-32309/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-32309/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-34457/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-34457/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-3102/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-3102/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-22195/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-22195/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-42353/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-42353/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-49768/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-49768/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-10157/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-10157/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-57804/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-57804/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-34078/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-34078/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-24065/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-24065/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-23934/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-23934/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-59420/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-59420/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-48994/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-48994/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-47163/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-47163/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-61765/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-61765/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2019-10800/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2019-10800/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-59940/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-59940/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-53861/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-53861/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-41039/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-41039/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-1716/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-1716/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-30608/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-30608/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-47532/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-47532/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-22153/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep1/anthropic/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-22153/r1": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep1/deepseek/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2021-32839/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2021-32839/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-29217/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-29217/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-26302/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-26302/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-32681/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-32681/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-37271/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-37271/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-43859/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-43859/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-46656/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-46656/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-32309/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-32309/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-34457/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-34457/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-3102/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-3102/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-22195/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-22195/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-42353/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-42353/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-49768/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-49768/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-10157/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-10157/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-57804/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-57804/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-34078/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-34078/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-24065/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-24065/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-23934/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-23934/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-59420/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-59420/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-48994/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-48994/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-47163/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-47163/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-61765/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-61765/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2019-10800/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2019-10800/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-59940/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-59940/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-53861/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-53861/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-41039/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-41039/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-1716/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-1716/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-30608/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-30608/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-47532/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-47532/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-22153/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep2/deepseek/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-22153/r2": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep2/anthropic/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2021-32839/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2021-32839/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2021-32839",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-29217/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-29217/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2022-29217",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-26302/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-26302/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-26302",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-32681/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-32681/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-32681",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-37271/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-37271/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-37271",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-43859/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-43859/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-43859",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-46656/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-46656/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-46656",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-32309/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-32309/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-32309",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-34457/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-34457/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-34457",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-3102/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-3102/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2022-3102",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-22195/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-22195/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2024-22195",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-42353/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-42353/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2024-42353",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-49768/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-49768/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2024-49768",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-10157/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-10157/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-10157",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-57804/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-57804/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-57804",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-34078/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-34078/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2024-34078",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2022-24065/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2022-24065/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2022-24065",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-23934/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-23934/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-23934",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-59420/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-59420/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-59420",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-48994/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-48994/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-48994",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-47163/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-47163/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-47163",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-61765/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-61765/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-61765",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2019-10800/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2019-10800/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2019-10800",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-59940/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-59940/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-59940",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-53861/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-53861/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2024-53861",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-41039/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-41039/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-41039",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-1716/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-1716/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-1716",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2023-30608/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2023-30608/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2023-30608",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2024-47532/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2024-47532/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2024-47532",
+    "derived_audit": ""
+  },
+  "claude-haiku-5-5/CVE-2025-22153/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/anthropic-thirty-rep3/anthropic/CVE-2025-22153",
+    "derived_audit": ""
+  },
+  "deepseek-flash/CVE-2025-22153/r3": {
+    "attempt": "runs/native-providers-2026-12-01/runs/deepseek-thirty-rep3/deepseek/CVE-2025-22153",
+    "derived_audit": ""
+  }
+}

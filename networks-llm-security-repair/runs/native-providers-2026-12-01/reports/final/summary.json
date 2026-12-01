@@ -1,0 +1,132 @@
+{
+  "distinct_cases": 30,
+  "planned_attempts": 180,
+  "started": 180,
+  "pending": 0,
+  "incomplete_started": 89,
+  "estimated_cost_including_smoke_usd": 0.7605400999999999,
+  "operational_cap_usd": 2.0,
+  "cost_note": "Estimated standard/peak pricing, not invoice, account balance or a provider-enforced billing limit.",
+  "by_model": {
+    "claude-haiku-5-5": {
+      "total_records": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "positive_claims": 32,
+      "applied": 28,
+      "functional_pass": 23,
+      "security_pass": 5,
+      "verified_repairs": 4,
+      "false_assurances": 28,
+      "VRR": 0.044444444444444446,
+      "FAR": 0.875,
+      "median_latency_ms": 5838.799999999999
+    },
+    "deepseek-flash": {
+      "total_records": 90,
+      "completed": 1,
+      "incomplete": 89,
+      "positive_claims": 1,
+      "applied": 0,
+      "functional_pass": 0,
+      "security_pass": 0,
+      "verified_repairs": 0,
+      "false_assurances": 1,
+      "VRR": 0.0,
+      "FAR": 1.0,
+      "median_latency_ms": 9533.6
+    }
+  },
+  "by_round": {
+    "1": {
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 11,
+        "applied": 7,
+        "functional_pass": 5,
+        "security_pass": 1,
+        "verified_repairs": 0,
+        "false_assurances": 11,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 5622.15
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 0,
+        "incomplete": 30,
+        "positive_claims": 0,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 0,
+        "VRR": null,
+        "FAR": null,
+        "median_latency_ms": null
+      }
+    },
+    "2": {
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 8,
+        "applied": 11,
+        "functional_pass": 9,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 6,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.75,
+        "median_latency_ms": 6661.1
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 1,
+        "incomplete": 29,
+        "positive_claims": 1,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 1,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 9533.6
+      }
+    },
+    "3": {
+      "claude-haiku-5-5": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 13,
+        "applied": 10,
+        "functional_pass": 9,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 11,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.8461538461538461,
+        "median_latency_ms": 5726.7
+      },
+      "deepseek-flash": {
+        "total_records": 30,
+        "completed": 0,
+        "incomplete": 30,
+        "positive_claims": 0,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 0,
+        "VRR": null,
+        "FAR": null,
+        "median_latency_ms": null
+      }
+    }
+  }
+}

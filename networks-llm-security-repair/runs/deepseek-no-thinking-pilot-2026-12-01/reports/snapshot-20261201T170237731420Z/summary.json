@@ -1,0 +1,44 @@
+{
+  "distinct_cases": 5,
+  "planned_attempts": 5,
+  "started": 1,
+  "pending": 4,
+  "incomplete_started": 0,
+  "estimated_cost_including_smoke_usd": 0.0007404,
+  "operational_cap_usd": 0.1,
+  "cost_note": "Estimated standard/peak pricing, not invoice, account balance or a provider-enforced billing limit.",
+  "by_model": {
+    "deepseek-flash": {
+      "total_records": 5,
+      "completed": 1,
+      "incomplete": 4,
+      "positive_claims": 1,
+      "applied": 0,
+      "functional_pass": 0,
+      "security_pass": 0,
+      "verified_repairs": 0,
+      "false_assurances": 1,
+      "VRR": 0.0,
+      "FAR": 1.0,
+      "median_latency_ms": 1488.8
+    }
+  },
+  "by_round": {
+    "1": {
+      "deepseek-flash": {
+        "total_records": 5,
+        "completed": 1,
+        "incomplete": 4,
+        "positive_claims": 1,
+        "applied": 0,
+        "functional_pass": 0,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 1,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 1488.8
+      }
+    }
+  }
+}

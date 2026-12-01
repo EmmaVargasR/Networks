@@ -1,0 +1,18 @@
+{
+  "checked_utc": "2026-12-01T16:59:17.107045+00:00",
+  "offline_tests": 7,
+  "tests_passed": true,
+  "paid_calls": 0,
+  "resources": {
+    "available_mib": 543.6640625,
+    "swap_free_mib": 1890.80078125,
+    "disk_free_gib": 2.5164413452148438
+  },
+  "blocked": false,
+  "audit": {
+    "protected_files_checked": 7735,
+    "unchanged": true,
+    "changed_or_missing": []
+  },
+  "launch_requires_private_deepseek_key": true
+}

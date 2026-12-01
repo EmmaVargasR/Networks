@@ -1,0 +1,1448 @@
+{
+  "estimated_cost_including_smoke_usd": 0.7605400999999999,
+  "smoke_cost_usd": 8.98e-05,
+  "operational_cap_usd": 2.0,
+  "attempts": [
+    {
+      "provider": "deepseek",
+      "case": "CVE-2021-32839",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0053823000000000005,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2021-32839",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0008527999999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-29217",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0017057,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-29217",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.006833099999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-26302",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0052113,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-26302",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0005781,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32681",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0020471,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32681",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0070365,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-37271",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0077811,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-37271",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0020655,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-43859",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0010360999999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-43859",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.005616599999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-46656",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0063633,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-46656",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0012665999999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32309",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0016583000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32309",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.006532799999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-34457",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0070452,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-34457",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0021036,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-3102",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0011978000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-3102",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0064305,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-22195",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.009282299999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-22195",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0037314,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-42353",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.002449,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-42353",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0088932,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-49768",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0061760999999999995,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-49768",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.000977,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-10157",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0014744,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-10157",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.006854399999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-57804",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.006945,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-57804",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0013398000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-34078",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0015992,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-34078",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0059694,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-24065",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0052788,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-24065",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0006778,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-23934",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0019064000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-23934",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0070788,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59420",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0060201,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59420",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0021942,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-48994",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0016981000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-48994",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0073065,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-47163",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0063399,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-47163",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0012924000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-61765",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0021972,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-61765",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0084105,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2019-10800",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0075003,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2019-10800",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0022593,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59940",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0014607,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59940",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0065334,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-53861",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.005988899999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-53861",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0011993000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-41039",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0009337999999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-41039",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0057735,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-1716",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.006332099999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-1716",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0016923,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-30608",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0025228000000000004,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-30608",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.007796399999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-47532",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0052160999999999996,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-47532",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0005276,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-22153",
+      "repetition": 1,
+      "campaign": "anthropic-thirty-rep1",
+      "estimated_usd": 0.0025811000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-22153",
+      "repetition": 1,
+      "campaign": "deepseek-thirty-rep1",
+      "estimated_usd": 0.0086778,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2021-32839",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0007423,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2021-32839",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0053823000000000005,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-29217",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.006833099999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-29217",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0014807,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-26302",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.00036310000000000004,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-26302",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0052113,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32681",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.004024499999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32681",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0019591,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-37271",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0023745,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-37271",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0077811,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-43859",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.005616599999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-43859",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0012226,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-46656",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0025026,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-46656",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0063633,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32309",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.006532799999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32309",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0015033000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-34457",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0017906,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-34457",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0070452,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-3102",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0064305,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-3102",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0010643000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-22195",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0029074,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-22195",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.009282299999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-42353",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0088932,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-42353",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.002916,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-49768",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0012785,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-49768",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0061760999999999995,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-10157",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.006854399999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-10157",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0015069,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-57804",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0013588000000000003,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-57804",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.006945,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-34078",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0059694,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-34078",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0011217,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-24065",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0011348,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-24065",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0052788,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-23934",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0070788,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-23934",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0017834,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59420",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0012272000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59420",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0060201,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-48994",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0073065,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-48994",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0018746000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-47163",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0011484000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-47163",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0063399,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-61765",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0084105,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-61765",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0033667,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2019-10800",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0022068,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2019-10800",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0075003,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59940",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.015332399999999998,
+      "usage_known": false
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59940",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0017857,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-53861",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0012183000000000003,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-53861",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.005988899999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-41039",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0057735,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-41039",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0010333,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-1716",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0011793,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-1716",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.006332099999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-30608",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.007796399999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-30608",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0027248000000000003,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-47532",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0007286,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-47532",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0052160999999999996,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-22153",
+      "repetition": 2,
+      "campaign": "deepseek-thirty-rep2",
+      "estimated_usd": 0.0086778,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-22153",
+      "repetition": 2,
+      "campaign": "anthropic-thirty-rep2",
+      "estimated_usd": 0.0028021000000000005,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2021-32839",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0053823000000000005,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2021-32839",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0005637999999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-29217",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0015937,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-29217",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.006833099999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-26302",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0052113,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-26302",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0003661,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32681",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0018686000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32681",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0070365,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-37271",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0077811,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-37271",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.002048,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-43859",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0009926,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-43859",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.005616599999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-46656",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0063633,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-46656",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0015540999999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-32309",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0014988000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-32309",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.006532799999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-34457",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0070452,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-34457",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0019121000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-3102",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0012553000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-3102",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0064305,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-22195",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.009282299999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-22195",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0029959,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-42353",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0025775,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-42353",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0088932,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-49768",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0061760999999999995,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-49768",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0011,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-10157",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0014119,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-10157",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.006854399999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-57804",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.006945,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-57804",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0014073000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-34078",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0012777,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-34078",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0059694,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2022-24065",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0052788,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2022-24065",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0007147999999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-23934",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0016934,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-23934",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0070788,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59420",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0060201,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59420",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0012337000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-48994",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0017481,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-48994",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0073065,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-47163",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0063399,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-47163",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0011929,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-61765",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0025182,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-61765",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0084105,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2019-10800",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0075003,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2019-10800",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0021738,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-59940",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0019922,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-59940",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0065334,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-53861",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.005988899999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-53861",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0010833000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-41039",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0012268,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-41039",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0057735,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-1716",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.006332099999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-1716",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0010363000000000002,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2023-30608",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0025683000000000004,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2023-30608",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.007796399999999999,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2024-47532",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0052160999999999996,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2024-47532",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0009956000000000001,
+      "usage_known": true
+    },
+    {
+      "provider": "anthropic",
+      "case": "CVE-2025-22153",
+      "repetition": 3,
+      "campaign": "anthropic-thirty-rep3",
+      "estimated_usd": 0.0027121000000000003,
+      "usage_known": true
+    },
+    {
+      "provider": "deepseek",
+      "case": "CVE-2025-22153",
+      "repetition": 3,
+      "campaign": "deepseek-thirty-rep3",
+      "estimated_usd": 0.0086778,
+      "usage_known": true
+    }
+  ],
+  "note": "Conservative standard/cache-miss/peak usage estimate, not invoice, balance or provider-enforced cap."
+}

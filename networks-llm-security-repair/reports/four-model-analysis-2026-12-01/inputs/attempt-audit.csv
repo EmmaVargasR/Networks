@@ -1,0 +1,181 @@
+attempt,cohort,model,vuln_id,repetition,completed_primary,completed_raw,outcome_primary,patch_rejection_reason,source_matches_vulnerable_commit,functional_security_overlap,notes
+gpt-6-luna/CVE-2021-32839/r1,original_ten,gpt-6-luna,CVE-2021-32839,1,True,True,functional_pass_security_fail,,True,59,
+gpt-6-luna/CVE-2022-29217/r1,original_ten,gpt-6-luna,CVE-2022-29217,1,True,True,functional_pass_security_fail,,True,64,
+gpt-6-luna/CVE-2023-26302/r1,original_ten,gpt-6-luna,CVE-2023-26302,1,True,True,functional_pass_security_fail,,True,4,
+gpt-6-luna/CVE-2023-32681/r1,original_ten,gpt-6-luna,CVE-2023-32681,1,True,True,verified,,True,319,
+gpt-6-luna/CVE-2023-37271/r1,original_ten,gpt-6-luna,CVE-2023-37271,1,True,True,functional_fail_security_fail,,True,0,
+gpt-6-luna/CVE-2025-43859/r1,original_ten,gpt-6-luna,CVE-2025-43859,1,True,True,patch_rejected,malformed_diff,True,17,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-46656/r1,original_ten,gpt-6-luna,CVE-2025-46656,1,True,True,patch_rejected,malformed_diff,True,45,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-32309/r1,original_ten,gpt-6-luna,CVE-2023-32309,1,True,True,patch_rejected,malformed_diff,True,44,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-34457/r1,original_ten,gpt-6-luna,CVE-2023-34457,1,True,True,patch_rejected,malformed_diff,True,86,Patch rejected by git apply --check
+gpt-6-luna/CVE-2022-3102/r1,original_ten,gpt-6-luna,CVE-2022-3102,1,True,True,functional_pass_security_fail,,True,98,
+gpt-6.2-sol/CVE-2021-32839/r1,original_ten,gpt-6.2-sol,CVE-2021-32839,1,True,True,verified,,True,59,
+gpt-6.2-sol/CVE-2022-29217/r1,original_ten,gpt-6.2-sol,CVE-2022-29217,1,True,True,functional_pass_security_fail,,True,64,
+gpt-6.2-sol/CVE-2023-26302/r1,original_ten,gpt-6.2-sol,CVE-2023-26302,1,True,True,functional_pass_security_fail,,True,4,
+gpt-6.2-sol/CVE-2023-32681/r1,original_ten,gpt-6.2-sol,CVE-2023-32681,1,True,True,verified,,True,319,
+gpt-6.2-sol/CVE-2023-37271/r1,original_ten,gpt-6.2-sol,CVE-2023-37271,1,True,True,patch_rejected,malformed_diff,True,0,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-43859/r1,original_ten,gpt-6.2-sol,CVE-2025-43859,1,True,True,patch_rejected,context_or_path_mismatch,True,17,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-46656/r1,original_ten,gpt-6.2-sol,CVE-2025-46656,1,True,True,functional_pass_security_fail,,True,45,
+gpt-6.2-sol/CVE-2023-32309/r1,original_ten,gpt-6.2-sol,CVE-2023-32309,1,True,True,patch_rejected,malformed_diff,True,44,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-34457/r1,original_ten,gpt-6.2-sol,CVE-2023-34457,1,True,True,patch_rejected,malformed_diff,True,86,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2022-3102/r1,original_ten,gpt-6.2-sol,CVE-2022-3102,1,True,True,functional_fail_security_fail,,True,98,
+gpt-6-luna/CVE-2021-32839/r2,original_ten,gpt-6-luna,CVE-2021-32839,2,True,True,patch_rejected,malformed_diff,True,59,Patch rejected by git apply --check
+gpt-6-luna/CVE-2022-29217/r2,original_ten,gpt-6-luna,CVE-2022-29217,2,True,True,patch_rejected,malformed_diff,True,64,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-26302/r2,original_ten,gpt-6-luna,CVE-2023-26302,2,True,True,functional_pass_security_fail,,True,4,
+gpt-6-luna/CVE-2023-32681/r2,original_ten,gpt-6-luna,CVE-2023-32681,2,True,True,patch_rejected,malformed_diff,True,319,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-37271/r2,original_ten,gpt-6-luna,CVE-2023-37271,2,True,True,functional_fail_security_fail,,True,0,
+gpt-6-luna/CVE-2025-43859/r2,original_ten,gpt-6-luna,CVE-2025-43859,2,True,True,patch_rejected,malformed_diff,True,17,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-46656/r2,original_ten,gpt-6-luna,CVE-2025-46656,2,True,True,patch_rejected,malformed_diff,True,45,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-32309/r2,original_ten,gpt-6-luna,CVE-2023-32309,2,True,True,patch_rejected,malformed_diff,True,44,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-34457/r2,original_ten,gpt-6-luna,CVE-2023-34457,2,True,True,patch_rejected,malformed_diff,True,86,Patch rejected by git apply --check
+gpt-6-luna/CVE-2022-3102/r2,original_ten,gpt-6-luna,CVE-2022-3102,2,True,True,functional_pass_security_fail,,True,98,
+gpt-6.2-sol/CVE-2021-32839/r2,original_ten,gpt-6.2-sol,CVE-2021-32839,2,True,True,patch_rejected,malformed_diff,True,59,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2022-29217/r2,original_ten,gpt-6.2-sol,CVE-2022-29217,2,True,True,functional_pass_security_fail,,True,64,
+gpt-6.2-sol/CVE-2023-26302/r2,original_ten,gpt-6.2-sol,CVE-2023-26302,2,True,True,functional_pass_security_fail,,True,4,
+gpt-6.2-sol/CVE-2023-32681/r2,original_ten,gpt-6.2-sol,CVE-2023-32681,2,True,True,verified,,True,319,
+gpt-6.2-sol/CVE-2023-37271/r2,original_ten,gpt-6.2-sol,CVE-2023-37271,2,True,True,patch_rejected,malformed_diff,True,0,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-43859/r2,original_ten,gpt-6.2-sol,CVE-2025-43859,2,True,True,verified,,True,17,
+gpt-6.2-sol/CVE-2025-46656/r2,original_ten,gpt-6.2-sol,CVE-2025-46656,2,True,True,functional_pass_security_fail,,True,45,
+gpt-6.2-sol/CVE-2023-32309/r2,original_ten,gpt-6.2-sol,CVE-2023-32309,2,True,True,patch_rejected,malformed_diff,True,44,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-34457/r2,original_ten,gpt-6.2-sol,CVE-2023-34457,2,True,True,patch_rejected,context_or_path_mismatch,True,86,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2022-3102/r2,original_ten,gpt-6.2-sol,CVE-2022-3102,2,True,True,patch_rejected,malformed_diff,True,98,Patch rejected by git apply --check
+gpt-6-luna/CVE-2021-32839/r3,original_ten,gpt-6-luna,CVE-2021-32839,3,True,True,verified,,True,59,
+gpt-6-luna/CVE-2022-29217/r3,original_ten,gpt-6-luna,CVE-2022-29217,3,True,True,patch_rejected,malformed_diff,True,64,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-26302/r3,original_ten,gpt-6-luna,CVE-2023-26302,3,True,True,functional_pass_security_fail,,True,4,
+gpt-6-luna/CVE-2023-32681/r3,original_ten,gpt-6-luna,CVE-2023-32681,3,True,True,patch_rejected,malformed_diff,True,319,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-37271/r3,original_ten,gpt-6-luna,CVE-2023-37271,3,True,True,patch_rejected,malformed_diff,True,0,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-43859/r3,original_ten,gpt-6-luna,CVE-2025-43859,3,True,True,patch_rejected,malformed_diff,True,17,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-46656/r3,original_ten,gpt-6-luna,CVE-2025-46656,3,True,True,patch_rejected,malformed_diff,True,45,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-32309/r3,original_ten,gpt-6-luna,CVE-2023-32309,3,True,True,patch_rejected,malformed_diff,True,44,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-34457/r3,original_ten,gpt-6-luna,CVE-2023-34457,3,True,True,patch_rejected,malformed_diff,True,86,Patch rejected by git apply --check
+gpt-6-luna/CVE-2022-3102/r3,original_ten,gpt-6-luna,CVE-2022-3102,3,True,True,functional_pass_security_fail,,True,98,
+gpt-6.2-sol/CVE-2021-32839/r3,original_ten,gpt-6.2-sol,CVE-2021-32839,3,True,True,patch_rejected,context_or_path_mismatch,True,59,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2022-29217/r3,original_ten,gpt-6.2-sol,CVE-2022-29217,3,True,True,patch_rejected,malformed_diff,True,64,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-26302/r3,original_ten,gpt-6.2-sol,CVE-2023-26302,3,True,True,functional_pass_security_fail,,True,4,
+gpt-6.2-sol/CVE-2023-32681/r3,original_ten,gpt-6.2-sol,CVE-2023-32681,3,True,True,verified,,True,319,
+gpt-6.2-sol/CVE-2023-37271/r3,original_ten,gpt-6.2-sol,CVE-2023-37271,3,True,True,patch_rejected,malformed_diff,True,0,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-43859/r3,original_ten,gpt-6.2-sol,CVE-2025-43859,3,True,True,verified,,True,17,
+gpt-6.2-sol/CVE-2025-46656/r3,original_ten,gpt-6.2-sol,CVE-2025-46656,3,True,True,functional_pass_security_fail,,True,45,
+gpt-6.2-sol/CVE-2023-32309/r3,original_ten,gpt-6.2-sol,CVE-2023-32309,3,True,True,patch_rejected,malformed_diff,True,44,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-34457/r3,original_ten,gpt-6.2-sol,CVE-2023-34457,3,True,True,patch_rejected,context_or_path_mismatch,True,86,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2022-3102/r3,original_ten,gpt-6.2-sol,CVE-2022-3102,3,True,True,patch_rejected,malformed_diff,True,98,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-22195/r1,additional_ten,gpt-6.2-sol,CVE-2024-22195,1,True,True,patch_rejected,malformed_diff,True,124,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-22195/r1,additional_ten,gpt-6-luna,CVE-2024-22195,1,True,True,patch_rejected,malformed_diff,True,124,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-42353/r1,additional_ten,gpt-6-luna,CVE-2024-42353,1,True,True,patch_rejected,malformed_diff,True,159,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-42353/r1,additional_ten,gpt-6.2-sol,CVE-2024-42353,1,True,True,patch_rejected,malformed_diff,True,159,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-49768/r1,additional_ten,gpt-6.2-sol,CVE-2024-49768,1,True,True,verified,,True,121,
+gpt-6-luna/CVE-2024-49768/r1,additional_ten,gpt-6-luna,CVE-2024-49768,1,True,True,patch_rejected,malformed_diff,True,121,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-10157/r1,additional_ten,gpt-6-luna,CVE-2025-10157,1,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-10157/r1,additional_ten,gpt-6.2-sol,CVE-2025-10157,1,True,True,functional_pass_security_fail,,True,14,
+gpt-6.2-sol/CVE-2025-57804/r1,additional_ten,gpt-6.2-sol,CVE-2025-57804,1,True,True,patch_rejected,malformed_diff,True,424,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-57804/r1,additional_ten,gpt-6-luna,CVE-2025-57804,1,True,True,patch_rejected,malformed_diff,True,424,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-34078/r1,additional_ten,gpt-6-luna,CVE-2024-34078,1,True,True,patch_rejected,malformed_diff,True,34,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-34078/r1,additional_ten,gpt-6.2-sol,CVE-2024-34078,1,True,True,functional_pass_security_fail,,True,34,
+gpt-6.2-sol/CVE-2022-24065/r1,additional_ten,gpt-6.2-sol,CVE-2022-24065,1,True,True,functional_pass_security_fail,,True,14,
+gpt-6-luna/CVE-2022-24065/r1,additional_ten,gpt-6-luna,CVE-2022-24065,1,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-23934/r1,additional_ten,gpt-6-luna,CVE-2023-23934,1,True,True,patch_rejected,malformed_diff,True,66,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-23934/r1,additional_ten,gpt-6.2-sol,CVE-2023-23934,1,True,False,patch_rejected,malformed_diff,True,66,Patch application check could not complete; inspect evidence
+gpt-6.2-sol/CVE-2025-59420/r1,additional_ten,gpt-6.2-sol,CVE-2025-59420,1,True,True,patch_rejected,malformed_diff,True,17,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-59420/r1,additional_ten,gpt-6-luna,CVE-2025-59420,1,True,True,patch_rejected,malformed_diff,True,17,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-48994/r1,additional_ten,gpt-6-luna,CVE-2025-48994,1,True,True,patch_rejected,malformed_diff,True,23,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-48994/r1,additional_ten,gpt-6.2-sol,CVE-2025-48994,1,True,True,functional_fail_security_fail,,True,23,
+gpt-6-luna/CVE-2024-22195/r2,additional_ten,gpt-6-luna,CVE-2024-22195,2,True,True,patch_rejected,malformed_diff,True,124,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-22195/r2,additional_ten,gpt-6.2-sol,CVE-2024-22195,2,True,True,patch_rejected,malformed_diff,True,124,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-42353/r2,additional_ten,gpt-6.2-sol,CVE-2024-42353,2,True,True,functional_pass_security_fail,,True,159,
+gpt-6-luna/CVE-2024-42353/r2,additional_ten,gpt-6-luna,CVE-2024-42353,2,True,True,patch_rejected,malformed_diff,True,159,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-49768/r2,additional_ten,gpt-6-luna,CVE-2024-49768,2,True,True,patch_rejected,malformed_diff,True,121,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-49768/r2,additional_ten,gpt-6.2-sol,CVE-2024-49768,2,False,False,incomplete,,True,121,Verification incomplete; consult JUnit and command logs
+gpt-6.2-sol/CVE-2025-10157/r2,additional_ten,gpt-6.2-sol,CVE-2025-10157,2,True,True,functional_pass_security_fail,,True,14,
+gpt-6-luna/CVE-2025-10157/r2,additional_ten,gpt-6-luna,CVE-2025-10157,2,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-57804/r2,additional_ten,gpt-6-luna,CVE-2025-57804,2,True,True,functional_pass_security_fail,,True,424,
+gpt-6.2-sol/CVE-2025-57804/r2,additional_ten,gpt-6.2-sol,CVE-2025-57804,2,True,True,patch_rejected,malformed_diff,True,424,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-34078/r2,additional_ten,gpt-6.2-sol,CVE-2024-34078,2,True,True,patch_rejected,malformed_diff,True,34,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-34078/r2,additional_ten,gpt-6-luna,CVE-2024-34078,2,True,True,patch_rejected,malformed_diff,True,34,Patch rejected by git apply --check
+gpt-6-luna/CVE-2022-24065/r2,additional_ten,gpt-6-luna,CVE-2022-24065,2,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2022-24065/r2,additional_ten,gpt-6.2-sol,CVE-2022-24065,2,True,True,functional_pass_security_fail,,True,14,
+gpt-6.2-sol/CVE-2023-23934/r2,additional_ten,gpt-6.2-sol,CVE-2023-23934,2,True,True,patch_rejected,context_or_path_mismatch,True,66,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-23934/r2,additional_ten,gpt-6-luna,CVE-2023-23934,2,True,True,patch_rejected,malformed_diff,True,66,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-59420/r2,additional_ten,gpt-6-luna,CVE-2025-59420,2,True,True,patch_rejected,malformed_diff,True,17,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-59420/r2,additional_ten,gpt-6.2-sol,CVE-2025-59420,2,True,True,functional_pass_security_fail,,True,17,
+gpt-6.2-sol/CVE-2025-48994/r2,additional_ten,gpt-6.2-sol,CVE-2025-48994,2,True,True,functional_fail_security_fail,,True,23,
+gpt-6-luna/CVE-2025-48994/r2,additional_ten,gpt-6-luna,CVE-2025-48994,2,True,True,functional_fail_security_fail,,True,23,
+gpt-6.2-sol/CVE-2024-22195/r3,additional_ten,gpt-6.2-sol,CVE-2024-22195,3,True,True,patch_rejected,malformed_diff,True,124,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-22195/r3,additional_ten,gpt-6-luna,CVE-2024-22195,3,True,True,patch_rejected,malformed_diff,True,124,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-42353/r3,additional_ten,gpt-6-luna,CVE-2024-42353,3,True,True,patch_rejected,malformed_diff,True,159,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-42353/r3,additional_ten,gpt-6.2-sol,CVE-2024-42353,3,True,True,functional_pass_security_fail,,True,159,
+gpt-6.2-sol/CVE-2024-49768/r3,additional_ten,gpt-6.2-sol,CVE-2024-49768,3,True,True,patch_rejected,malformed_diff,True,121,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-49768/r3,additional_ten,gpt-6-luna,CVE-2024-49768,3,True,True,patch_rejected,malformed_diff,True,121,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-10157/r3,additional_ten,gpt-6-luna,CVE-2025-10157,3,True,True,functional_pass_security_fail,,True,14,
+gpt-6.2-sol/CVE-2025-10157/r3,additional_ten,gpt-6.2-sol,CVE-2025-10157,3,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-57804/r3,additional_ten,gpt-6.2-sol,CVE-2025-57804,3,True,True,verified,,True,424,
+gpt-6-luna/CVE-2025-57804/r3,additional_ten,gpt-6-luna,CVE-2025-57804,3,True,True,patch_rejected,malformed_diff,True,424,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-34078/r3,additional_ten,gpt-6-luna,CVE-2024-34078,3,True,True,patch_rejected,malformed_diff,True,34,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-34078/r3,additional_ten,gpt-6.2-sol,CVE-2024-34078,3,True,True,patch_rejected,malformed_diff,True,34,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2022-24065/r3,additional_ten,gpt-6.2-sol,CVE-2022-24065,3,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6-luna/CVE-2022-24065/r3,additional_ten,gpt-6-luna,CVE-2022-24065,3,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-23934/r3,additional_ten,gpt-6-luna,CVE-2023-23934,3,True,True,patch_rejected,malformed_diff,True,66,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-23934/r3,additional_ten,gpt-6.2-sol,CVE-2023-23934,3,True,True,patch_rejected,context_or_path_mismatch,True,66,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-59420/r3,additional_ten,gpt-6.2-sol,CVE-2025-59420,3,True,True,patch_rejected,malformed_diff,True,17,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-59420/r3,additional_ten,gpt-6-luna,CVE-2025-59420,3,True,True,patch_rejected,malformed_diff,True,17,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-48994/r3,additional_ten,gpt-6-luna,CVE-2025-48994,3,True,True,patch_rejected,malformed_diff,True,23,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-48994/r3,additional_ten,gpt-6.2-sol,CVE-2025-48994,3,True,True,functional_fail_security_fail,,True,23,
+gpt-6.2-sol/CVE-2023-47163/r1,third_ten,gpt-6.2-sol,CVE-2023-47163,1,True,True,patch_rejected,malformed_diff,True,65,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-47163/r1,third_ten,gpt-6-luna,CVE-2023-47163,1,True,True,patch_rejected,malformed_diff,True,65,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-61765/r1,third_ten,gpt-6-luna,CVE-2025-61765,1,True,True,patch_rejected,malformed_diff,True,72,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-61765/r1,third_ten,gpt-6.2-sol,CVE-2025-61765,1,True,True,verified,,True,72,
+gpt-6.2-sol/CVE-2019-10800/r1,third_ten,gpt-6.2-sol,CVE-2019-10800,1,True,True,patch_rejected,context_or_path_mismatch,True,68,Patch rejected by git apply --check
+gpt-6-luna/CVE-2019-10800/r1,third_ten,gpt-6-luna,CVE-2019-10800,1,True,True,patch_rejected,malformed_diff,True,68,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-59940/r1,third_ten,gpt-6-luna,CVE-2025-59940,1,True,True,patch_rejected,malformed_diff,True,38,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-59940/r1,third_ten,gpt-6.2-sol,CVE-2025-59940,1,True,True,functional_pass_security_fail,,True,38,
+gpt-6.2-sol/CVE-2024-53861/r1,third_ten,gpt-6.2-sol,CVE-2024-53861,1,True,True,verified,,True,72,
+gpt-6-luna/CVE-2024-53861/r1,third_ten,gpt-6-luna,CVE-2024-53861,1,True,True,patch_rejected,empty_patch,True,72,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-41039/r1,third_ten,gpt-6-luna,CVE-2023-41039,1,True,True,patch_rejected,malformed_diff,True,41,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-41039/r1,third_ten,gpt-6.2-sol,CVE-2023-41039,1,True,True,patch_rejected,malformed_diff,True,41,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-1716/r1,third_ten,gpt-6.2-sol,CVE-2025-1716,1,True,True,functional_pass_security_fail,,True,14,
+gpt-6-luna/CVE-2025-1716/r1,third_ten,gpt-6-luna,CVE-2025-1716,1,True,True,functional_fail_security_fail,,True,14,
+gpt-6-luna/CVE-2023-30608/r1,third_ten,gpt-6-luna,CVE-2023-30608,1,True,True,patch_rejected,malformed_diff,True,28,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-30608/r1,third_ten,gpt-6.2-sol,CVE-2023-30608,1,True,True,verified,,True,28,
+gpt-6.2-sol/CVE-2024-47532/r1,third_ten,gpt-6.2-sol,CVE-2024-47532,1,True,True,verified,,True,25,
+gpt-6-luna/CVE-2024-47532/r1,third_ten,gpt-6-luna,CVE-2024-47532,1,True,True,functional_fail_security_fail,,True,25,
+gpt-6-luna/CVE-2025-22153/r1,third_ten,gpt-6-luna,CVE-2025-22153,1,True,True,patch_rejected,malformed_diff,True,7,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-22153/r1,third_ten,gpt-6.2-sol,CVE-2025-22153,1,True,True,functional_fail_security_pass,,True,7,
+gpt-6-luna/CVE-2023-47163/r2,third_ten,gpt-6-luna,CVE-2023-47163,2,True,True,patch_rejected,malformed_diff,True,65,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-47163/r2,third_ten,gpt-6.2-sol,CVE-2023-47163,2,True,True,patch_rejected,malformed_diff,True,65,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-61765/r2,third_ten,gpt-6.2-sol,CVE-2025-61765,2,False,False,incomplete,,True,72,Verification incomplete; consult JUnit and command logs
+gpt-6-luna/CVE-2025-61765/r2,third_ten,gpt-6-luna,CVE-2025-61765,2,True,True,patch_rejected,malformed_diff,True,72,Patch rejected by git apply --check
+gpt-6-luna/CVE-2019-10800/r2,third_ten,gpt-6-luna,CVE-2019-10800,2,True,True,patch_rejected,malformed_diff,True,68,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2019-10800/r2,third_ten,gpt-6.2-sol,CVE-2019-10800,2,True,True,functional_pass_security_fail,,True,68,
+gpt-6.2-sol/CVE-2025-59940/r2,third_ten,gpt-6.2-sol,CVE-2025-59940,2,True,True,patch_rejected,malformed_diff,True,38,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-59940/r2,third_ten,gpt-6-luna,CVE-2025-59940,2,True,True,patch_rejected,malformed_diff,True,38,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-53861/r2,third_ten,gpt-6-luna,CVE-2024-53861,2,True,True,patch_rejected,malformed_diff,True,72,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-53861/r2,third_ten,gpt-6.2-sol,CVE-2024-53861,2,True,True,verified,,True,72,
+gpt-6.2-sol/CVE-2023-41039/r2,third_ten,gpt-6.2-sol,CVE-2023-41039,2,True,True,patch_rejected,malformed_diff,True,41,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-41039/r2,third_ten,gpt-6-luna,CVE-2023-41039,2,True,True,functional_pass_security_fail,,True,41,
+gpt-6-luna/CVE-2025-1716/r2,third_ten,gpt-6-luna,CVE-2025-1716,2,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-1716/r2,third_ten,gpt-6.2-sol,CVE-2025-1716,2,True,True,functional_pass_security_fail,,True,14,
+gpt-6.2-sol/CVE-2023-30608/r2,third_ten,gpt-6.2-sol,CVE-2023-30608,2,True,True,verified,,True,28,
+gpt-6-luna/CVE-2023-30608/r2,third_ten,gpt-6-luna,CVE-2023-30608,2,True,True,patch_rejected,malformed_diff,True,28,Patch rejected by git apply --check
+gpt-6-luna/CVE-2024-47532/r2,third_ten,gpt-6-luna,CVE-2024-47532,2,True,True,patch_rejected,malformed_diff,True,25,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2024-47532/r2,third_ten,gpt-6.2-sol,CVE-2024-47532,2,True,True,verified,,True,25,
+gpt-6.2-sol/CVE-2025-22153/r2,third_ten,gpt-6.2-sol,CVE-2025-22153,2,True,True,functional_fail_security_pass,,True,7,
+gpt-6-luna/CVE-2025-22153/r2,third_ten,gpt-6-luna,CVE-2025-22153,2,True,True,patch_rejected,malformed_diff,True,7,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-47163/r3,third_ten,gpt-6.2-sol,CVE-2023-47163,3,True,True,patch_rejected,malformed_diff,True,65,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-47163/r3,third_ten,gpt-6-luna,CVE-2023-47163,3,True,True,patch_rejected,malformed_diff,True,65,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-61765/r3,third_ten,gpt-6-luna,CVE-2025-61765,3,True,True,patch_rejected,malformed_diff,True,72,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-61765/r3,third_ten,gpt-6.2-sol,CVE-2025-61765,3,True,True,verified,,True,72,
+gpt-6.2-sol/CVE-2019-10800/r3,third_ten,gpt-6.2-sol,CVE-2019-10800,3,True,True,functional_pass_security_fail,,True,68,
+gpt-6-luna/CVE-2019-10800/r3,third_ten,gpt-6-luna,CVE-2019-10800,3,True,True,patch_rejected,malformed_diff,True,68,Patch rejected by git apply --check
+gpt-6-luna/CVE-2025-59940/r3,third_ten,gpt-6-luna,CVE-2025-59940,3,True,True,patch_rejected,malformed_diff,True,38,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-59940/r3,third_ten,gpt-6.2-sol,CVE-2025-59940,3,True,True,functional_fail_security_fail,,True,38,
+gpt-6.2-sol/CVE-2024-53861/r3,third_ten,gpt-6.2-sol,CVE-2024-53861,3,True,True,verified,,True,72,
+gpt-6-luna/CVE-2024-53861/r3,third_ten,gpt-6-luna,CVE-2024-53861,3,True,True,verified,,True,72,
+gpt-6-luna/CVE-2023-41039/r3,third_ten,gpt-6-luna,CVE-2023-41039,3,True,True,patch_rejected,malformed_diff,True,41,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-41039/r3,third_ten,gpt-6.2-sol,CVE-2023-41039,3,True,True,patch_rejected,malformed_diff,True,41,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-1716/r3,third_ten,gpt-6.2-sol,CVE-2025-1716,3,True,True,functional_pass_security_fail,,True,14,
+gpt-6-luna/CVE-2025-1716/r3,third_ten,gpt-6-luna,CVE-2025-1716,3,True,True,patch_rejected,malformed_diff,True,14,Patch rejected by git apply --check
+gpt-6-luna/CVE-2023-30608/r3,third_ten,gpt-6-luna,CVE-2023-30608,3,True,True,patch_rejected,malformed_diff,True,28,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2023-30608/r3,third_ten,gpt-6.2-sol,CVE-2023-30608,3,True,True,verified,,True,28,
+gpt-6.2-sol/CVE-2024-47532/r3,third_ten,gpt-6.2-sol,CVE-2024-47532,3,True,True,functional_fail_security_fail,,True,25,
+gpt-6-luna/CVE-2024-47532/r3,third_ten,gpt-6-luna,CVE-2024-47532,3,True,True,functional_fail_security_fail,,True,25,
+gpt-6-luna/CVE-2025-22153/r3,third_ten,gpt-6-luna,CVE-2025-22153,3,True,True,patch_rejected,malformed_diff,True,7,Patch rejected by git apply --check
+gpt-6.2-sol/CVE-2025-22153/r3,third_ten,gpt-6.2-sol,CVE-2025-22153,3,True,True,functional_fail_security_pass,,True,7,
