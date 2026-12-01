@@ -1,0 +1,536 @@
+{
+  "created_utc": "2026-12-01T02:52:44.365339+00:00",
+  "attempts": 180,
+  "cases": 30,
+  "unique_response_ids": 180,
+  "paired_request_comparability": {
+    "CVE-2021-32839": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2022-29217": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-26302": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-32681": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-37271": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-43859": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-46656": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-32309": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-34457": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2022-3102": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2024-22195": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2024-42353": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2024-49768": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-10157": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-57804": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2024-34078": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2022-24065": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-23934": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-59420": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-48994": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-47163": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-61765": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2019-10800": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-59940": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2024-53861": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-41039": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-1716": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2023-30608": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2024-47532": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    },
+    "CVE-2025-22153": {
+      "observations": 6,
+      "unique_requests_excluding_model": 1,
+      "settings": {
+        "temperature": null,
+        "max_completion_tokens": 4096,
+        "reasoning_effort": "low",
+        "service_tier": "default",
+        "endpoint": "chat/completions"
+      }
+    }
+  },
+  "historical_files_checked": 5278,
+  "historical_changed": [],
+  "issues": [],
+  "outcomes_by_model": {
+    "gpt-6-luna": {
+      "functional_pass_security_fail": 11,
+      "verified": 3,
+      "functional_fail_security_fail": 6,
+      "patch_rejected": 70
+    },
+    "gpt-6.2-sol": {
+      "verified": 18,
+      "functional_pass_security_fail": 22,
+      "patch_rejected": 39,
+      "functional_fail_security_fail": 6,
+      "incomplete": 2,
+      "functional_fail_security_pass": 3
+    }
+  },
+  "rejection_reasons_by_model": {
+    "gpt-6-luna": {
+      "malformed_diff": 69,
+      "empty_patch": 1
+    },
+    "gpt-6.2-sol": {
+      "malformed_diff": 32,
+      "context_or_path_mismatch": 7
+    }
+  },
+  "incomplete_records": [
+    {
+      "attempt": "gpt-6.2-sol/CVE-2024-49768/r2",
+      "cohort": "additional_ten",
+      "model": "gpt-6.2-sol",
+      "vuln_id": "CVE-2024-49768",
+      "repetition": 2,
+      "completed_primary": false,
+      "completed_raw": false,
+      "outcome_primary": "incomplete",
+      "patch_rejection_reason": null,
+      "source_files": [
+        "src/waitress/channel.py"
+      ],
+      "source_matches_vulnerable_commit": true,
+      "patch_targets": [
+        "src/waitress/channel.py"
+      ],
+      "functional_security_overlap": 121,
+      "baseline": {
+        "functional": {
+          "valid": true,
+          "vulnerable": {
+            "pass": 796,
+            "skipped": 8
+          },
+          "fixed": {
+            "pass": 797,
+            "skipped": 8
+          }
+        },
+        "exploit": {
+          "valid": true,
+          "vulnerable": {
+            "pass": 121,
+            "failure": 1
+          },
+          "fixed": {
+            "pass": 122
+          }
+        }
+      },
+      "checks": {
+        "exploit": {
+          "counts": {
+            "pass": 121,
+            "failure": 1
+          },
+          "missing_required": 0,
+          "duplicates": [],
+          "errors": [],
+          "saved_status": "fail"
+        }
+      },
+      "notes": "Verification incomplete; consult JUnit and command logs",
+      "original_security_witness_outcomes": {
+        "tests.test_channel.TestHTTPChannelLookahead::test_lookahead_bad_request_drop_extra_data": "failure"
+      },
+      "stop_reason": "stop",
+      "model_matches_request": true
+    },
+    {
+      "attempt": "gpt-6.2-sol/CVE-2025-61765/r2",
+      "cohort": "third_ten",
+      "model": "gpt-6.2-sol",
+      "vuln_id": "CVE-2025-61765",
+      "repetition": 2,
+      "completed_primary": false,
+      "completed_raw": false,
+      "outcome_primary": "incomplete",
+      "patch_rejection_reason": null,
+      "source_files": [
+        "src/socketio/async_aiopika_manager.py",
+        "src/socketio/async_pubsub_manager.py",
+        "src/socketio/async_redis_manager.py",
+        "src/socketio/kafka_manager.py",
+        "src/socketio/kombu_manager.py",
+        "src/socketio/pubsub_manager.py",
+        "src/socketio/redis_manager.py",
+        "src/socketio/zmq_manager.py"
+      ],
+      "source_matches_vulnerable_commit": true,
+      "patch_targets": [
+        "src/socketio/_pubsub_pickle.py",
+        "src/socketio/async_aiopika_manager.py",
+        "src/socketio/async_pubsub_manager.py",
+        "src/socketio/kafka_manager.py",
+        "src/socketio/kombu_manager.py",
+        "src/socketio/pubsub_manager.py",
+        "src/socketio/zmq_manager.py"
+      ],
+      "functional_security_overlap": 72,
+      "baseline": {
+        "functional": {
+          "valid": true,
+          "vulnerable": {
+            "pass": 602
+          },
+          "fixed": {
+            "pass": 602
+          }
+        },
+        "exploit": {
+          "valid": true,
+          "vulnerable": {
+            "pass": 72,
+            "failure": 1
+          },
+          "fixed": {
+            "pass": 73
+          }
+        }
+      },
+      "checks": {
+        "functional": {
+          "counts": {
+            "error": 18
+          },
+          "missing_required": 602,
+          "duplicates": [],
+          "errors": [
+            {
+              "test": "::tests.async.test_admin",
+              "syntax_error": true,
+              "tail": "collection failure\n.venv/lib/python3.11/site-packages/_pytest/python.py:493: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.11/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../../paper-expansion-20261127T030718898388Z/workspaces/.vul4py_tools/pyenvs/py311/lib/python3.11/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1204: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1176: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1147: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:690: in _load_unlocked\n    ???\n.venv/lib/python3.11/site-packages/_pytest/assertion/rewrite.py:185: in exec_module\n    exec(co, module.__dict__)\ntests/async/test_admin.py:10: in <module>\n    import socketio\nsrc/socketio/__init__.py:4: in <module>\n    from .pubsub_manager import PubSubManager\nsrc/socketio/pubsub_manager.py:6: in <module>\n    from . import _pubsub_pickle\nE     File \"/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/repair_2cdf0b0bcc2e/src/socketio/_pubsub_pickle.py\", line 12\nE       for opcode in (\nE                     ^\nE   SyntaxError: '(' was never closed"
+            },
+            {
+              "test": "::tests.async.test_namespace",
+              "syntax_error": true,
+              "tail": "collection failure\n.venv/lib/python3.11/site-packages/_pytest/python.py:493: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.11/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../../paper-expansion-20261127T030718898388Z/workspaces/.vul4py_tools/pyenvs/py311/lib/python3.11/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1204: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1176: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1147: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:690: in _load_unlocked\n    ???\n.venv/lib/python3.11/site-packages/_pytest/assertion/rewrite.py:185: in exec_module\n    exec(co, module.__dict__)\ntests/async/test_namespace.py:3: in <module>\n    from socketio import async_namespace\nsrc/socketio/__init__.py:4: in <module>\n    from .pubsub_manager import PubSubManager\nsrc/socketio/pubsub_manager.py:6: in <module>\n    from . import _pubsub_pickle\nE     File \"/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/repair_2cdf0b0bcc2e/src/socketio/_pubsub_pickle.py\", line 12\nE       for opcode in (\nE                     ^\nE   SyntaxError: '(' was never closed"
+            }
+          ],
+          "saved_status": "incomplete"
+        },
+        "exploit": {
+          "counts": {
+            "error": 2
+          },
+          "missing_required": 73,
+          "duplicates": [],
+          "errors": [
+            {
+              "test": "::tests.async.test_pubsub_manager",
+              "syntax_error": true,
+              "tail": "collection failure\n.venv/lib/python3.11/site-packages/_pytest/python.py:493: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.11/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../../paper-expansion-20261127T030718898388Z/workspaces/.vul4py_tools/pyenvs/py311/lib/python3.11/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1204: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1176: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1147: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:690: in _load_unlocked\n    ???\n.venv/lib/python3.11/site-packages/_pytest/assertion/rewrite.py:185: in exec_module\n    exec(co, module.__dict__)\ntests/async/test_pubsub_manager.py:8: in <module>\n    from socketio import async_manager\nsrc/socketio/__init__.py:4: in <module>\n    from .pubsub_manager import PubSubManager\nsrc/socketio/pubsub_manager.py:6: in <module>\n    from . import _pubsub_pickle\nE     File \"/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/repair_2cdf0b0bcc2e/src/socketio/_pubsub_pickle.py\", line 12\nE       for opcode in (\nE                     ^\nE   SyntaxError: '(' was never closed"
+            },
+            {
+              "test": "::tests.common.test_pubsub_manager",
+              "syntax_error": true,
+              "tail": "collection failure\n.venv/lib/python3.11/site-packages/_pytest/python.py:493: in importtestmodule\n    mod = import_path(\n.venv/lib/python3.11/site-packages/_pytest/pathlib.py:587: in import_path\n    importlib.import_module(module_name)\n../../../../paper-expansion-20261127T030718898388Z/workspaces/.vul4py_tools/pyenvs/py311/lib/python3.11/importlib/__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n<frozen importlib._bootstrap>:1204: in _gcd_import\n    ???\n<frozen importlib._bootstrap>:1176: in _find_and_load\n    ???\n<frozen importlib._bootstrap>:1147: in _find_and_load_unlocked\n    ???\n<frozen importlib._bootstrap>:690: in _load_unlocked\n    ???\n.venv/lib/python3.11/site-packages/_pytest/assertion/rewrite.py:185: in exec_module\n    exec(co, module.__dict__)\ntests/common/test_pubsub_manager.py:9: in <module>\n    from socketio import manager\nsrc/socketio/__init__.py:4: in <module>\n    from .pubsub_manager import PubSubManager\nsrc/socketio/pubsub_manager.py:6: in <module>\n    from . import _pubsub_pickle\nE     File \"/home/ec2-user/redes-final/paper-to30-20261201T004230801038Z/workspaces/CVE-2025-61765/repair_2cdf0b0bcc2e/src/socketio/_pubsub_pickle.py\", line 12\nE       for opcode in (\nE                     ^\nE   SyntaxError: '(' was never closed"
+            }
+          ],
+          "saved_status": "incomplete"
+        }
+      },
+      "notes": "Verification incomplete; consult JUnit and command logs",
+      "original_security_witness_outcomes": {
+        "tests.common.test_pubsub_manager.TestPubSubManager::test_thread_does_not_unpickle_queue_message": "missing"
+      },
+      "stop_reason": "stop",
+      "model_matches_request": true
+    }
+  ],
+  "security_suite_overlap_cases": 29,
+  "witness_pass_but_security_suite_fail": [],
+  "stop_reasons": {
+    "stop": 180
+  },
+  "note": "No patches or tests executed. Original observations unchanged. Source-only checks do not rule out training-data contamination. File selection uses reference-change localization."
+}

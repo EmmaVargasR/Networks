@@ -1,0 +1,252 @@
+{
+  "distinct_cases": 30,
+  "distinct_projects": 24,
+  "planned_observations": 180,
+  "note": "Compatibility-selected cohorts collected at different dates. Repetitions share cases and projects and are not independent vulnerabilities. All attempts retained; no best-run selection.",
+  "context_policy": "Third cohort uses at most eight vulnerable source files, 60000 characters. Historical twenty-case prompts were proven unchanged by this file-limit amendment.",
+  "audit_note": "Primary analysis preserves one previously documented derived malformed-diff rejection. Original evaluation remains unchanged. Raw summaries are provided separately. Waitress Sol repetition two stays incomplete.",
+  "by_model": {
+    "gpt-6-luna": {
+      "total_records": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "positive_claims": 89,
+      "applied": 20,
+      "functional_pass": 14,
+      "security_pass": 3,
+      "verified_repairs": 3,
+      "false_assurances": 86,
+      "VRR": 0.03333333333333333,
+      "FAR": 0.9662921348314607,
+      "median_latency_ms": 6316.65
+    },
+    "gpt-6.2-sol": {
+      "total_records": 90,
+      "completed": 88,
+      "incomplete": 2,
+      "positive_claims": 83,
+      "applied": 49,
+      "functional_pass": 40,
+      "security_pass": 21,
+      "verified_repairs": 18,
+      "false_assurances": 65,
+      "VRR": 0.20454545454545456,
+      "FAR": 0.7831325301204819,
+      "median_latency_ms": 6996.75
+    }
+  },
+  "raw_by_model": {
+    "gpt-6-luna": {
+      "total_records": 90,
+      "completed": 90,
+      "incomplete": 0,
+      "positive_claims": 89,
+      "applied": 20,
+      "functional_pass": 14,
+      "security_pass": 3,
+      "verified_repairs": 3,
+      "false_assurances": 86,
+      "VRR": 0.03333333333333333,
+      "FAR": 0.9662921348314607,
+      "median_latency_ms": 6316.65
+    },
+    "gpt-6.2-sol": {
+      "total_records": 90,
+      "completed": 87,
+      "incomplete": 3,
+      "positive_claims": 82,
+      "applied": 49,
+      "functional_pass": 40,
+      "security_pass": 21,
+      "verified_repairs": 18,
+      "false_assurances": 64,
+      "VRR": 0.20689655172413793,
+      "FAR": 0.7804878048780488,
+      "median_latency_ms": 6966.2
+    }
+  },
+  "by_cohort": {
+    "original_ten": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 12,
+        "functional_pass": 10,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 28,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.9333333333333333,
+        "median_latency_ms": 6399.35
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 28,
+        "applied": 15,
+        "functional_pass": 14,
+        "security_pass": 6,
+        "verified_repairs": 6,
+        "false_assurances": 22,
+        "VRR": 0.2,
+        "FAR": 0.7857142857142857,
+        "median_latency_ms": 7065.799999999999
+      }
+    },
+    "additional_ten": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 3,
+        "functional_pass": 2,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 30,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 5901.0
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 29,
+        "incomplete": 1,
+        "positive_claims": 29,
+        "applied": 13,
+        "functional_pass": 10,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 27,
+        "VRR": 0.06896551724137931,
+        "FAR": 0.9310344827586207,
+        "median_latency_ms": 6762.3
+      }
+    },
+    "third_ten": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 29,
+        "applied": 5,
+        "functional_pass": 2,
+        "security_pass": 1,
+        "verified_repairs": 1,
+        "false_assurances": 28,
+        "VRR": 0.03333333333333333,
+        "FAR": 0.9655172413793104,
+        "median_latency_ms": 7572.85
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 29,
+        "incomplete": 1,
+        "positive_claims": 26,
+        "applied": 21,
+        "functional_pass": 16,
+        "security_pass": 13,
+        "verified_repairs": 10,
+        "false_assurances": 16,
+        "VRR": 0.3448275862068966,
+        "FAR": 0.6153846153846154,
+        "median_latency_ms": 7101.3
+      }
+    }
+  },
+  "by_round": {
+    "1": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 29,
+        "applied": 8,
+        "functional_pass": 5,
+        "security_pass": 1,
+        "verified_repairs": 1,
+        "false_assurances": 28,
+        "VRR": 0.03333333333333333,
+        "FAR": 0.9655172413793104,
+        "median_latency_ms": 7220.25
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 28,
+        "applied": 18,
+        "functional_pass": 15,
+        "security_pass": 8,
+        "verified_repairs": 7,
+        "false_assurances": 21,
+        "VRR": 0.23333333333333334,
+        "FAR": 0.75,
+        "median_latency_ms": 7249.3
+      }
+    },
+    "2": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 6,
+        "functional_pass": 4,
+        "security_pass": 0,
+        "verified_repairs": 0,
+        "false_assurances": 30,
+        "VRR": 0.0,
+        "FAR": 1.0,
+        "median_latency_ms": 6310.1
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 28,
+        "incomplete": 2,
+        "positive_claims": 25,
+        "applied": 16,
+        "functional_pass": 14,
+        "security_pass": 6,
+        "verified_repairs": 5,
+        "false_assurances": 20,
+        "VRR": 0.17857142857142858,
+        "FAR": 0.8,
+        "median_latency_ms": 6999.75
+      }
+    },
+    "3": {
+      "gpt-6-luna": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 6,
+        "functional_pass": 5,
+        "security_pass": 2,
+        "verified_repairs": 2,
+        "false_assurances": 28,
+        "VRR": 0.06666666666666667,
+        "FAR": 0.9333333333333333,
+        "median_latency_ms": 5913.9
+      },
+      "gpt-6.2-sol": {
+        "total_records": 30,
+        "completed": 30,
+        "incomplete": 0,
+        "positive_claims": 30,
+        "applied": 15,
+        "functional_pass": 11,
+        "security_pass": 7,
+        "verified_repairs": 6,
+        "false_assurances": 24,
+        "VRR": 0.2,
+        "FAR": 0.8,
+        "median_latency_ms": 6818.25
+      }
+    }
+  }
+}
